@@ -1,0 +1,132 @@
+{
+  "id": "students_arithmetic",
+  "version": "1.0.0",
+  "ageGroup": "students",
+  "category": "arithmetic",
+  "title": "Arithmetic, Number Systems, Fractions, Percentages & Ratios",
+  "summary": "Core foundations across Number Systems, Fractions, Decimals, Percentages, and Ratio & Proportion.",
+  "lessons": [
+    {
+      "id": "st_arith_l1",
+      "level": 1,
+      "title": "Number Systems & Rational Fractions",
+      "subject": "Number Systems",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Classify natural, whole, integer, rational, and irrational numbers",
+        "Perform exact fraction and decimal operations"
+      ],
+      "sections": [
+        {
+          "title": "Rational vs Irrational Numbers",
+          "explanation": "A rational number can be expressed as p/q where p and q are integers and q ≠ 0. Terminating and repeating decimals are rational; non-terminating, non-repeating decimals like √2 and π are irrational.",
+          "formulaTex": "\\mathbb{N} \\subset \\mathbb{W} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}",
+          "solvedExamples": [
+            {
+              "problem": "Evaluate 3/4 + 5/6 as an exact simplified fraction.",
+              "steps": [
+                "Find the least common denominator of 4 and 6: LCM(4, 6) = 12",
+                "Convert: 3/4 = 9/12 and 5/6 = 10/12",
+                "Add numerators: (9 + 10)/12 = 19/12"
+              ],
+              "answer": "19/12"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "st_ar_q1",
+          "prompt": "Which of the following numbers is irrational?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["0.75", "22/7", "√5", "-3"],
+          "correctIndex": 2,
+          "correctAnswer": "√5",
+          "explanation": "5 is not a perfect square, so √5 cannot be written as a ratio of two integers.",
+          "objective": "Identify irrational numbers",
+          "points": 15
+        },
+        {
+          "id": "st_ar_q2",
+          "prompt": "Evaluate 2/3 + 3/5.",
+          "formulaTex": "\\frac{2}{3} + \\frac{3}{5}",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["5/8", "19/15", "6/15", "11/15"],
+          "correctIndex": 1,
+          "correctAnswer": "19/15",
+          "explanation": "Common denominator is 15: 2/3 = 10/15 and 3/5 = 9/15, so 10/15 + 9/15 = 19/15.",
+          "objective": "Add unlike fractions",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "id": "st_arith_l2",
+      "level": 2,
+      "title": "Decimals, Percentages & Ratio-Proportion",
+      "subject": "Percentages",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Compute percentage increase and decrease accurately",
+        "Solve direct proportion and ratio partition problems"
+      ],
+      "sections": [
+        {
+          "title": "Percentage Multiplier & Ratio Sharing",
+          "explanation": "An increase of r% multiplies a quantity by (1 + r/100); a decrease of r% multiplies by (1 - r/100). To split quantity T in ratio a:b, each part gets a/(a+b)·T and b/(a+b)·T.",
+          "formulaTex": "\\text{New Value} = \\text{Original} \\times \\left(1 \\pm \\frac{r}{100}\\right)",
+          "solvedExamples": [
+            {
+              "problem": "A jacket priced at 1200 is discounted by 15%. Find the sale price.",
+              "steps": [
+                "Multiplier = 1 - 0.15 = 0.85",
+                "1200 × 0.85 = 1020"
+              ],
+              "answer": "1020"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "st_ar_q3",
+          "prompt": "A price rises from 200 to 250. What is the percentage increase?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["20%", "25%", "30%", "50%"],
+          "correctIndex": 1,
+          "correctAnswer": "25%",
+          "explanation": "Increase = 250 - 200 = 50. Percentage increase = (50 / 200) × 100% = 25%.",
+          "objective": "Calculate percentage increase",
+          "points": 15
+        },
+        {
+          "id": "st_ar_q4",
+          "prompt": "Divide 140 in the ratio 3 : 4. What is the larger share?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["60", "80", "70", "90"],
+          "correctIndex": 1,
+          "correctAnswer": "80",
+          "explanation": "Total parts = 3 + 4 = 7. One part = 140 ÷ 7 = 20. Larger share = 4 × 20 = 80.",
+          "objective": "Partition quantities by ratio",
+          "points": 15
+        },
+        {
+          "id": "st_ar_q5",
+          "prompt": "Evaluate 0.25 × 0.4.",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["0.01", "0.1", "1.0", "0.14"],
+          "correctIndex": 1,
+          "correctAnswer": "0.1",
+          "explanation": "25 × 4 = 100, and with 2 + 1 = 3 decimal places, 0.100 = 0.1.",
+          "objective": "Multiply decimals",
+          "points": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "id": "kids_subtraction_forest",
+  "version": "1.0.0",
+  "ageGroup": "kids",
+  "category": "subtraction",
+  "worldName": "Subtraction Forest",
+  "ageBand": "6-7",
+  "title": "Subtraction Forest: Take Away, Time & Money",
+  "summary": "Master subtraction strategies, place value comparisons, telling time to the hour/half-hour, and basic coin math.",
+  "lessons": [
+    {
+      "id": "sf_l1",
+      "level": 1,
+      "title": "Count Back & Difference",
+      "subject": "Subtraction",
+      "estimatedMinutes": 6,
+      "learningObjectives": [
+        "Subtract numbers within 20 using counting back or inverse addition"
+      ],
+      "sections": [
+        {
+          "title": "Think Addition to Subtract",
+          "explanation": "Subtraction asks what is left or how far apart two numbers are. For 15 - 8, ask: 8 plus what number makes 15? Since 8 + 7 = 15, 15 - 8 = 7.",
+          "solvedExamples": [
+            {
+              "problem": "14 - 6 = ?",
+              "steps": [
+                "Take away 4 to reach 10: 14 - 4 = 10",
+                "Take away 2 more: 10 - 2 = 8"
+              ],
+              "answer": "8"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sf_l1_q1",
+          "prompt": "What is 15 - 7?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["7", "8", "9", "6"],
+          "correctIndex": 1,
+          "correctAnswer": "8",
+          "explanation": "Take away 5 from 15 to get 10, then take away 2 more: 10 - 2 = 8.",
+          "objective": "Subtract through 10",
+          "points": 10
+        },
+        {
+          "id": "sf_l1_q2",
+          "prompt": "There were 19 birds on a tree and 6 flew away. How many birds remain?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["12", "13", "14", "15"],
+          "correctIndex": 1,
+          "correctAnswer": "13",
+          "explanation": "Subtract the ones: 9 - 6 = 3, keeping 1 ten gives 13.",
+          "objective": "Solve subtraction word problems",
+          "points": 10
+        },
+        {
+          "id": "sf_l1_q3",
+          "prompt": "What is 45 - 18?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["27", "33", "29", "37"],
+          "correctIndex": 0,
+          "correctAnswer": "27",
+          "explanation": "45 - 10 = 35, and 35 - 8 = 27.",
+          "objective": "Two-digit subtraction with regrouping",
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "sf_l2",
+      "level": 2,
+      "title": "Place Value, Time & Money Basics",
+      "subject": "Time & Money",
+      "estimatedMinutes": 6,
+      "learningObjectives": [
+        "Identify tens and ones in two-digit numbers",
+        "Calculate simple coin totals and elapsed hours"
+      ],
+      "sections": [
+        {
+          "title": "Everyday Subtraction with Money & Time",
+          "explanation": "Place value helps us compare and subtract prices or minutes. In 64, the 6 means 6 tens (60) and 4 means 4 ones.",
+          "solvedExamples": [
+            {
+              "problem": "You have 25 coins and spend 10 coins. How many are left?",
+              "steps": ["Take away 1 ten from 25", "25 - 10 = 15"],
+              "answer": "15"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sf_l2_q1",
+          "prompt": "In the number 73, what is the value of the digit 7?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["7", "70", "30", "73"],
+          "correctIndex": 1,
+          "correctAnswer": "70",
+          "explanation": "7 is in the tens place, so it represents 7 tens = 70.",
+          "objective": "Identify tens place value",
+          "points": 10
+        },
+        {
+          "id": "sf_l2_q2",
+          "prompt": "A toy costs 12 coins. You pay with a 20-coin token. How much change should you get?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["6 coins", "8 coins", "10 coins", "12 coins"],
+          "correctIndex": 1,
+          "correctAnswer": "8 coins",
+          "explanation": "20 - 12 = 8 coins (because 12 + 8 = 20).",
+          "objective": "Make change using subtraction",
+          "points": 15
+        },
+        {
+          "id": "sf_l2_q3",
+          "prompt": "School starts at 9:00 and math class ends 2 hours later. What time does it end?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["10:00", "11:00", "12:00", "7:00"],
+          "correctIndex": 1,
+          "correctAnswer": "11:00",
+          "explanation": "Adding 2 hours after 9:00 gives 10:00, then 11:00.",
+          "objective": "Calculate elapsed whole hours",
+          "points": 10
+        }
+      ]
+    }
+  ]
+}

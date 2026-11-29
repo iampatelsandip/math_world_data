@@ -1,0 +1,112 @@
+{
+  "id": "adults_advanced_math",
+  "version": "1.0.0",
+  "ageGroup": "adults",
+  "category": "advanced_math",
+  "title": "Discrete Math, Logic, Number Theory, Set Theory & Aptitude",
+  "summary": "Propositional logic, combinatorics, modular arithmetic, set operations, and quantitative aptitude.",
+  "lessons": [
+    {
+      "id": "ad_adv_l1",
+      "level": 1,
+      "title": "Discrete Mathematics, Sets & Logic",
+      "subject": "Discrete Math & Set Theory",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Apply De Morgan's laws and inclusion-exclusion",
+        "Compute combinations C(n, k) and truth tables"
+      ],
+      "sections": [
+        {
+          "title": "Inclusion-Exclusion & Logic Implication",
+          "explanation": "For finite sets A and B, |A ∪ B| = |A| + |B| - |A ∩ B|. In propositional logic, P → Q is equivalent to ¬P ∨ Q and its contrapositive ¬Q → ¬P.",
+          "formulaTex": "|A \\cup B| = |A| + |B| - |A \\cap B|",
+          "solvedExamples": [
+            {
+              "problem": "If |A| = 18, |B| = 15, and |A ∩ B| = 6, find |A ∪ B|.",
+              "steps": ["18 + 15 - 6 = 27"],
+              "answer": "27"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ad_adv_q1",
+          "prompt": "How many subsets does a set with 5 elements have (including ∅ and itself)?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["10", "25", "31", "32"],
+          "correctIndex": 3,
+          "correctAnswer": "32",
+          "explanation": "The power set of an n-element set has 2^n subsets; 2^5 = 32.",
+          "objective": "Determine power set cardinality",
+          "points": 15
+        },
+        {
+          "id": "ad_adv_q2",
+          "prompt": "Evaluate C(6, 2), the number of ways to choose 2 items from 6.",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["12", "15", "30", "18"],
+          "correctIndex": 1,
+          "correctAnswer": "15",
+          "explanation": "C(6, 2) = (6 × 5) / (2 × 1) = 15.",
+          "objective": "Compute binomial coefficients",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "id": "ad_adv_l2",
+      "level": 2,
+      "title": "Number Theory & Quantitative Aptitude",
+      "subject": "Number Theory & Aptitude",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Apply Euclidean GCD and modular congruence",
+        "Solve compound interest and rate-work aptitude problems"
+      ],
+      "sections": [
+        {
+          "title": "GCD, Modular Arithmetic & Work Rates",
+          "explanation": "Using gcd(a, b) × lcm(a, b) = ab links divisors and multiples. For combined work rates, add individual rates 1/t₁ + 1/t₂ = 1/T.",
+          "formulaTex": "\\gcd(a,b) \\cdot \\operatorname{lcm}(a,b) = a \\cdot b",
+          "solvedExamples": [
+            {
+              "problem": "Pipe A fills a tank in 3 hours and Pipe B in 6 hours. How fast together?",
+              "steps": ["Combined rate = 1/3 + 1/6 = 3/6 = 1/2 tank/hr", "Time = 2 hours"],
+              "answer": "2 hours"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ad_adv_q3",
+          "prompt": "What is gcd(84, 36)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["6", "12", "18", "4"],
+          "correctIndex": 1,
+          "correctAnswer": "12",
+          "explanation": "Euclidean algorithm: 84 = 2(36) + 12, and 36 = 3(12) + 0 → gcd = 12.",
+          "objective": "Apply Euclidean algorithm",
+          "points": 15
+        },
+        {
+          "id": "ad_adv_q4",
+          "prompt": "Find 17² mod 5.",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["1", "2", "3", "4"],
+          "correctIndex": 3,
+          "correctAnswer": "4",
+          "explanation": "17 ≡ 2 (mod 5), so 17² ≡ 2² = 4 (mod 5).",
+          "objective": "Compute modular residues",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

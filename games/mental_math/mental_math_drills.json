@@ -1,0 +1,59 @@
+{
+  "id": "games_mental_math",
+  "version": "1.0.0",
+  "ageGroup": "students",
+  "title": "Mental Math Speed Drills",
+  "games": [
+    {
+      "gameId": "mental_math_sprint",
+      "title": "Mental Math Sprint",
+      "instructions": "Solve rapid arithmetic and percentage expressions using mental shortcuts.",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 45,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "mms_1",
+              "prompt": "Calculate 15% of 200.",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["20", "25", "30", "35"],
+              "correctIndex": 2,
+              "correctAnswer": "30",
+              "explanation": "10% of 200 is 20, 5% is 10, so 15% is 20 + 10 = 30.",
+              "objective": "Benchmark percentages",
+              "points": 15
+            },
+            {
+              "id": "mms_2",
+              "prompt": "Compute 25 × 16 mentally.",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["350", "400", "425", "360"],
+              "correctIndex": 1,
+              "correctAnswer": "400",
+              "explanation": "25 × 16 = (25 × 4) × 4 = 100 × 4 = 400.",
+              "objective": "Factorization shortcut",
+              "points": 15
+            },
+            {
+              "id": "mms_3",
+              "prompt": "Evaluate 99 × 14.",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["1376", "1386", "1396", "1406"],
+              "correctIndex": 1,
+              "correctAnswer": "1386",
+              "explanation": "(100 - 1) × 14 = 1400 - 14 = 1386.",
+              "objective": "Distributive mental math",
+              "points": 20
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

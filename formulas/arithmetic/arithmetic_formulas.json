@@ -1,0 +1,32 @@
+{
+  "id": "formulas_arithmetic",
+  "version": "1.0.0",
+  "category": "arithmetic",
+  "title": "Arithmetic & Financial Formulas",
+  "formulas": [
+    {
+      "id": "f_pct_change",
+      "name": "Percentage Change",
+      "expressionTex": "\\text{\\% Change} = \\frac{\\text{New} - \\text{Old}}{\\text{Old}} \\times 100\\%",
+      "plainText": "% Change = ((New - Old) / Old) × 100%",
+      "variables": [
+        { "symbol": "Old", "meaning": "Initial baseline value (non-zero)" },
+        { "symbol": "New", "meaning": "Final observed value" }
+      ],
+      "example": "From 80 to 100: ((100 - 80)/80) × 100% = +25%"
+    },
+    {
+      "id": "f_compound_interest",
+      "name": "Compound Interest",
+      "expressionTex": "A = P\\left(1 + \\frac{r}{n}\\right)^{nt}",
+      "plainText": "A = P * (1 + r/n)^(n*t)",
+      "variables": [
+        { "symbol": "P", "meaning": "Principal amount" },
+        { "symbol": "r", "meaning": "Annual nominal rate (decimal)" },
+        { "symbol": "n", "meaning": "Compounding periods per year" },
+        { "symbol": "t", "meaning": "Time in years" }
+      ],
+      "example": "P = 1000, r = 0.05, n = 1, t = 2 → A = 1102.50"
+    }
+  ]
+}

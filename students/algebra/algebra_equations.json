@@ -1,0 +1,123 @@
+{
+  "id": "students_algebra",
+  "version": "1.0.0",
+  "ageGroup": "students",
+  "category": "algebra",
+  "title": "Algebra, Linear Equations & Quadratic Equations",
+  "summary": "Algebraic identities, solving linear systems, factoring quadratics, and applying the discriminant.",
+  "lessons": [
+    {
+      "id": "st_alg_l1",
+      "level": 1,
+      "title": "Algebraic Expressions & Linear Equations",
+      "subject": "Linear Equations",
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "Expand binomial identities",
+        "Solve linear equations in one variable"
+      ],
+      "sections": [
+        {
+          "title": "Isolating the Variable",
+          "explanation": "Maintain equality by applying identical inverse operations to both sides of the equation until the unknown variable stands alone.",
+          "formulaTex": "ax + b = c \\implies x = \\frac{c - b}{a}",
+          "solvedExamples": [
+            {
+              "problem": "Solve 3(x - 2) + 5 = 20.",
+              "steps": [
+                "Expand: 3x - 6 + 5 = 20 → 3x - 1 = 20",
+                "Add 1 to both sides: 3x = 21",
+                "Divide by 3: x = 7"
+              ],
+              "answer": "x = 7"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "st_alg_q1",
+          "prompt": "Solve for x: 4x - 7 = 2x + 9",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["6", "7", "8", "1"],
+          "correctIndex": 2,
+          "correctAnswer": "8",
+          "explanation": "Subtract 2x: 2x - 7 = 9. Add 7: 2x = 16, so x = 8.",
+          "objective": "Solve linear equations with variables on both sides",
+          "points": 15
+        },
+        {
+          "id": "st_alg_q2",
+          "prompt": "Expand (x + 5)².",
+          "formulaTex": "(x + 5)^2",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["x² + 25", "x² + 10x + 25", "x² + 5x + 25", "x² + 10x + 10"],
+          "correctIndex": 1,
+          "correctAnswer": "x² + 10x + 25",
+          "explanation": "Using (a + b)² = a² + 2ab + b², (x + 5)² = x² + 2(5)x + 25 = x² + 10x + 25.",
+          "objective": "Apply square-of-a-binomial identity",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "id": "st_alg_l2",
+      "level": 2,
+      "title": "Quadratic Equations & Discriminant",
+      "subject": "Quadratic Equations",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Solve quadratics by factoring and quadratic formula",
+        "Determine root nature using b² - 4ac"
+      ],
+      "sections": [
+        {
+          "title": "Quadratic Formula & Nature of Roots",
+          "explanation": "For ax² + bx + c = 0 (a ≠ 0), the discriminant Δ = b² - 4ac tells us whether there are two real roots (Δ > 0), one repeated real root (Δ = 0), or complex conjugate roots (Δ < 0).",
+          "formulaTex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+          "solvedExamples": [
+            {
+              "problem": "Find the roots of x² - 5x + 6 = 0.",
+              "steps": [
+                "Find two numbers multiplying to +6 and adding to -5: -2 and -3",
+                "Factor: (x - 2)(x - 3) = 0",
+                "Roots: x = 2 or x = 3"
+              ],
+              "answer": "x = 2, 3"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "st_alg_q3",
+          "prompt": "What are the roots of x² - 7x + 12 = 0?",
+          "formulaTex": "x^2 - 7x + 12 = 0",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["2 and 6", "3 and 4", "-3 and -4", "1 and 12"],
+          "correctIndex": 1,
+          "correctAnswer": "3 and 4",
+          "explanation": "(x - 3)(x - 4) = x² - 7x + 12, so x = 3 or x = 4.",
+          "objective": "Factor monic quadratics",
+          "points": 15
+        },
+        {
+          "id": "st_alg_q4",
+          "prompt": "What is the discriminant of 2x² - 4x + 2 = 0?",
+          "formulaTex": "\\Delta = b^2 - 4ac",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["0", "8", "16", "-16"],
+          "correctIndex": 0,
+          "correctAnswer": "0",
+          "explanation": "Δ = (-4)² - 4(2)(2) = 16 - 16 = 0, indicating one repeated real root x = 1.",
+          "objective": "Compute quadratic discriminant",
+          "points": 20
+        }
+      ]
+    }
+  ]
+}

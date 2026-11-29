@@ -1,0 +1,111 @@
+{
+  "id": "students_geometry",
+  "version": "1.0.0",
+  "ageGroup": "students",
+  "category": "geometry",
+  "title": "Geometry, Mensuration & Coordinate Geometry",
+  "summary": "Triangles, circle theorems, surface areas and volumes, distance formula, midpoint, and line slope.",
+  "lessons": [
+    {
+      "id": "st_geo_l1",
+      "level": 1,
+      "title": "Triangles, Pythagoras & Mensuration",
+      "subject": "Geometry & Mensuration",
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "Apply Pythagorean theorem and triangle angle-sum",
+        "Calculate area, circumference, and cylinder volume"
+      ],
+      "sections": [
+        {
+          "title": "Right Triangles & 3D Mensuration",
+          "explanation": "In a right triangle with legs a, b and hypotenuse c, a² + b² = c². For a cylinder of radius r and height h, volume is πr²h.",
+          "formulaTex": "a^2 + b^2 = c^2, \\quad V_{\\text{cyl}} = \\pi r^2 h",
+          "solvedExamples": [
+            {
+              "problem": "Find the hypotenuse of a right triangle with legs 5 cm and 12 cm.",
+              "steps": ["c² = 5² + 12² = 25 + 144 = 169", "c = √169 = 13 cm"],
+              "answer": "13 cm"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "st_geo_q1",
+          "prompt": "A right triangle has legs 6 cm and 8 cm. What is the hypotenuse?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["9 cm", "10 cm", "12 cm", "14 cm"],
+          "correctIndex": 1,
+          "correctAnswer": "10 cm",
+          "explanation": "6² + 8² = 36 + 64 = 100, and √100 = 10 cm.",
+          "objective": "Apply Pythagorean theorem",
+          "points": 15
+        },
+        {
+          "id": "st_geo_q2",
+          "prompt": "Two angles of a triangle are 48° and 67°. What is the third angle?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["55°", "65°", "75°", "85°"],
+          "correctIndex": 1,
+          "correctAnswer": "65°",
+          "explanation": "Triangle interior angles sum to 180°: 180° - (48° + 67°) = 180° - 115° = 65°.",
+          "objective": "Triangle angle sum theorem",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "id": "st_geo_l2",
+      "level": 2,
+      "title": "Coordinate Geometry: Distance, Midpoint & Slope",
+      "subject": "Coordinate Geometry",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Compute Euclidean distance, midpoint, and slope between two points"
+      ],
+      "sections": [
+        {
+          "title": "Cartesian Plane Formulas",
+          "explanation": "Given points A(x₁, y₁) and B(x₂, y₂), the distance derives from Pythagoras, the midpoint averages coordinates, and the slope measures vertical rise over horizontal run.",
+          "formulaTex": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}, \\quad m = \\frac{y_2-y_1}{x_2-x_1}",
+          "solvedExamples": [
+            {
+              "problem": "Find the slope through (1, 2) and (4, 11).",
+              "steps": ["m = (11 - 2) / (4 - 1) = 9 / 3 = 3"],
+              "answer": "3"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "st_geo_q3",
+          "prompt": "What is the distance between points (1, 2) and (4, 6)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["4", "5", "6", "7"],
+          "correctIndex": 1,
+          "correctAnswer": "5",
+          "explanation": "d = √((4-1)² + (6-2)²) = √(3² + 4²) = √25 = 5.",
+          "objective": "Use coordinate distance formula",
+          "points": 15
+        },
+        {
+          "id": "st_geo_q4",
+          "prompt": "Find the midpoint of segment joining (-2, 5) and (6, 1).",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["(2, 3)", "(4, 3)", "(2, 2)", "(4, 6)"],
+          "correctIndex": 0,
+          "correctAnswer": "(2, 3)",
+          "explanation": "Midpoint = ((-2 + 6)/2, (5 + 1)/2) = (4/2, 6/2) = (2, 3).",
+          "objective": "Calculate midpoint of a segment",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "adults_statistics",
+  "version": "1.0.0",
+  "ageGroup": "adults",
+  "category": "statistics",
+  "title": "Applied Statistics & Inference",
+  "summary": "Sample variance, standard deviation, z-scores, and confidence interval interpretation.",
+  "lessons": [
+    {
+      "id": "ad_stat_l1",
+      "level": 1,
+      "title": "Variance, Standard Deviation & Z-Scores",
+      "subject": "Statistics",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Compute population variance and z-scores",
+        "Interpret empirical rule (68-95-99.7)"
+      ],
+      "sections": [
+        {
+          "title": "Standardization with Z-Scores",
+          "explanation": "A z-score measures how many standard deviations an observation x lies from the mean μ: z = (x - μ) / σ.",
+          "formulaTex": "z = \\frac{x - \\mu}{\\sigma}",
+          "solvedExamples": [
+            {
+              "problem": "Scores follow μ = 70, σ = 8. Find the z-score for x = 86.",
+              "steps": ["z = (86 - 70) / 8 = 16 / 8 = 2.0"],
+              "answer": "z = 2.0"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ad_stat_q1",
+          "prompt": "Find the population variance σ² of [2, 4, 6, 8].",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["4", "5", "6.67", "2.24"],
+          "correctIndex": 1,
+          "correctAnswer": "5",
+          "explanation": "Mean μ = 5. Squared deviations: (-3)² + (-1)² + 1² + 3² = 9 + 1 + 1 + 9 = 20. σ² = 20 / 4 = 5.",
+          "objective": "Calculate population variance",
+          "points": 20
+        },
+        {
+          "id": "ad_stat_q2",
+          "prompt": "If μ = 100 and σ = 15, what value has z-score +2?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["115", "120", "130", "145"],
+          "correctIndex": 2,
+          "correctAnswer": "130",
+          "explanation": "x = μ + zσ = 100 + 2(15) = 130.",
+          "objective": "Convert z-score back to raw score",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

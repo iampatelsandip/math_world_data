@@ -1,0 +1,73 @@
+{
+  "id": "students_probability",
+  "version": "1.0.0",
+  "ageGroup": "students",
+  "category": "probability",
+  "title": "Probability & Logical Reasoning",
+  "summary": "Sample spaces, complementary events, independent events, and deductive logic.",
+  "lessons": [
+    {
+      "id": "st_prob_l1",
+      "level": 1,
+      "title": "Probability & Deductive Reasoning",
+      "subject": "Probability & Logical Reasoning",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Compute probabilities of single and independent compound events",
+        "Solve number-series and syllogism reasoning items"
+      ],
+      "sections": [
+        {
+          "title": "Classical Probability & Complements",
+          "explanation": "For equally likely outcomes, P(E) = favorable outcomes / total outcomes, and P(not E) = 1 - P(E). For independent events A and B, P(A and B) = P(A) × P(B).",
+          "formulaTex": "P(E) = \\frac{n(E)}{n(S)}, \\quad P(E') = 1 - P(E)",
+          "solvedExamples": [
+            {
+              "problem": "What is the probability of rolling an even number on a fair 6-sided die?",
+              "steps": ["Even outcomes: {2, 4, 6} (3 outcomes)", "Total outcomes: 6", "P = 3/6 = 1/2"],
+              "answer": "1/2"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "st_prob_q1",
+          "prompt": "A bag has 3 red, 5 blue, and 2 green balls. What is the probability of NOT picking a red ball?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["3/10", "7/10", "1/2", "4/5"],
+          "correctIndex": 1,
+          "correctAnswer": "7/10",
+          "explanation": "Total = 10 balls. P(red) = 3/10, so P(not red) = 1 - 3/10 = 7/10.",
+          "objective": "Use complementary probability",
+          "points": 15
+        },
+        {
+          "id": "st_prob_q2",
+          "prompt": "Two fair coins are tossed once. What is the probability of getting two heads?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["1/2", "1/3", "1/4", "3/4"],
+          "correctIndex": 2,
+          "correctAnswer": "1/4",
+          "explanation": "Sample space {HH, HT, TH, TT} has 4 equally likely outcomes; only HH has two heads → 1/4.",
+          "objective": "Compute independent coin toss probability",
+          "points": 15
+        },
+        {
+          "id": "st_prob_q3",
+          "prompt": "Logical sequence: 3, 6, 11, 18, 27, ___. Find the next number.",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["36", "38", "40", "35"],
+          "correctIndex": 1,
+          "correctAnswer": "38",
+          "explanation": "Differences increase by 2 each step (+3, +5, +7, +9), so next difference is +11: 27 + 11 = 38.",
+          "objective": "Solve second-order difference logic",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

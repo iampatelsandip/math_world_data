@@ -1,0 +1,14 @@
+{
+  "languageCode": "en",
+  "version": "1.0.0",
+  "nativeName": "English",
+  "translations": {
+    "welcome_kids": "Welcome back, Explorer!",
+    "welcome_students": "Ready to level up your math?",
+    "welcome_adults": "Quantitative & Mathematical Workspace",
+    "online_required_title": "Internet Connection Required",
+    "online_required_body": "Lessons, quizzes, and games require an active internet connection to load and verify content.",
+    "correct_feedback": "Well done! That is mathematically right.",
+    "incorrect_feedback": "Not quite—check the explanation to master the method."
+  }
+}

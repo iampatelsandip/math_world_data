@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MathWorldFormulaPack",
+  "type": "object",
+  "required": ["id", "version", "category", "title", "formulas"],
+  "properties": {
+    "id": { "type": "string" },
+    "version": { "type": "string" },
+    "category": { "type": "string" },
+    "title": { "type": "string" },
+    "formulas": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "expressionTex", "plainText", "example"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "expressionTex": { "type": "string" },
+          "plainText": { "type": "string" },
+          "variables": { "type": "array" },
+          "notes": { "type": "string" },
+          "example": { "type": "string" }
+        }
+      }
+    }
+  }
+}

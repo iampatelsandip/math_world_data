@@ -1,0 +1,61 @@
+{
+  "id": "adults_probability",
+  "version": "1.0.0",
+  "ageGroup": "adults",
+  "category": "probability",
+  "title": "Probability Theory & Bayes' Theorem",
+  "summary": "Conditional probability, Bayes' rule, binomial expectation, and variance.",
+  "lessons": [
+    {
+      "id": "ad_prob_l1",
+      "level": 1,
+      "title": "Conditional Probability, Bayes & Distributions",
+      "subject": "Probability",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Compute conditional probability P(A|B)",
+        "Calculate mean and variance of Binomial(n, p)"
+      ],
+      "sections": [
+        {
+          "title": "Bayes' Theorem & Binomial Moments",
+          "explanation": "Conditional probability updates belief given evidence B: P(A|B) = P(A ∩ B)/P(B). For X ~ Binomial(n, p), E[X] = np and Var(X) = np(1 - p).",
+          "formulaTex": "P(A\\mid B) = \\frac{P(B\\mid A)P(A)}{P(B)}",
+          "solvedExamples": [
+            {
+              "problem": "If X ~ Binomial(20, 0.25), find E[X] and Var(X).",
+              "steps": ["E[X] = 20 × 0.25 = 5", "Var(X) = 20 × 0.25 × 0.75 = 3.75"],
+              "answer": "E[X] = 5, Var(X) = 3.75"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ad_prob_q1",
+          "prompt": "If P(A ∩ B) = 0.18 and P(B) = 0.60, what is P(A | B)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["0.108", "0.30", "0.42", "0.78"],
+          "correctIndex": 1,
+          "correctAnswer": "0.30",
+          "explanation": "P(A | B) = P(A ∩ B) / P(B) = 0.18 / 0.60 = 0.30.",
+          "objective": "Apply conditional probability definition",
+          "points": 15
+        },
+        {
+          "id": "ad_prob_q2",
+          "prompt": "A random variable X ~ Binomial(16, 0.5). What is the standard deviation σ of X?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["2", "4", "8", "1.5"],
+          "correctIndex": 0,
+          "correctAnswer": "2",
+          "explanation": "Variance = np(1 - p) = 16 × 0.5 × 0.5 = 4. Standard deviation σ = √4 = 2.",
+          "objective": "Compute Binomial standard deviation",
+          "points": 20
+        }
+      ]
+    }
+  ]
+}

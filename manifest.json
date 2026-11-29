@@ -1,0 +1,578 @@
+{
+  "contentVersion": "1.0.0",
+  "schemaVersion": "1.0.0",
+  "lastUpdatedUtc": "2026-11-29T09:20:00Z",
+  "compatibility": {
+    "minAppVersion": "1.0.0",
+    "maxAppVersion": "2.0.0"
+  },
+  "supportedLanguages": [
+    "en",
+    "hi",
+    "gu"
+  ],
+  "ageGroups": [
+    "kids",
+    "students",
+    "adults"
+  ],
+  "categories": [
+    {
+      "id": "counting",
+      "ageGroup": "kids",
+      "title": "Number Kingdom",
+      "description": "Counting, number comparison, sorting, and patterns",
+      "order": 1
+    },
+    {
+      "id": "addition",
+      "ageGroup": "kids",
+      "title": "Addition Island",
+      "description": "Making 10, mental sums, and two-digit addition",
+      "order": 2
+    },
+    {
+      "id": "subtraction",
+      "ageGroup": "kids",
+      "title": "Subtraction Forest",
+      "description": "Subtraction strategies, place value, time, and money",
+      "order": 3
+    },
+    {
+      "id": "multiplication",
+      "ageGroup": "kids",
+      "title": "Multiplication Mountain",
+      "description": "Equal groups, arrays, and times tables",
+      "order": 4
+    },
+    {
+      "id": "division",
+      "ageGroup": "kids",
+      "title": "Division Village",
+      "description": "Equal sharing, inverse facts, and remainders",
+      "order": 5
+    },
+    {
+      "id": "fractions",
+      "ageGroup": "kids",
+      "title": "Fraction Land",
+      "description": "Fractions, decimals, percentages, and ratios",
+      "order": 6
+    },
+    {
+      "id": "shapes",
+      "ageGroup": "kids",
+      "title": "Shape City",
+      "description": "2D shapes, area, perimeter, and early algebra",
+      "order": 7
+    },
+    {
+      "id": "games",
+      "ageGroup": "kids",
+      "title": "Puzzle Planet & Games",
+      "description": "12 interactive math games for Kids",
+      "order": 8
+    },
+    {
+      "id": "arithmetic",
+      "ageGroup": "students",
+      "title": "Arithmetic & Number Systems",
+      "description": "Number systems, fractions, decimals, percentages, ratios",
+      "order": 1
+    },
+    {
+      "id": "algebra",
+      "ageGroup": "students",
+      "title": "Algebra & Equations",
+      "description": "Expressions, linear equations, and quadratic equations",
+      "order": 2
+    },
+    {
+      "id": "geometry",
+      "ageGroup": "students",
+      "title": "Geometry & Coordinate Plane",
+      "description": "Triangles, mensuration, distance, midpoint, and slope",
+      "order": 3
+    },
+    {
+      "id": "trigonometry",
+      "ageGroup": "students",
+      "title": "Trigonometry",
+      "description": "Trig ratios, standard angles, and identities",
+      "order": 4
+    },
+    {
+      "id": "statistics",
+      "ageGroup": "students",
+      "title": "Statistics",
+      "description": "Mean, median, mode, range, and grouped data",
+      "order": 5
+    },
+    {
+      "id": "probability",
+      "ageGroup": "students",
+      "title": "Probability & Reasoning",
+      "description": "Sample spaces, complements, and deductive logic",
+      "order": 6
+    },
+    {
+      "id": "quizzes",
+      "ageGroup": "students",
+      "title": "Student Assessments",
+      "description": "MCQ quizzes, timed tests, mock exams, and daily challenges",
+      "order": 7
+    },
+    {
+      "id": "calculus",
+      "ageGroup": "adults",
+      "title": "Calculus",
+      "description": "Differential and integral calculus",
+      "order": 1
+    },
+    {
+      "id": "linear_algebra",
+      "ageGroup": "adults",
+      "title": "Linear Algebra & Matrices",
+      "description": "Matrices, determinants, dot products, and traces",
+      "order": 2
+    },
+    {
+      "id": "differential_equations",
+      "ageGroup": "adults",
+      "title": "Differential Equations",
+      "description": "First-order IVPs and second-order linear ODEs",
+      "order": 3
+    },
+    {
+      "id": "probability",
+      "ageGroup": "adults",
+      "title": "Probability Theory",
+      "description": "Conditional probability, Bayes, and distributions",
+      "order": 4
+    },
+    {
+      "id": "statistics",
+      "ageGroup": "adults",
+      "title": "Applied Statistics",
+      "description": "Variance, standard deviation, and z-scores",
+      "order": 5
+    },
+    {
+      "id": "advanced_math",
+      "ageGroup": "adults",
+      "title": "Discrete Math, Logic, Number Theory & Aptitude",
+      "description": "Combinatorics, sets, modular arithmetic, and quantitative aptitude",
+      "order": 6
+    }
+  ],
+  "items": [
+    {
+      "id": "kids_number_kingdom",
+      "ageGroup": "kids",
+      "category": "counting",
+      "type": "lesson_pack",
+      "title": "Number Kingdom: Counting & Patterns",
+      "path": "kids/counting/number_kingdom.json",
+      "version": "1.0.0",
+      "sha256": "78f938e90072e575c3b63c54ad8279f103b0cbcabceaf03173e1924ca0fb1e16",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "kids_addition_island",
+      "ageGroup": "kids",
+      "category": "addition",
+      "type": "lesson_pack",
+      "title": "Addition Island: Joining & Number Bonds",
+      "path": "kids/addition/addition_island.json",
+      "version": "1.0.0",
+      "sha256": "62e051360623f9f86427633aff831424cccd5ec351041bb71d8aa099b39aefaf",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "kids_subtraction_forest",
+      "ageGroup": "kids",
+      "category": "subtraction",
+      "type": "lesson_pack",
+      "title": "Subtraction Forest: Take Away, Time & Money",
+      "path": "kids/subtraction/subtraction_forest.json",
+      "version": "1.0.0",
+      "sha256": "6f5125070a8d17eafad76430c1d961b5cfdb139ade9264afbe50a45e835b1e04",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "kids_multiplication_mountain",
+      "ageGroup": "kids",
+      "category": "multiplication",
+      "type": "lesson_pack",
+      "title": "Multiplication Mountain: Equal Groups & Tables",
+      "path": "kids/multiplication/multiplication_mountain.json",
+      "version": "1.0.0",
+      "sha256": "4027d3b42d37e0572a5baf6ddf836ee3fbd18ef20b8c6c581a34e9ddcd170670",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "kids_division_village",
+      "ageGroup": "kids",
+      "category": "division",
+      "type": "lesson_pack",
+      "title": "Division Village: Equal Sharing & Inverse Facts",
+      "path": "kids/division/division_village.json",
+      "version": "1.0.0",
+      "sha256": "88499d309188ae0be6729fcc06c3f9d4cf5afae394487812bea9b056063e1c83",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "kids_fraction_land",
+      "ageGroup": "kids",
+      "category": "fractions",
+      "type": "lesson_pack",
+      "title": "Fraction Land: Parts, Decimals, Percents & Ratios",
+      "path": "kids/fractions/fraction_land.json",
+      "version": "1.0.0",
+      "sha256": "ebcd3ef44277c4de0d19338a284909888bc8fb6fe51ebb7a138cdd73df2344ac",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "kids_shape_city",
+      "ageGroup": "kids",
+      "category": "shapes",
+      "type": "lesson_pack",
+      "title": "Shape City: Shapes, Area, Perimeter & Early Algebra",
+      "path": "kids/shapes/shape_city.json",
+      "version": "1.0.0",
+      "sha256": "adbe17448b1445e3813d76b61152e79f8f57e9481fef2ffae301877736b263ad",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "kids_games_bank",
+      "ageGroup": "kids",
+      "category": "games",
+      "type": "game_pack",
+      "title": "Kids Games & Puzzle Planet Bank",
+      "path": "kids/games/kids_games_bank.json",
+      "version": "1.0.0",
+      "sha256": "baa805f8cf34a44fde53fbc0c115ee35c422811aa2379a8b90c6e4b71e6a49d0",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "students_arithmetic",
+      "ageGroup": "students",
+      "category": "arithmetic",
+      "type": "lesson_pack",
+      "title": "Arithmetic, Number Systems, Fractions, Percentages & Ratios",
+      "path": "students/arithmetic/arithmetic_number_systems.json",
+      "version": "1.0.0",
+      "sha256": "d844f3ee3b7ac50b5c4b2c5205b44bf0da4f169fdca6b620135fc058f5aee2c0",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "students_algebra",
+      "ageGroup": "students",
+      "category": "algebra",
+      "type": "lesson_pack",
+      "title": "Algebra, Linear Equations & Quadratic Equations",
+      "path": "students/algebra/algebra_equations.json",
+      "version": "1.0.0",
+      "sha256": "c37b7840d5c6f00115f7915a8680983608a664c1ffae42c48b546fc3c498f25e",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "students_geometry",
+      "ageGroup": "students",
+      "category": "geometry",
+      "type": "lesson_pack",
+      "title": "Geometry, Mensuration & Coordinate Geometry",
+      "path": "students/geometry/geometry_mensuration.json",
+      "version": "1.0.0",
+      "sha256": "ce04018ba0e976f64f949c03c743bb4e4283c3cc997b5334fc79b1b11a33b58f",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "students_trigonometry",
+      "ageGroup": "students",
+      "category": "trigonometry",
+      "type": "lesson_pack",
+      "title": "Trigonometry Foundations",
+      "path": "students/trigonometry/trigonometry_foundations.json",
+      "version": "1.0.0",
+      "sha256": "f26652504c7e7246669d612c3ffd8b63f1dbb8a0a72eb03b56b14fb1ff25f4f3",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "students_statistics",
+      "ageGroup": "students",
+      "category": "statistics",
+      "type": "lesson_pack",
+      "title": "Statistics: Central Tendency & Dispersion",
+      "path": "students/statistics/statistics_core.json",
+      "version": "1.0.0",
+      "sha256": "51fe228abf403eb05ea6ea65c4ac56b99d4d3490389a9b59e391b053aad091e2",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "students_probability",
+      "ageGroup": "students",
+      "category": "probability",
+      "type": "lesson_pack",
+      "title": "Probability & Logical Reasoning",
+      "path": "students/probability/probability_logical_reasoning.json",
+      "version": "1.0.0",
+      "sha256": "452cff84e27a39d0cd0f56914a53aca6ad26aa565cef50deafeb9a498b60de48",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "students_quizzes",
+      "ageGroup": "students",
+      "category": "quizzes",
+      "type": "quiz_pack",
+      "title": "Student Quizzes, Timed Tests & Mock Examinations",
+      "path": "students/quizzes/students_quizzes_bank.json",
+      "version": "1.0.0",
+      "sha256": "e96c7bc8753fd6b02bf623571f9999893349a3049ce7bcb2fa6acba06f46bc9a",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "adults_calculus",
+      "ageGroup": "adults",
+      "category": "calculus",
+      "type": "lesson_pack",
+      "title": "Calculus: Differential & Integral Calculus",
+      "path": "adults/calculus/calculus_diff_int.json",
+      "version": "1.0.0",
+      "sha256": "759416113c16d8af2616c53e8192fbc56c76b44d5e8d0334ca67a1e18189d0fd",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "adults_linear_algebra",
+      "ageGroup": "adults",
+      "category": "linear_algebra",
+      "type": "lesson_pack",
+      "title": "Linear Algebra & Matrices",
+      "path": "adults/linear_algebra/linear_algebra_matrices.json",
+      "version": "1.0.0",
+      "sha256": "cad070ea066bbd83a6f15a399cc7bdfb4d83f0357640efcb0219c67ffec46fd2",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "adults_differential_equations",
+      "ageGroup": "adults",
+      "category": "differential_equations",
+      "type": "lesson_pack",
+      "title": "Ordinary Differential Equations",
+      "path": "adults/differential_equations/differential_equations.json",
+      "version": "1.0.0",
+      "sha256": "742819669b5c278cd050c49393fb9dcc5d6cc07ac8ea3d9f29c59acb6c358cf0",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "adults_probability",
+      "ageGroup": "adults",
+      "category": "probability",
+      "type": "lesson_pack",
+      "title": "Probability Theory & Bayes' Theorem",
+      "path": "adults/probability/probability_distributions.json",
+      "version": "1.0.0",
+      "sha256": "c40124f29da0479a151377a9d09a573fb92e0c5e56085ff0c1df563d857a8311",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "adults_statistics",
+      "ageGroup": "adults",
+      "category": "statistics",
+      "type": "lesson_pack",
+      "title": "Applied Statistics & Inference",
+      "path": "adults/statistics/statistical_inference.json",
+      "version": "1.0.0",
+      "sha256": "2fa79f579033bb798619a5aa238e874c87bd4effa80133c92f9153ce96878acd",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "adults_advanced_math",
+      "ageGroup": "adults",
+      "category": "advanced_math",
+      "type": "lesson_pack",
+      "title": "Discrete Math, Logic, Number Theory, Set Theory & Aptitude",
+      "path": "adults/advanced_math/advanced_foundations.json",
+      "version": "1.0.0",
+      "sha256": "7b310e6c3996f13a7d4d5af2d3e94f8e7db9bedf6cfc505005e7fbc8cd71033e",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "games_mental_math",
+      "ageGroup": "students",
+      "category": "mental_math",
+      "type": "game_pack",
+      "title": "Mental Math Speed Drills",
+      "path": "games/mental_math/mental_math_drills.json",
+      "version": "1.0.0",
+      "sha256": "258335f2cd04bd4a9d2f76c23ccbd4f48e39bed67313ba6feba718159776a202",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "games_number_puzzles",
+      "ageGroup": "students",
+      "category": "number_puzzles",
+      "type": "game_pack",
+      "title": "Number Puzzles & Sequences",
+      "path": "games/number_puzzles/number_puzzles_bank.json",
+      "version": "1.0.0",
+      "sha256": "8cb42a4bb3e40af27c76166636a3500df4cbfc8af35244ec59a01c20d2c53846",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "games_brain_training",
+      "ageGroup": "adults",
+      "category": "brain_training",
+      "type": "game_pack",
+      "title": "Quantitative Brain Training",
+      "path": "games/brain_training/brain_training_bank.json",
+      "version": "1.0.0",
+      "sha256": "834068f44c1d5da6f84920da06c1140485f5e0c0444d72412b05552c1c0af9b1",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "formulas_arithmetic",
+      "ageGroup": "adults",
+      "category": "formulas_arithmetic",
+      "type": "formula_pack",
+      "title": "Arithmetic & Financial Formulas",
+      "path": "formulas/arithmetic/arithmetic_formulas.json",
+      "version": "1.0.0",
+      "sha256": "32ca384662dce9069e4d666b18b55329bfb7fff940d5b3fe6b9f2df2fe75e47c",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "formulas_algebra",
+      "ageGroup": "adults",
+      "category": "formulas_algebra",
+      "type": "formula_pack",
+      "title": "Algebraic Identities & Equations",
+      "path": "formulas/algebra/algebra_formulas.json",
+      "version": "1.0.0",
+      "sha256": "698604b1d472978e09246de54c5163a6ab6df6bc1844c43498e62c43355909a2",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "formulas_geometry",
+      "ageGroup": "adults",
+      "category": "formulas_geometry",
+      "type": "formula_pack",
+      "title": "Geometry & Mensuration Formulas",
+      "path": "formulas/geometry/geometry_formulas.json",
+      "version": "1.0.0",
+      "sha256": "8f5f6035f180d03b03fcdc7d985a771a195523ef72b0b8fcac4aec0edfe4e10b",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "formulas_trigonometry",
+      "ageGroup": "adults",
+      "category": "formulas_trigonometry",
+      "type": "formula_pack",
+      "title": "Trigonometric Identities",
+      "path": "formulas/trigonometry/trigonometry_formulas.json",
+      "version": "1.0.0",
+      "sha256": "633fcd434360087f558b6894bff536b9bf2e1a1411891b2ded0487e4411f8886",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "formulas_calculus",
+      "ageGroup": "adults",
+      "category": "formulas_calculus",
+      "type": "formula_pack",
+      "title": "Differential & Integral Calculus Formulas",
+      "path": "formulas/calculus/calculus_formulas.json",
+      "version": "1.0.0",
+      "sha256": "10df27cab31e4f8ca910e19a2ba654fe2be6e97354b0a56813a15a1d367c9531",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "aptitude_reasoning",
+      "ageGroup": "adults",
+      "category": "aptitude_reasoning",
+      "type": "aptitude_pack",
+      "title": "Logical & Analytical Reasoning",
+      "path": "aptitude/reasoning/logical_reasoning.json",
+      "version": "1.0.0",
+      "sha256": "d70664e4251cae14633675a3ff400050ff02a27d57c29a56e7fa0d69db6cc2ee",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "aptitude_competitive_exams",
+      "ageGroup": "adults",
+      "category": "aptitude_competitive",
+      "type": "aptitude_pack",
+      "title": "Competitive Quantitative Aptitude",
+      "path": "aptitude/competitive_exams/competitive_quant.json",
+      "version": "1.0.0",
+      "sha256": "c23e82a718b2576c1194c64b7e4827770ad9b8180fa2331214f2e7b6ac45919d",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "lang_en",
+      "ageGroup": "all",
+      "category": "languages",
+      "type": "language_pack",
+      "title": "English Language Pack",
+      "path": "languages/en/en.json",
+      "version": "1.0.0",
+      "sha256": "ba7735b1be61098322a060fd39fcb7c0e9cfc838a5b46067fb4f98c59dc3bd1a",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "lang_hi",
+      "ageGroup": "all",
+      "category": "languages",
+      "type": "language_pack",
+      "title": "Hindi Language Pack",
+      "path": "languages/hi/hi.json",
+      "version": "1.0.0",
+      "sha256": "43ffd3b1b2b4ae610c7a0304640f8b1f7c938750684acdd60385ea15183724f9",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    },
+    {
+      "id": "lang_gu",
+      "ageGroup": "all",
+      "category": "languages",
+      "type": "language_pack",
+      "title": "Gujarati Language Pack",
+      "path": "languages/gu/gu.json",
+      "version": "1.0.0",
+      "sha256": "c3df9072dc59e919b5d17da7172c44f9992ad423ed483ee6ad8d0fade2ce0593",
+      "minAppVersion": "1.0.0",
+      "lastUpdatedUtc": "2026-11-29T09:20:00Z"
+    }
+  ]
+}

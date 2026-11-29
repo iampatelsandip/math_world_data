@@ -1,0 +1,24 @@
+{
+  "id": "formulas_geometry",
+  "version": "1.0.0",
+  "category": "geometry",
+  "title": "Geometry & Mensuration Formulas",
+  "formulas": [
+    {
+      "id": "f_circle_area",
+      "name": "Circle Area & Circumference",
+      "expressionTex": "A = \\pi r^2, \\quad C = 2\\pi r",
+      "plainText": "A = πr², C = 2πr",
+      "variables": [{ "symbol": "r", "meaning": "Circle radius" }],
+      "example": "r = 5 → A = 25π ≈ 78.54"
+    },
+    {
+      "id": "f_sphere_vol",
+      "name": "Sphere Volume & Surface Area",
+      "expressionTex": "V = \\frac{4}{3}\\pi r^3, \\quad S = 4\\pi r^2",
+      "plainText": "V = (4/3)πr³, S = 4πr²",
+      "variables": [{ "symbol": "r", "meaning": "Sphere radius" }],
+      "example": "r = 3 → V = 36π, S = 36π"
+    }
+  ]
+}

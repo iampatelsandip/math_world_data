@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MathWorldManifest",
+  "type": "object",
+  "required": [
+    "contentVersion",
+    "schemaVersion",
+    "lastUpdatedUtc",
+    "compatibility",
+    "supportedLanguages",
+    "ageGroups",
+    "categories",
+    "items"
+  ],
+  "properties": {
+    "contentVersion": { "type": "string" },
+    "schemaVersion": { "type": "string" },
+    "lastUpdatedUtc": { "type": "string", "format": "date-time" },
+    "compatibility": {
+      "type": "object",
+      "required": ["minAppVersion", "maxAppVersion"],
+      "properties": {
+        "minAppVersion": { "type": "string" },
+        "maxAppVersion": { "type": "string" }
+      }
+    },
+    "supportedLanguages": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "ageGroups": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["kids", "students", "adults"] },
+      "minItems": 1
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "ageGroup", "title", "description"],
+        "properties": {
+          "id": { "type": "string" },
+          "ageGroup": { "type": "string" },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "order": { "type": "integer" }
+        }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "ageGroup",
+          "category",
+          "type",
+          "title",
+          "path",
+          "version",
+          "sha256",
+          "minAppVersion",
+          "lastUpdatedUtc"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "ageGroup": { "type": "string" },
+          "category": { "type": "string" },
+          "type": {
+            "type": "string",
+            "enum": [
+              "lesson_pack",
+              "quiz_pack",
+              "game_pack",
+              "formula_pack",
+              "aptitude_pack",
+              "language_pack"
+            ]
+          },
+          "title": { "type": "string" },
+          "path": { "type": "string" },
+          "version": { "type": "string" },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "minAppVersion": { "type": "string" },
+          "lastUpdatedUtc": { "type": "string", "format": "date-time" }
+        }
+      }
+    }
+  }
+}

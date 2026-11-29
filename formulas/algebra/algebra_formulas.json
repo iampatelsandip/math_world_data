@@ -1,0 +1,28 @@
+{
+  "id": "formulas_algebra",
+  "version": "1.0.0",
+  "category": "algebra",
+  "title": "Algebraic Identities & Equations",
+  "formulas": [
+    {
+      "id": "f_quadratic",
+      "name": "Quadratic Formula",
+      "expressionTex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+      "plainText": "x = (-b ± √(b² - 4ac)) / (2a)",
+      "variables": [
+        { "symbol": "a, b, c", "meaning": "Coefficients of ax² + bx + c = 0 (a ≠ 0)" }
+      ],
+      "example": "x² - 5x + 6 = 0 → x = (5 ± 1)/2 → x = 3 or x = 2"
+    },
+    {
+      "id": "f_diff_squares",
+      "name": "Difference of Squares",
+      "expressionTex": "a^2 - b^2 = (a - b)(a + b)",
+      "plainText": "a² - b² = (a - b)(a + b)",
+      "variables": [
+        { "symbol": "a, b", "meaning": "Any real or complex expressions" }
+      ],
+      "example": "51² - 49² = (51 - 49)(51 + 49) = 2 × 100 = 200"
+    }
+  ]
+}

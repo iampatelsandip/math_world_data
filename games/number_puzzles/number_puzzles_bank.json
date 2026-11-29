@@ -1,0 +1,47 @@
+{
+  "id": "games_number_puzzles",
+  "version": "1.0.0",
+  "ageGroup": "students",
+  "title": "Number Puzzles & Sequences",
+  "games": [
+    {
+      "gameId": "sequence_breaker",
+      "title": "Sequence Breaker",
+      "instructions": "Identify the mathematical rule driving each sequence.",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 60,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "sb_1",
+              "prompt": "Next term in 1, 4, 9, 16, 25, ___",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["30", "36", "49", "35"],
+              "correctIndex": 1,
+              "correctAnswer": "36",
+              "explanation": "These are consecutive perfect squares: 1², 2², 3², 4², 5², 6² = 36.",
+              "objective": "Recognize square sequences",
+              "points": 15
+            },
+            {
+              "id": "sb_2",
+              "prompt": "Next term in Fibonacci sequence: 1, 1, 2, 3, 5, 8, 13, ___",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["18", "20", "21", "22"],
+              "correctIndex": 2,
+              "correctAnswer": "21",
+              "explanation": "Each term is the sum of the two previous terms: 8 + 13 = 21.",
+              "objective": "Recursive sequences",
+              "points": 15
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

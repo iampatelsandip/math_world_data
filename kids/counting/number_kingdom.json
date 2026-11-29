@@ -1,0 +1,147 @@
+{
+  "id": "kids_number_kingdom",
+  "version": "1.0.0",
+  "ageGroup": "kids",
+  "category": "counting",
+  "worldName": "Number Kingdom",
+  "ageBand": "4-5",
+  "title": "Number Kingdom: Counting & Patterns",
+  "summary": "Explore number recognition, counting objects, comparing quantities, sorting, and simple number patterns.",
+  "lessons": [
+    {
+      "id": "nk_l1",
+      "level": 1,
+      "title": "Counting 1 to 10",
+      "subject": "Counting",
+      "estimatedMinutes": 5,
+      "learningObjectives": [
+        "Count objects in order from 1 to 10",
+        "Match spoken numbers with written numerals"
+      ],
+      "sections": [
+        {
+          "title": "Count One Step at a Time",
+          "explanation": "Point to each object once and say the numbers in order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. The last number you say tells how many objects there are in total.",
+          "solvedExamples": [
+            {
+              "problem": "Count these stars: ★ ★ ★ ★ ★",
+              "steps": [
+                "Touch the first star: 1",
+                "Touch the second: 2, third: 3, fourth: 4, fifth: 5"
+              ],
+              "answer": "5"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "nk_l1_q1",
+          "prompt": "Count the apples: 🍎 🍎 🍎 🍎 🍎 🍎. How many apples are there?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["5", "6", "7", "4"],
+          "correctIndex": 1,
+          "correctAnswer": "6",
+          "explanation": "Counting one by one from left to right gives 1, 2, 3, 4, 5, 6 apples.",
+          "wrongFeedback": {
+            "5": "Look closely—there is one more apple after 5!",
+            "7": "Count slowly so you do not count any apple twice.",
+            "4": "There are two more apples after 4."
+          },
+          "objective": "Count objects up to 10",
+          "points": 10
+        },
+        {
+          "id": "nk_l1_q2",
+          "prompt": "Which number comes right after 7 when counting forward?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["6", "8", "9", "5"],
+          "correctIndex": 1,
+          "correctAnswer": "8",
+          "explanation": "Counting forward from 6 goes 6, 7, 8, 9, so 8 comes right after 7.",
+          "objective": "Sequence numbers 1 to 10",
+          "points": 10
+        },
+        {
+          "id": "nk_l1_q3",
+          "prompt": "Which group has MORE stars: Group A (★ ★ ★) or Group B (★ ★ ★ ★ ★ ★ ★)?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["Group A (3)", "Group B (7)", "Both have the same", "Neither"],
+          "correctIndex": 1,
+          "correctAnswer": "Group B (7)",
+          "explanation": "7 is greater than 3, so Group B has 4 more stars than Group A.",
+          "objective": "Compare quantities using more and less",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "nk_l2",
+      "level": 2,
+      "title": "Patterns, Sorting & Comparing",
+      "subject": "Basic Patterns",
+      "estimatedMinutes": 6,
+      "learningObjectives": [
+        "Continue alternating and growing number patterns",
+        "Compare two numbers using greater and smaller"
+      ],
+      "sections": [
+        {
+          "title": "Spotting Repeating Patterns",
+          "explanation": "A pattern repeats in a predictable rule. Look at what changes from one item to the next, such as adding 2 each time or alternating two shapes.",
+          "solvedExamples": [
+            {
+              "problem": "What comes next in 2, 4, 6, 8, ___?",
+              "steps": [
+                "Each number increases by 2: 2 + 2 = 4, 4 + 2 = 6, 6 + 2 = 8",
+                "Add 2 to 8: 8 + 2 = 10"
+              ],
+              "answer": "10"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "nk_l2_q1",
+          "prompt": "What number completes the pattern: 1, 3, 5, 7, ___?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["8", "9", "10", "11"],
+          "correctIndex": 1,
+          "correctAnswer": "9",
+          "explanation": "Each step adds 2 (odd numbers): 7 + 2 = 9.",
+          "objective": "Extend skip-counting patterns",
+          "points": 15
+        },
+        {
+          "id": "nk_l2_q2",
+          "prompt": "Which number is the SMALLEST among 14, 9, 18, 12?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["14", "9", "18", "12"],
+          "correctIndex": 1,
+          "correctAnswer": "9",
+          "explanation": "9 is a single-digit number (less than 10), while 12, 14, and 18 are all 10 or greater.",
+          "objective": "Compare two-digit and one-digit numbers",
+          "points": 10
+        },
+        {
+          "id": "nk_l2_q3",
+          "prompt": "Look at the pattern: ▲ ● ▲ ● ▲ ___. Which shape comes next?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["▲", "●", "■", "★"],
+          "correctIndex": 1,
+          "correctAnswer": "●",
+          "explanation": "The pattern alternates triangle (▲) then circle (●). After ▲ comes ●.",
+          "objective": "Continue visual patterns",
+          "points": 10
+        }
+      ]
+    }
+  ]
+}

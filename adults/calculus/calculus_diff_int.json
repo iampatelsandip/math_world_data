@@ -1,0 +1,122 @@
+{
+  "id": "adults_calculus",
+  "version": "1.0.0",
+  "ageGroup": "adults",
+  "category": "calculus",
+  "title": "Calculus: Differential & Integral Calculus",
+  "summary": "Limits, derivatives, chain/product rules, definite integrals, and Fundamental Theorem of Calculus.",
+  "lessons": [
+    {
+      "id": "ad_calc_l1",
+      "level": 1,
+      "title": "Differential Calculus: Rules & Optimization",
+      "subject": "Differential Calculus",
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "Differentiate polynomial, exponential, and composite functions",
+        "Locate stationary points using f'(x) = 0"
+      ],
+      "sections": [
+        {
+          "title": "Power, Product & Chain Rules",
+          "explanation": "The derivative measures instantaneous rate of change. For composite f(g(x)), multiply the outer derivative evaluated at g(x) by the inner derivative g'(x).",
+          "formulaTex": "\\frac{d}{dx}[f(g(x))] = f'(g(x)) \\cdot g'(x)",
+          "solvedExamples": [
+            {
+              "problem": "Differentiate f(x) = (3x² + 1)⁴.",
+              "steps": [
+                "Outer function u⁴ → 4u³",
+                "Inner function u = 3x² + 1 → u' = 6x",
+                "f'(x) = 4(3x² + 1)³ · 6x = 24x(3x² + 1)³"
+              ],
+              "answer": "24x(3x² + 1)³"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ad_calc_q1",
+          "prompt": "Find f'(x) for f(x) = 3x⁴ - 5x² + 7.",
+          "formulaTex": "f(x) = 3x^4 - 5x^2 + 7",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["12x³ - 10x", "12x⁴ - 10x", "3x³ - 5x", "12x³ - 5x + 7"],
+          "correctIndex": 0,
+          "correctAnswer": "12x³ - 10x",
+          "explanation": "Apply power rule d/dx(x^n) = nx^(n-1): 3(4x³) - 5(2x) + 0 = 12x³ - 10x.",
+          "objective": "Differentiate polynomials",
+          "points": 15
+        },
+        {
+          "id": "ad_calc_q2",
+          "prompt": "What is d/dx [e^(3x)]?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["e^(3x)", "3e^(3x)", "3xe^(3x-1)", "(1/3)e^(3x)"],
+          "correctIndex": 1,
+          "correctAnswer": "3e^(3x)",
+          "explanation": "By the chain rule, d/dx[e^u] = e^u · u', where u = 3x and u' = 3.",
+          "objective": "Apply chain rule to exponential functions",
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "ad_calc_l2",
+      "level": 2,
+      "title": "Integral Calculus: Definite Integrals",
+      "subject": "Integral Calculus",
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "Compute antiderivatives and definite integrals using FTC"
+      ],
+      "sections": [
+        {
+          "title": "Fundamental Theorem of Calculus",
+          "explanation": "If F'(x) = f(x) on [a, b], then the definite integral of f from a to b equals F(b) - F(a), representing signed net area under the curve.",
+          "formulaTex": "\\int_a^b f(x)\\,dx = F(b) - F(a)",
+          "solvedExamples": [
+            {
+              "problem": "Evaluate ∫₀² (3x² + 2) dx.",
+              "steps": [
+                "Antiderivative F(x) = x³ + 2x",
+                "F(2) = 8 + 4 = 12; F(0) = 0",
+                "12 - 0 = 12"
+              ],
+              "answer": "12"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ad_calc_q3",
+          "prompt": "Evaluate the definite integral ∫₀³ 2x dx.",
+          "formulaTex": "\\int_0^3 2x\\,dx",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["6", "9", "3", "18"],
+          "correctIndex": 1,
+          "correctAnswer": "9",
+          "explanation": "Antiderivative of 2x is x². Evaluating from 0 to 3 gives 3² - 0² = 9.",
+          "objective": "Evaluate definite power integrals",
+          "points": 15
+        },
+        {
+          "id": "ad_calc_q4",
+          "prompt": "Evaluate ∫₀¹ 4x³ dx.",
+          "formulaTex": "\\int_0^1 4x^3\\,dx",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["1", "4", "3", "0.25"],
+          "correctIndex": 0,
+          "correctAnswer": "1",
+          "explanation": "Antiderivative of 4x³ is x⁴. At x = 1, 1⁴ - 0⁴ = 1.",
+          "objective": "Apply Fundamental Theorem of Calculus",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

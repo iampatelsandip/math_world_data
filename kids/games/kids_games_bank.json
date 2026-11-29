@@ -1,0 +1,668 @@
+{
+  "id": "kids_games_bank",
+  "version": "1.0.0",
+  "ageGroup": "kids",
+  "title": "Kids Games & Puzzle Planet Bank",
+  "games": [
+    {
+      "gameId": "number_catcher",
+      "title": "Number Catcher",
+      "instructions": "Catch falling numbers that match the target rule before they pass the basket!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "easy",
+          "timeLimitSeconds": 45,
+          "targetScore": 30,
+          "questions": [
+            {
+              "id": "nc_1",
+              "prompt": "Catch an EVEN number!",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["3", "8", "5", "9"],
+              "correctIndex": 1,
+              "correctAnswer": "8",
+              "explanation": "8 ends in 8 and can be shared into two equal groups of 4, so 8 is even.",
+              "objective": "Identify even numbers",
+              "points": 10
+            },
+            {
+              "id": "nc_2",
+              "prompt": "Catch a number GREATER than 12!",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["9", "11", "15", "7"],
+              "correctIndex": 2,
+              "correctAnswer": "15",
+              "explanation": "15 is bigger than 12, while 7, 9, and 11 are smaller than 12.",
+              "objective": "Compare numbers",
+              "points": 10
+            },
+            {
+              "id": "nc_3",
+              "prompt": "Catch a multiple of 5!",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["14", "20", "18", "22"],
+              "correctIndex": 1,
+              "correctAnswer": "20",
+              "explanation": "Multiples of 5 end in 0 or 5, and 5 × 4 = 20.",
+              "objective": "Recognize multiples of 5",
+              "points": 15
+            },
+            {
+              "id": "nc_4",
+              "prompt": "Catch a number that makes 10 with 3!",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["6", "7", "8", "5"],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "3 + 7 = 10.",
+              "objective": "Number bonds to 10",
+              "points": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "balloon_pop",
+      "title": "Balloon Pop",
+      "instructions": "Pop the floating balloon carrying the correct answer to the math problem!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "easy",
+          "timeLimitSeconds": 50,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "bp_1",
+              "prompt": "Pop the balloon for: 5 + 4 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["8", "9", "10", "7"],
+              "correctIndex": 1,
+              "correctAnswer": "9",
+              "explanation": "5 + 4 = 9.",
+              "objective": "Single-digit addition",
+              "points": 10
+            },
+            {
+              "id": "bp_2",
+              "prompt": "Pop the balloon for: 12 - 5 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["6", "7", "8", "9"],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "12 - 2 = 10, then 10 - 3 = 7.",
+              "objective": "Basic subtraction",
+              "points": 10
+            },
+            {
+              "id": "bp_3",
+              "prompt": "Pop the balloon for: 3 × 5 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["12", "15", "18", "10"],
+              "correctIndex": 1,
+              "correctAnswer": "15",
+              "explanation": "3 groups of 5 equals 15.",
+              "objective": "Basic multiplication",
+              "points": 15
+            },
+            {
+              "id": "bp_4",
+              "prompt": "Pop the balloon for: 24 ÷ 4 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["5", "6", "7", "8"],
+              "correctIndex": 1,
+              "correctAnswer": "6",
+              "explanation": "4 × 6 = 24, so 24 ÷ 4 = 6.",
+              "objective": "Basic division",
+              "points": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "fruit_addition",
+      "title": "Fruit Addition",
+      "instructions": "Count and combine the fruit baskets to pick the right total!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "easy",
+          "timeLimitSeconds": 60,
+          "targetScore": 30,
+          "questions": [
+            {
+              "id": "fa_1",
+              "prompt": "🍎🍎🍎 + 🍌🍌🍌🍌 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["6", "7", "8", "5"],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "3 apples plus 4 bananas equals 7 fruits.",
+              "objective": "Visual addition",
+              "points": 10
+            },
+            {
+              "id": "fa_2",
+              "prompt": "🍓×6 + 🍊×7 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["12", "13", "14", "15"],
+              "correctIndex": 1,
+              "correctAnswer": "13",
+              "explanation": "6 + 7 = 6 + 4 + 3 = 13.",
+              "objective": "Mental addition",
+              "points": 15
+            },
+            {
+              "id": "fa_3",
+              "prompt": "🍇×14 + 🍐×9 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["22", "23", "24", "21"],
+              "correctIndex": 1,
+              "correctAnswer": "23",
+              "explanation": "14 + 10 - 1 = 23.",
+              "objective": "Add near 10",
+              "points": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "math_racing",
+      "title": "Math Racing",
+      "instructions": "Answer quickly to boost your race car across the finish line!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 45,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "mr_1",
+              "prompt": "Boost 1: 9 + 8 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["16", "17", "18", "15"],
+              "correctIndex": 1,
+              "correctAnswer": "17",
+              "explanation": "9 + 8 = 10 + 7 = 17.",
+              "objective": "Addition speed",
+              "points": 10
+            },
+            {
+              "id": "mr_2",
+              "prompt": "Boost 2: 7 × 4 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["24", "28", "32", "21"],
+              "correctIndex": 1,
+              "correctAnswer": "28",
+              "explanation": "7 × 4 = 28.",
+              "objective": "Multiplication speed",
+              "points": 15
+            },
+            {
+              "id": "mr_3",
+              "prompt": "Boost 3: 50 - 17 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["33", "37", "43", "23"],
+              "correctIndex": 0,
+              "correctAnswer": "33",
+              "explanation": "50 - 10 = 40, and 40 - 7 = 33.",
+              "objective": "Subtraction speed",
+              "points": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "treasure_hunt",
+      "title": "Treasure Hunt",
+      "instructions": "Solve each clue along the island trail to unlock the treasure chest!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 75,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "th_1",
+              "prompt": "Clue 1: Walk 12 steps north, then 8 steps more. Total steps?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["18", "20", "22", "16"],
+              "correctIndex": 1,
+              "correctAnswer": "20",
+              "explanation": "12 + 8 = 20 steps.",
+              "objective": "Addition trail clues",
+              "points": 10
+            },
+            {
+              "id": "th_2",
+              "prompt": "Clue 2: The chest code is half of 36.",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["16", "18", "19", "14"],
+              "correctIndex": 1,
+              "correctAnswer": "18",
+              "explanation": "36 ÷ 2 = 18.",
+              "objective": "Halving two-digit numbers",
+              "points": 15
+            },
+            {
+              "id": "th_3",
+              "prompt": "Clue 3: 4 gold keys each hold 9 gems. Total gems?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["32", "36", "40", "28"],
+              "correctIndex": 1,
+              "correctAnswer": "36",
+              "explanation": "4 × 9 = 36 gems.",
+              "objective": "Multiplication clue solving",
+              "points": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "number_puzzle",
+      "title": "Number Puzzle",
+      "instructions": "Arrange and deduce missing puzzle values using number patterns and logic!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 90,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "np_1",
+              "prompt": "Puzzle: 5, 10, 15, ___, 25",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["18", "20", "22", "19"],
+              "correctIndex": 1,
+              "correctAnswer": "20",
+              "explanation": "Count by 5s: 15 + 5 = 20.",
+              "objective": "Number pattern deduction",
+              "points": 10
+            },
+            {
+              "id": "np_2",
+              "prompt": "Two numbers add to 15 and their difference is 3. What is the larger number?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["8", "9", "10", "12"],
+              "correctIndex": 1,
+              "correctAnswer": "9",
+              "explanation": "9 + 6 = 15 and 9 - 6 = 3, so the larger number is 9.",
+              "objective": "Solve sum-and-difference puzzles",
+              "points": 20
+            },
+            {
+              "id": "np_3",
+              "prompt": "Puzzle: 2, 4, 8, 16, ___",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["24", "32", "20", "30"],
+              "correctIndex": 1,
+              "correctAnswer": "32",
+              "explanation": "Each number doubles: 16 × 2 = 32.",
+              "objective": "Recognize doubling patterns",
+              "points": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "shape_matching",
+      "title": "Shape Matching",
+      "instructions": "Match geometric shapes with their exact side and corner properties!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "easy",
+          "timeLimitSeconds": 60,
+          "targetScore": 30,
+          "questions": [
+            {
+              "id": "sm_1",
+              "prompt": "Which shape has 3 sides and 3 corners?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["Square", "Triangle", "Pentagon", "Circle"],
+              "correctIndex": 1,
+              "correctAnswer": "Triangle",
+              "explanation": "A triangle always has 3 sides and 3 angles.",
+              "objective": "Classify triangles",
+              "points": 10
+            },
+            {
+              "id": "sm_2",
+              "prompt": "Which shape has 4 equal sides and 4 right angles?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["Triangle", "Square", "Pentagon", "Oval"],
+              "correctIndex": 1,
+              "correctAnswer": "Square",
+              "explanation": "A square has 4 equal sides and 4 right (90°) angles.",
+              "objective": "Identify square properties",
+              "points": 10
+            },
+            {
+              "id": "sm_3",
+              "prompt": "How many sides does an octagon have?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["6", "7", "8", "10"],
+              "correctIndex": 2,
+              "correctAnswer": "8",
+              "explanation": "Octa- means 8 (like an octopus with 8 arms), so an octagon has 8 sides.",
+              "objective": "Identify polygon side counts",
+              "points": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "memory_match",
+      "title": "Memory Match",
+      "instructions": "Flip cards to pair each math expression with its matching value!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "easy",
+          "timeLimitSeconds": 90,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "mem_1",
+              "prompt": "Match: 4 + 5",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["9", "8", "10", "7"],
+              "correctIndex": 0,
+              "correctAnswer": "9",
+              "explanation": "4 + 5 = 9.",
+              "objective": "Expression-to-value equivalence",
+              "points": 10
+            },
+            {
+              "id": "mem_2",
+              "prompt": "Match: 3 × 6",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["15", "18", "21", "12"],
+              "correctIndex": 1,
+              "correctAnswer": "18",
+              "explanation": "3 × 6 = 18.",
+              "objective": "Multiplication equivalence",
+              "points": 15
+            },
+            {
+              "id": "mem_3",
+              "prompt": "Match: 1/2 of 24",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["10", "12", "14", "8"],
+              "correctIndex": 1,
+              "correctAnswer": "12",
+              "explanation": "Half of 24 is 24 ÷ 2 = 12.",
+              "objective": "Fraction of a whole",
+              "points": 15
+            },
+            {
+              "id": "mem_4",
+              "prompt": "Match: 25 - 9",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["14", "16", "18", "15"],
+              "correctIndex": 1,
+              "correctAnswer": "16",
+              "explanation": "25 - 10 + 1 = 16.",
+              "objective": "Mental subtraction",
+              "points": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "multiplication_challenge",
+      "title": "Multiplication Challenge",
+      "instructions": "Beat the clock on times-table challenges from ×2 through ×12!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 45,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "mc_1",
+              "prompt": "7 × 8 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["54", "56", "58", "48"],
+              "correctIndex": 1,
+              "correctAnswer": "56",
+              "explanation": "7 × 8 = 56 (think 5-6-7-8: 56 = 7 × 8).",
+              "objective": "Recall 7 and 8 times tables",
+              "points": 15
+            },
+            {
+              "id": "mc_2",
+              "prompt": "9 × 6 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["54", "56", "45", "63"],
+              "correctIndex": 0,
+              "correctAnswer": "54",
+              "explanation": "(10 × 6) - 6 = 60 - 6 = 54.",
+              "objective": "Recall 9 times table",
+              "points": 15
+            },
+            {
+              "id": "mc_3",
+              "prompt": "11 × 7 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["70", "77", "84", "67"],
+              "correctIndex": 1,
+              "correctAnswer": "77",
+              "explanation": "11 × 7 = 77.",
+              "objective": "Recall 11 times table",
+              "points": 10
+            },
+            {
+              "id": "mc_4",
+              "prompt": "12 × 8 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["86", "96", "92", "88"],
+              "correctIndex": 1,
+              "correctAnswer": "96",
+              "explanation": "(10 × 8) + (2 × 8) = 80 + 16 = 96.",
+              "objective": "Recall 12 times table",
+              "points": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "missing_number",
+      "title": "Missing Number",
+      "instructions": "Find the hidden number that makes each equation balanced and true!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 60,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "mn_1",
+              "prompt": "? + 7 = 16",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["8", "9", "10", "7"],
+              "correctIndex": 1,
+              "correctAnswer": "9",
+              "explanation": "16 - 7 = 9, so 9 + 7 = 16.",
+              "objective": "Solve missing addend",
+              "points": 10
+            },
+            {
+              "id": "mn_2",
+              "prompt": "6 × ? = 42",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["6", "7", "8", "9"],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "42 ÷ 6 = 7, so 6 × 7 = 42.",
+              "objective": "Solve missing factor",
+              "points": 15
+            },
+            {
+              "id": "mn_3",
+              "prompt": "? - 14 = 19",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["5", "33", "23", "35"],
+              "correctIndex": 1,
+              "correctAnswer": "33",
+              "explanation": "Add 14 back to 19: 19 + 14 = 33.",
+              "objective": "Solve missing minuend",
+              "points": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "daily_challenge",
+      "title": "Daily Challenge",
+      "instructions": "Complete today's mixed math sprint to earn bonus stars and keep your streak alive!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 60,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "dc_1",
+              "prompt": "What is 15 + 27?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["32", "42", "43", "52"],
+              "correctIndex": 1,
+              "correctAnswer": "42",
+              "explanation": "15 + 20 = 35, and 35 + 7 = 42.",
+              "objective": "Mixed daily arithmetic",
+              "points": 15
+            },
+            {
+              "id": "dc_2",
+              "prompt": "A rectangle is 9 m long and 4 m wide. What is its area?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["26 m²", "36 m²", "13 m²", "32 m²"],
+              "correctIndex": 1,
+              "correctAnswer": "36 m²",
+              "explanation": "Area = length × width = 9 × 4 = 36 m².",
+              "objective": "Rectangle area",
+              "points": 15
+            },
+            {
+              "id": "dc_3",
+              "prompt": "Which fraction equals 0.75?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["1/4", "2/3", "3/4", "4/5"],
+              "correctIndex": 2,
+              "correctAnswer": "3/4",
+              "explanation": "0.75 = 75/100 = 3/4.",
+              "objective": "Decimal to fraction conversion",
+              "points": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "gameId": "math_quiz",
+      "title": "Math Quiz",
+      "instructions": "Test your overall Kids Math World skills across numbers, shapes, and operations!",
+      "levels": [
+        {
+          "level": 1,
+          "difficulty": "medium",
+          "timeLimitSeconds": 75,
+          "targetScore": 40,
+          "questions": [
+            {
+              "id": "mq_1",
+              "prompt": "What is 100 - 37?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": ["63", "73", "67", "53"],
+              "correctIndex": 0,
+              "correctAnswer": "63",
+              "explanation": "100 - 30 = 70, and 70 - 7 = 63.",
+              "objective": "Complements to 100",
+              "points": 15
+            },
+            {
+              "id": "mq_2",
+              "prompt": "How many minutes are in 1 hour and 15 minutes?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": ["65 minutes", "75 minutes", "85 minutes", "90 minutes"],
+              "correctIndex": 1,
+              "correctAnswer": "75 minutes",
+              "explanation": "1 hour = 60 minutes, and 60 + 15 = 75 minutes.",
+              "objective": "Time unit conversion",
+              "points": 15
+            },
+            {
+              "id": "mq_3",
+              "prompt": "What is 8 × 7 + 4?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": ["56", "60", "88", "64"],
+              "correctIndex": 1,
+              "correctAnswer": "60",
+              "explanation": "Multiply first: 8 × 7 = 56, then add 4 to get 60.",
+              "objective": "Order of operations basics",
+              "points": 20
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "formulas_trigonometry",
+  "version": "1.0.0",
+  "category": "trigonometry",
+  "title": "Trigonometric Identities",
+  "formulas": [
+    {
+      "id": "f_pyth_trig",
+      "name": "Pythagorean Identity",
+      "expressionTex": "\\sin^2\\theta + \\cos^2\\theta = 1",
+      "plainText": "sin²(θ) + cos²(θ) = 1",
+      "variables": [{ "symbol": "θ", "meaning": "Angle in radians or degrees" }],
+      "example": "sin²(30°) + cos²(30°) = 0.25 + 0.75 = 1"
+    },
+    {
+      "id": "f_law_cosines",
+      "name": "Law of Cosines",
+      "expressionTex": "c^2 = a^2 + b^2 - 2ab\\cos C",
+      "plainText": "c² = a² + b² - 2ab·cos(C)",
+      "variables": [
+        { "symbol": "a, b, c", "meaning": "Triangle side lengths" },
+        { "symbol": "C", "meaning": "Angle opposite side c" }
+      ],
+      "example": "For C = 90°, cos(90°) = 0, recovering c² = a² + b²"
+    }
+  ]
+}

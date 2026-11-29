@@ -1,0 +1,47 @@
+{
+  "id": "aptitude_reasoning",
+  "version": "1.0.0",
+  "ageGroup": "adults",
+  "title": "Logical & Analytical Reasoning",
+  "quizzes": [
+    {
+      "id": "apt_logic_1",
+      "title": "Deductive Logic & Sequences",
+      "subject": "Reasoning",
+      "mode": "aptitude",
+      "difficulty": "medium",
+      "timeLimitSeconds": 300,
+      "questions": [
+        {
+          "id": "apt_r_1",
+          "prompt": "Find the missing term: 2, 6, 12, 20, 30, ___",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["38", "40", "42", "44"],
+          "correctIndex": 2,
+          "correctAnswer": "42",
+          "explanation": "Terms follow n(n + 1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, 6×7=42.",
+          "objective": "Identify quadratic sequence rule",
+          "points": 15
+        },
+        {
+          "id": "apt_r_2",
+          "prompt": "If 'All squares are rectangles' and 'All rectangles have 4 sides', what MUST follow?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "All 4-sided shapes are squares",
+            "All squares have 4 sides",
+            "No rectangles are squares",
+            "All polygons are rectangles"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "All squares have 4 sides",
+          "explanation": "By transitive implication (A ⊆ B and B ⊆ C implies A ⊆ C), all squares have 4 sides.",
+          "objective": "Apply syllogistic deduction",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

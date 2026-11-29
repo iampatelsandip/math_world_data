@@ -1,0 +1,134 @@
+{
+  "id": "kids_multiplication_mountain",
+  "version": "1.0.0",
+  "ageGroup": "kids",
+  "category": "multiplication",
+  "worldName": "Multiplication Mountain",
+  "ageBand": "8-9",
+  "title": "Multiplication Mountain: Equal Groups & Tables",
+  "summary": "Learn multiplication as repeated addition, arrays, times tables up to 12, and word problems.",
+  "lessons": [
+    {
+      "id": "mm_l1",
+      "level": 1,
+      "title": "Equal Groups & Arrays",
+      "subject": "Multiplication",
+      "estimatedMinutes": 7,
+      "learningObjectives": [
+        "Represent multiplication as equal groups and rectangular arrays"
+      ],
+      "sections": [
+        {
+          "title": "What Does 4 × 3 Mean?",
+          "explanation": "4 × 3 means 4 equal groups of 3: 3 + 3 + 3 + 3 = 12. Turning the array around gives 3 × 4 = 12 as well!",
+          "solvedExamples": [
+            {
+              "problem": "3 rows of 5 chairs: how many chairs in total?",
+              "steps": ["3 groups of 5 = 5 + 5 + 5", "3 × 5 = 15"],
+              "answer": "15"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "mm_l1_q1",
+          "prompt": "What is 6 × 4?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["20", "24", "28", "18"],
+          "correctIndex": 1,
+          "correctAnswer": "24",
+          "explanation": "6 groups of 4 equal 4 + 4 + 4 + 4 + 4 + 4 = 24.",
+          "objective": "Multiply single-digit numbers",
+          "points": 10
+        },
+        {
+          "id": "mm_l1_q2",
+          "prompt": "A tray holds 5 rows with 7 muffins in each row. How many muffins are on the tray?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["30", "35", "40", "25"],
+          "correctIndex": 1,
+          "correctAnswer": "35",
+          "explanation": "5 × 7 = 35 muffins.",
+          "objective": "Apply multiplication to arrays",
+          "points": 15
+        },
+        {
+          "id": "mm_l1_q3",
+          "prompt": "What is 9 × 8?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["64", "72", "81", "63"],
+          "correctIndex": 1,
+          "correctAnswer": "72",
+          "explanation": "Use 10 × 8 = 80 and subtract one 8: 80 - 8 = 72.",
+          "objective": "Recall 8 and 9 times tables",
+          "points": 20
+        }
+      ]
+    },
+    {
+      "id": "mm_l2",
+      "level": 2,
+      "title": "Properties & Two-Step Multiplication",
+      "subject": "Multiplication Tables",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Use zero, identity, and distributive shortcuts in mental multiplication"
+      ],
+      "sections": [
+        {
+          "title": "Smart Mental Shortcuts",
+          "explanation": "Any number multiplied by 0 equals 0, and any number multiplied by 1 stays itself. For larger numbers like 12 × 4, split 12 into 10 + 2: (10 × 4) + (2 × 4) = 40 + 8 = 48.",
+          "solvedExamples": [
+            {
+              "problem": "12 × 5 = ?",
+              "steps": ["10 × 5 = 50", "2 × 5 = 10", "50 + 10 = 60"],
+              "answer": "60"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "mm_l2_q1",
+          "prompt": "What is 12 × 6?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["66", "72", "78", "62"],
+          "correctIndex": 1,
+          "correctAnswer": "72",
+          "explanation": "(10 × 6) + (2 × 6) = 60 + 12 = 72.",
+          "objective": "Use distributive property for mental multiplication",
+          "points": 15
+        },
+        {
+          "id": "mm_l2_q2",
+          "prompt": "What is 47 × 0?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["47", "0", "1", "470"],
+          "correctIndex": 1,
+          "correctAnswer": "0",
+          "explanation": "Zero groups of 47 is always 0.",
+          "objective": "Apply zero property of multiplication",
+          "points": 10
+        },
+        {
+          "id": "mm_l2_q3",
+          "prompt": "If 1 box holds 8 crayons, how many crayons are in 9 boxes?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["64", "72", "80", "56"],
+          "correctIndex": 1,
+          "correctAnswer": "72",
+          "explanation": "9 boxes × 8 crayons per box = 72 crayons.",
+          "objective": "Solve multiplication word problems",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

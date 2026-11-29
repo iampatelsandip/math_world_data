@@ -1,0 +1,137 @@
+{
+  "id": "kids_fraction_land",
+  "version": "1.0.0",
+  "ageGroup": "kids",
+  "category": "fractions",
+  "worldName": "Fraction Land",
+  "ageBand": "8-12",
+  "title": "Fraction Land: Parts, Decimals, Percents & Ratios",
+  "summary": "Explore halves, quarters, equivalent fractions, decimals, percentages, and simple ratios.",
+  "lessons": [
+    {
+      "id": "fl_l1",
+      "level": 1,
+      "title": "Understanding Fractions & Equivalence",
+      "subject": "Fractions",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Identify numerator and denominator",
+        "Recognize equivalent fractions and like-denominator sums"
+      ],
+      "sections": [
+        {
+          "title": "Numerator Over Denominator",
+          "explanation": "The bottom number (denominator) shows how many equal parts make one whole. The top number (numerator) shows how many parts are chosen.",
+          "formulaTex": "\\frac{\\text{chosen parts}}{\\text{total equal parts}}",
+          "solvedExamples": [
+            {
+              "problem": "A pizza is cut into 8 equal slices and 3 are eaten. What fraction is left?",
+              "steps": ["Total slices = 8", "Slices left = 8 - 3 = 5", "Fraction left = 5/8"],
+              "answer": "5/8"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "fl_l1_q1",
+          "prompt": "Which fraction is equivalent to 1/2?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["2/3", "3/6", "2/5", "3/4"],
+          "correctIndex": 1,
+          "correctAnswer": "3/6",
+          "explanation": "Multiplying both numerator and denominator of 1/2 by 3 gives 3/6.",
+          "objective": "Recognize equivalent fractions",
+          "points": 10
+        },
+        {
+          "id": "fl_l1_q2",
+          "prompt": "What is 2/5 + 1/5?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["3/10", "3/5", "2/10", "1/5"],
+          "correctIndex": 1,
+          "correctAnswer": "3/5",
+          "explanation": "When denominators match, add numerators and keep the denominator: (2 + 1)/5 = 3/5.",
+          "objective": "Add fractions with like denominators",
+          "points": 15
+        },
+        {
+          "id": "fl_l1_q3",
+          "prompt": "What is 25% written as a simplified fraction?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["1/2", "1/4", "1/5", "2/5"],
+          "correctIndex": 1,
+          "correctAnswer": "1/4",
+          "explanation": "25% means 25 out of 100. Dividing numerator and denominator by 25 gives 1/4.",
+          "objective": "Connect percentages and fractions",
+          "points": 15
+        }
+      ]
+    },
+    {
+      "id": "fl_l2",
+      "level": 2,
+      "title": "Decimals & Ratios for Ages 10–12",
+      "subject": "Decimals & Ratios",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Add decimals by aligning decimal points",
+        "Simplify two-part ratios"
+      ],
+      "sections": [
+        {
+          "title": "Aligning Decimals & Simplifying Ratios",
+          "explanation": "When adding decimals like 1.5 + 0.75, line up the decimal points (1.50 + 0.75 = 2.25). Ratios compare two quantities: 6:9 simplifies to 2:3 by dividing both sides by 3.",
+          "solvedExamples": [
+            {
+              "problem": "Simplify the ratio 8 : 12.",
+              "steps": ["Find GCF of 8 and 12, which is 4", "Divide both by 4: 8÷4 = 2, 12÷4 = 3"],
+              "answer": "2:3"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "fl_l2_q1",
+          "prompt": "What is 1.4 + 2.35?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["3.39", "3.75", "3.65", "4.75"],
+          "correctIndex": 1,
+          "correctAnswer": "3.75",
+          "explanation": "Write 1.4 as 1.40, then add 1.40 + 2.35 = 3.75.",
+          "objective": "Add decimals accurately",
+          "points": 15
+        },
+        {
+          "id": "fl_l2_q2",
+          "prompt": "Simplify the ratio 10 : 15.",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["2:5", "2:3", "5:3", "1:5"],
+          "correctIndex": 1,
+          "correctAnswer": "2:3",
+          "explanation": "Divide both parts by their greatest common factor 5: 10÷5 = 2 and 15÷5 = 3.",
+          "objective": "Simplify ratios",
+          "points": 15
+        },
+        {
+          "id": "fl_l2_q3",
+          "prompt": "What is 20% of 50?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["5", "10", "15", "20"],
+          "correctIndex": 1,
+          "correctAnswer": "10",
+          "explanation": "10% of 50 is 5, so 20% (double 10%) is 10.",
+          "objective": "Compute percentage of a quantity",
+          "points": 20
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "languageCode": "gu",
+  "version": "1.0.0",
+  "nativeName": "ગુજરાતી",
+  "translations": {
+    "welcome_kids": "પાછા આવવા બદલ સ્વાગત છે, સંશોધક!",
+    "welcome_students": "શું તમે ગણિતમાં આગળ વધવા તૈયાર છો?",
+    "welcome_adults": "ગાણિતિક અને માત્રાત્મક કાર્યસ્થળ",
+    "online_required_title": "ઇન્ટરનેટ કનેક્શન જરૂરી છે",
+    "online_required_body": "પાઠ, ક્વિઝ અને રમતો શરૂ કરવા માટે સક્રિય ઇન્ટરનેટ કનેક્શન જરૂરી છે.",
+    "correct_feedback": "શાબાશ! તમારો જવાબ બિલકુલ સાચો છે.",
+    "incorrect_feedback": "બરાબર નથી—રીત સમજવા માટે સમજૂતી જુઓ."
+  }
+}

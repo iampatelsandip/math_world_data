@@ -1,0 +1,73 @@
+{
+  "id": "adults_linear_algebra",
+  "version": "1.0.0",
+  "ageGroup": "adults",
+  "category": "linear_algebra",
+  "title": "Linear Algebra & Matrices",
+  "summary": "Vectors, dot products, matrix multiplication, determinants, inverses, and eigenvalues.",
+  "lessons": [
+    {
+      "id": "ad_la_l1",
+      "level": 1,
+      "title": "Matrices, Determinants & Vector Spaces",
+      "subject": "Linear Algebra & Matrices",
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "Compute determinants and traces of 2×2 and 3×3 matrices",
+        "Evaluate vector dot products and orthogonality"
+      ],
+      "sections": [
+        {
+          "title": "Determinant & Invertibility",
+          "explanation": "A square matrix A is invertible if and only if det(A) ≠ 0. For a 2×2 matrix [[a, b], [c, d]], det(A) = ad - bc.",
+          "formulaTex": "\\det\\begin{pmatrix}a & b\\\\ c & d\\end{pmatrix} = ad - bc",
+          "solvedExamples": [
+            {
+              "problem": "Find det(A) for A = [[4, 3], [2, 5]].",
+              "steps": ["det(A) = (4)(5) - (3)(2) = 20 - 6 = 14"],
+              "answer": "14"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ad_la_q1",
+          "prompt": "Find the determinant of A = [[5, 2], [3, 4]].",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["14", "26", "12", "-14"],
+          "correctIndex": 0,
+          "correctAnswer": "14",
+          "explanation": "det(A) = (5 × 4) - (2 × 3) = 20 - 6 = 14.",
+          "objective": "Compute 2×2 determinant",
+          "points": 15
+        },
+        {
+          "id": "ad_la_q2",
+          "prompt": "Compute the dot product of u = (2, -3, 4) and v = (5, 2, -1).",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["0", "2", "12", "-2"],
+          "correctIndex": 0,
+          "correctAnswer": "0",
+          "explanation": "u·v = (2)(5) + (-3)(2) + (4)(-1) = 10 - 6 - 4 = 0, so u and v are orthogonal.",
+          "objective": "Evaluate Euclidean dot product",
+          "points": 20
+        },
+        {
+          "id": "ad_la_q3",
+          "prompt": "What is the trace of M = [[7, 1], [-2, 5]]?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["12", "37", "2", "6"],
+          "correctIndex": 0,
+          "correctAnswer": "12",
+          "explanation": "The trace is the sum of main diagonal entries: 7 + 5 = 12 (which also equals the sum of eigenvalues).",
+          "objective": "Compute matrix trace",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

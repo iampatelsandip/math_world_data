@@ -1,0 +1,73 @@
+{
+  "id": "kids_division_village",
+  "version": "1.0.0",
+  "ageGroup": "kids",
+  "category": "division",
+  "worldName": "Division Village",
+  "ageBand": "8-9",
+  "title": "Division Village: Equal Sharing & Inverse Facts",
+  "summary": "Understand division as fair sharing and grouping, connect division to multiplication, and handle remainders.",
+  "lessons": [
+    {
+      "id": "dv_l1",
+      "level": 1,
+      "title": "Equal Sharing Basics",
+      "subject": "Division",
+      "estimatedMinutes": 7,
+      "learningObjectives": [
+        "Divide objects into equal groups and verify using multiplication"
+      ],
+      "sections": [
+        {
+          "title": "Division Undoes Multiplication",
+          "explanation": "To solve 24 ÷ 6, ask: 6 times what number equals 24? Since 6 × 4 = 24, 24 ÷ 6 = 4.",
+          "solvedExamples": [
+            {
+              "problem": "Share 20 stickers equally among 4 friends.",
+              "steps": ["Ask: 4 × ? = 20", "4 × 5 = 20, so each friend gets 5 stickers."],
+              "answer": "5"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "dv_l1_q1",
+          "prompt": "What is 36 ÷ 6?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["5", "6", "7", "8"],
+          "correctIndex": 1,
+          "correctAnswer": "6",
+          "explanation": "Because 6 × 6 = 36, dividing 36 into 6 equal groups gives 6.",
+          "objective": "Use inverse multiplication facts",
+          "points": 10
+        },
+        {
+          "id": "dv_l1_q2",
+          "prompt": "42 marbles are packed equally into 7 bags. How many marbles are in each bag?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["5", "6", "7", "8"],
+          "correctIndex": 1,
+          "correctAnswer": "6",
+          "explanation": "7 × 6 = 42, so 42 ÷ 7 = 6 marbles per bag.",
+          "objective": "Solve equal-sharing word problems",
+          "points": 15
+        },
+        {
+          "id": "dv_l1_q3",
+          "prompt": "What is the remainder when 19 is divided by 4?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["1", "2", "3", "0"],
+          "correctIndex": 2,
+          "correctAnswer": "3",
+          "explanation": "4 × 4 = 16, and 19 - 16 = 3 left over (remainder 3).",
+          "objective": "Find remainders in division",
+          "points": 20
+        }
+      ]
+    }
+  ]
+}

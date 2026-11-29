@@ -1,0 +1,27 @@
+{
+  "id": "formulas_calculus",
+  "version": "1.0.0",
+  "category": "calculus",
+  "title": "Differential & Integral Calculus Formulas",
+  "formulas": [
+    {
+      "id": "f_power_deriv",
+      "name": "Power Rule (Derivative)",
+      "expressionTex": "\\frac{d}{dx}(x^n) = nx^{n-1}",
+      "plainText": "d/dx(x^n) = n * x^(n - 1)",
+      "variables": [{ "symbol": "n", "meaning": "Any real exponent" }],
+      "example": "d/dx(x⁵) = 5x⁴"
+    },
+    {
+      "id": "f_power_int",
+      "name": "Power Rule (Integral)",
+      "expressionTex": "\\int x^n\\,dx = \\frac{x^{n+1}}{n+1} + C \\quad (n \\neq -1)",
+      "plainText": "∫ x^n dx = x^(n+1)/(n+1) + C (n ≠ -1)",
+      "variables": [
+        { "symbol": "n", "meaning": "Exponent ≠ -1" },
+        { "symbol": "C", "meaning": "Constant of integration" }
+      ],
+      "example": "∫ x² dx = x³/3 + C"
+    }
+  ]
+}

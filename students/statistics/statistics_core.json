@@ -1,0 +1,64 @@
+{
+  "id": "students_statistics",
+  "version": "1.0.0",
+  "ageGroup": "students",
+  "category": "statistics",
+  "title": "Statistics: Central Tendency & Dispersion",
+  "summary": "Mean, median, mode, range, and grouped frequency analysis.",
+  "lessons": [
+    {
+      "id": "st_stat_l1",
+      "level": 1,
+      "title": "Mean, Median, Mode & Range",
+      "subject": "Statistics",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Compute mean, median, mode, and range of a dataset",
+        "Choose appropriate measures when outliers exist"
+      ],
+      "sections": [
+        {
+          "title": "Measuring the Center",
+          "explanation": "Mean is the arithmetic average (sum ÷ count). Median is the middle value after sorting in order. Mode is the most frequent value.",
+          "formulaTex": "\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i",
+          "solvedExamples": [
+            {
+              "problem": "Find the mean and median of [4, 10, 6, 8, 12].",
+              "steps": [
+                "Sum = 4 + 10 + 6 + 8 + 12 = 40; Mean = 40 ÷ 5 = 8",
+                "Sorted = [4, 6, 8, 10, 12]; Middle value (Median) = 8"
+              ],
+              "answer": "Mean = 8, Median = 8"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "st_stat_q1",
+          "prompt": "Find the median of [14, 3, 9, 21, 7, 11].",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["9", "10", "11", "10.5"],
+          "correctIndex": 1,
+          "correctAnswer": "10",
+          "explanation": "Sorted list: [3, 7, 9, 11, 14, 21]. Middle two are 9 and 11, so median = (9 + 11)/2 = 10.",
+          "objective": "Compute median for even sample sizes",
+          "points": 15
+        },
+        {
+          "id": "st_stat_q2",
+          "prompt": "The mean of 4 numbers is 15. If a 5th number 25 is added, what is the new mean?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["16", "17", "18", "20"],
+          "correctIndex": 1,
+          "correctAnswer": "17",
+          "explanation": "Original sum = 4 × 15 = 60. New sum = 60 + 25 = 85. New mean = 85 ÷ 5 = 17.",
+          "objective": "Update mean from combined sums",
+          "points": 20
+        }
+      ]
+    }
+  ]
+}

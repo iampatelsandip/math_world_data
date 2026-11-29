@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MathWorldQuizPack",
+  "type": "object",
+  "required": ["id", "version", "ageGroup", "title", "quizzes"],
+  "properties": {
+    "id": { "type": "string" },
+    "version": { "type": "string" },
+    "ageGroup": { "type": "string" },
+    "title": { "type": "string" },
+    "quizzes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "mode", "difficulty", "timeLimitSeconds", "questions"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "subject": { "type": "string" },
+          "mode": { "type": "string", "enum": ["mcq", "timed_test", "mock_exam", "daily_challenge", "aptitude"] },
+          "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] },
+          "timeLimitSeconds": { "type": "integer", "minimum": 0 },
+          "questions": { "type": "array", "minItems": 1 }
+        }
+      }
+    }
+  }
+}

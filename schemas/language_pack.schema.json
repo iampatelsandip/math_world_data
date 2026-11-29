@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MathWorldLanguagePack",
+  "type": "object",
+  "required": ["languageCode", "version", "nativeName", "translations"],
+  "properties": {
+    "languageCode": { "type": "string" },
+    "version": { "type": "string" },
+    "nativeName": { "type": "string" },
+    "translations": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

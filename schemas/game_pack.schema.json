@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MathWorldGamePack",
+  "type": "object",
+  "required": ["id", "version", "ageGroup", "title", "games"],
+  "properties": {
+    "id": { "type": "string" },
+    "version": { "type": "string" },
+    "ageGroup": { "type": "string" },
+    "title": { "type": "string" },
+    "games": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["gameId", "title", "instructions", "levels"],
+        "properties": {
+          "gameId": { "type": "string" },
+          "title": { "type": "string" },
+          "instructions": { "type": "string" },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["level", "difficulty", "timeLimitSeconds", "targetScore", "questions"],
+              "properties": {
+                "level": { "type": "integer", "minimum": 1 },
+                "difficulty": { "type": "string", "enum": ["easy", "medium", "hard"] },
+                "timeLimitSeconds": { "type": "integer", "minimum": 0 },
+                "targetScore": { "type": "integer", "minimum": 1 },
+                "questions": { "type": "array", "minItems": 1 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

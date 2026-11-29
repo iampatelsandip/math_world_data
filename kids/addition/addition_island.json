@@ -1,0 +1,142 @@
+{
+  "id": "kids_addition_island",
+  "version": "1.0.0",
+  "ageGroup": "kids",
+  "category": "addition",
+  "worldName": "Addition Island",
+  "ageBand": "6-7",
+  "title": "Addition Island: Joining & Number Bonds",
+  "summary": "Build fluent mental addition with single-digit sums, making 10, two-digit sums, and story problems.",
+  "lessons": [
+    {
+      "id": "ai_l1",
+      "level": 1,
+      "title": "Making 10 & Quick Sums",
+      "subject": "Addition",
+      "estimatedMinutes": 6,
+      "learningObjectives": [
+        "Add two numbers fluently using counting on and making 10"
+      ],
+      "sections": [
+        {
+          "title": "Bridge Through 10",
+          "explanation": "To add numbers like 8 + 5 easily, split 5 into 2 + 3. First make 10 (8 + 2 = 10), then add the remaining 3 to get 13.",
+          "solvedExamples": [
+            {
+              "problem": "8 + 5 = ?",
+              "steps": [
+                "8 needs 2 to make 10",
+                "Split 5 into 2 + 3",
+                "10 + 3 = 13"
+              ],
+              "answer": "13"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ai_l1_q1",
+          "prompt": "What is 7 + 6?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["12", "13", "14", "11"],
+          "correctIndex": 1,
+          "correctAnswer": "13",
+          "explanation": "Split 6 into 3 + 3. Then 7 + 3 = 10, and 10 + 3 = 13.",
+          "objective": "Bridge through ten",
+          "points": 10
+        },
+        {
+          "id": "ai_l1_q2",
+          "prompt": "Maya has 9 seashells and finds 8 more. How many seashells does she have now?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["16", "17", "18", "15"],
+          "correctIndex": 1,
+          "correctAnswer": "17",
+          "explanation": "9 + 1 = 10, and 8 - 1 = 7 left over, so 10 + 7 = 17.",
+          "objective": "Solve addition word problems",
+          "points": 15
+        },
+        {
+          "id": "ai_l1_q3",
+          "prompt": "Which number makes 10 when added to 4?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["5", "6", "7", "4"],
+          "correctIndex": 1,
+          "correctAnswer": "6",
+          "explanation": "4 + 6 = 10 is a ten-complement pair.",
+          "objective": "Recall number bonds to 10",
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "ai_l2",
+      "level": 2,
+      "title": "Two-Digit Addition",
+      "subject": "Place Value Addition",
+      "estimatedMinutes": 7,
+      "learningObjectives": [
+        "Add two-digit numbers by grouping tens and ones"
+      ],
+      "sections": [
+        {
+          "title": "Add Tens and Ones",
+          "explanation": "Break each two-digit number into tens and ones. Add the tens together, add the ones together, and combine the results.",
+          "solvedExamples": [
+            {
+              "problem": "24 + 35 = ?",
+              "steps": [
+                "Tens: 20 + 30 = 50",
+                "Ones: 4 + 5 = 9",
+                "50 + 9 = 59"
+              ],
+              "answer": "59"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ai_l2_q1",
+          "prompt": "What is 23 + 15?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["37", "38", "39", "48"],
+          "correctIndex": 1,
+          "correctAnswer": "38",
+          "explanation": "Tens: 20 + 10 = 30. Ones: 3 + 5 = 8. Total: 30 + 8 = 38.",
+          "objective": "Add two-digit numbers without regrouping",
+          "points": 15
+        },
+        {
+          "id": "ai_l2_q2",
+          "prompt": "What is 28 + 16?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["34", "44", "42", "46"],
+          "correctIndex": 1,
+          "correctAnswer": "44",
+          "explanation": "Ones: 8 + 6 = 14 (1 ten and 4 ones). Tens: 20 + 10 + 10 = 40. Total: 44.",
+          "objective": "Add two-digit numbers with regrouping",
+          "points": 20
+        },
+        {
+          "id": "ai_l2_q3",
+          "prompt": "A basket has 32 red balls and 20 blue balls. How many balls in total?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["42", "52", "50", "62"],
+          "correctIndex": 1,
+          "correctAnswer": "52",
+          "explanation": "Adding 20 adds 2 tens: 32 + 20 = 52.",
+          "objective": "Add multiples of 10",
+          "points": 10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "kids_shape_city",
+  "version": "1.0.0",
+  "ageGroup": "kids",
+  "category": "shapes",
+  "worldName": "Shape City",
+  "ageBand": "4-12",
+  "title": "Shape City: Shapes, Area, Perimeter & Early Algebra",
+  "summary": "Explore 2D shapes, angles, perimeter, area, and simple missing-variable puzzles.",
+  "lessons": [
+    {
+      "id": "sc_l1",
+      "level": 1,
+      "title": "Shapes, Sides & Perimeter",
+      "subject": "Geometry",
+      "estimatedMinutes": 7,
+      "learningObjectives": [
+        "Classify triangles, squares, rectangles, and hexagons by sides",
+        "Compute perimeter and area of rectangles"
+      ],
+      "sections": [
+        {
+          "title": "Perimeter vs Area",
+          "explanation": "Perimeter is the distance around the outside of a shape (add all side lengths). Area is the space covered inside (for a rectangle, length × width).",
+          "formulaTex": "P = 2(l + w), \\quad A = l \\times w",
+          "solvedExamples": [
+            {
+              "problem": "Find the perimeter and area of a 6 cm by 4 cm rectangle.",
+              "steps": ["Perimeter = 6 + 4 + 6 + 4 = 20 cm", "Area = 6 × 4 = 24 cm²"],
+              "answer": "Perimeter 20 cm, Area 24 cm²"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sc_l1_q1",
+          "prompt": "How many sides does a hexagon have?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": ["5", "6", "7", "8"],
+          "correctIndex": 1,
+          "correctAnswer": "6",
+          "explanation": "The prefix 'hex-' means 6, so a hexagon has 6 sides and 6 vertices.",
+          "objective": "Identify polygon properties",
+          "points": 10
+        },
+        {
+          "id": "sc_l1_q2",
+          "prompt": "What is the perimeter of a square whose side length is 7 cm?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["14 cm", "21 cm", "28 cm", "49 cm"],
+          "correctIndex": 2,
+          "correctAnswer": "28 cm",
+          "explanation": "A square has 4 equal sides, so perimeter = 4 × 7 cm = 28 cm.",
+          "objective": "Calculate perimeter of a square",
+          "points": 15
+        },
+        {
+          "id": "sc_l1_q3",
+          "prompt": "If x + 9 = 17, what is the value of x?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["6", "7", "8", "9"],
+          "correctIndex": 2,
+          "correctAnswer": "8",
+          "explanation": "Subtract 9 from both sides: x = 17 - 9 = 8.",
+          "objective": "Solve basic one-step equations",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}

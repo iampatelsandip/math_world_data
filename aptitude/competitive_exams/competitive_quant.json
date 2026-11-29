@@ -1,0 +1,42 @@
+{
+  "id": "aptitude_competitive_exams",
+  "version": "1.0.0",
+  "ageGroup": "adults",
+  "title": "Competitive Quantitative Aptitude",
+  "quizzes": [
+    {
+      "id": "apt_quant_1",
+      "title": "Speed, Distance, Mixtures & Interest",
+      "subject": "Aptitude Mathematics",
+      "mode": "aptitude",
+      "difficulty": "hard",
+      "timeLimitSeconds": 360,
+      "questions": [
+        {
+          "id": "apt_c_1",
+          "prompt": "A train travels 120 km at 60 km/h and returns the same 120 km at 40 km/h. What is its average speed for the round trip?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": ["50 km/h", "48 km/h", "45 km/h", "52 km/h"],
+          "correctIndex": 1,
+          "correctAnswer": "48 km/h",
+          "explanation": "Harmonic mean of equal distances: Total distance = 240 km. Total time = 120/60 + 120/40 = 2 + 3 = 5 h. Average speed = 240 / 5 = 48 km/h.",
+          "objective": "Compute harmonic mean speed",
+          "points": 20
+        },
+        {
+          "id": "apt_c_2",
+          "prompt": "At 10% annual compound interest, what does 1000 grow to after 2 years?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": ["1200", "1210", "1220", "1100"],
+          "correctIndex": 1,
+          "correctAnswer": "1210",
+          "explanation": "A = 1000 × (1.10)² = 1000 × 1.21 = 1210.",
+          "objective": "Compound interest calculation",
+          "points": 15
+        }
+      ]
+    }
+  ]
+}
