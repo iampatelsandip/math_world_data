@@ -1,0 +1,22 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Logs & Temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE directories
+.idea/
+.vscode/
+
+# Never commit secrets or environment files to this public repository
+.env
+.env.*
+*.pem
+*.key
