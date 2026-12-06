@@ -174,7 +174,7 @@
       "title": "Number Kingdom: Counting & Patterns",
       "path": "kids/counting/number_kingdom.json",
       "version": "1.1.0",
-      "sha256": "c5aeed70eb3cd7b99a142a91f8e189f450cdb6444e59572b4a87cb6a74e89d49",
+      "sha256": "8d50c3bdeb8b14646f3732e68f17ad0db2f1df1bab5eea5f5c7f47238dc91df3",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -186,7 +186,7 @@
       "title": "Addition Island: Joining & Number Bonds",
       "path": "kids/addition/addition_island.json",
       "version": "1.1.0",
-      "sha256": "df07edc7b76341a1f4f4a60fad78b59383228be11f1669e3dcdd068b4fd9bf5f",
+      "sha256": "2b9471f1eb09eebf12d441fc751cba6bb48c536f32bf622d878b1c436b4c908d",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -198,7 +198,7 @@
       "title": "Subtraction Forest: Take Away, Time & Money",
       "path": "kids/subtraction/subtraction_forest.json",
       "version": "1.1.0",
-      "sha256": "d5e2ced92dc699e93bdc07a96f9cb1b848bec4b5c8a166e030c496f934e8d8e8",
+      "sha256": "4b7105d595a4eef1244f781f29484f8fdd32b2c07154c435b5db4e19a19b97a4",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -210,7 +210,7 @@
       "title": "Multiplication Mountain: Equal Groups & Tables",
       "path": "kids/multiplication/multiplication_mountain.json",
       "version": "1.1.0",
-      "sha256": "fb256722fe0034e3b6286f2b687e58acf45493709243142c6a37aeef4b8e8d17",
+      "sha256": "782d86ca7b3fefb1eb617c88e8bebd8f78eb8d8ded9d49f6e557b2cc1cd83ffa",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -222,7 +222,7 @@
       "title": "Division Village: Equal Sharing & Inverse Facts",
       "path": "kids/division/division_village.json",
       "version": "1.1.0",
-      "sha256": "330be64059a44a02d93b4de995315742ca7e3faf8aedb99d037895aaff221666",
+      "sha256": "5b7c300fb054dc591d153d5b47e2128bf16c56b859add121d209ac6160b6f7c7",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -234,7 +234,7 @@
       "title": "Fraction Land: Parts, Decimals, Percents & Ratios",
       "path": "kids/fractions/fraction_land.json",
       "version": "1.1.0",
-      "sha256": "3bcb359424e1c19407cf3beca1be28cf715bccfd268ca0a9035fa50dd5b6e8bb",
+      "sha256": "aeb735f02c6e605c2d022912ee31cf78951833c0050bdc37235bb3be838f9ef5",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -246,7 +246,7 @@
       "title": "Shape City: Shapes, Area, Perimeter & Early Algebra",
       "path": "kids/shapes/shape_city.json",
       "version": "1.1.0",
-      "sha256": "ddd69dad97d6c344d58d156eb05469c2536a0387c956ae47fd4061e201f43863",
+      "sha256": "777c6b1ec0d3e0e44267d1e517599654c76697539342291043c1489750183797",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -258,7 +258,7 @@
       "title": "Kids Games & Puzzle Planet Bank",
       "path": "kids/games/kids_games_bank.json",
       "version": "1.1.0",
-      "sha256": "6a44f06e7291e6ae5ab744d8d016a90ac60998b25b168d8726882ab188f28496",
+      "sha256": "071989bf71e32706664fd2e7a2dead807b506101441f02cc8bf9be79af813c72",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -270,7 +270,7 @@
       "title": "Arithmetic, Number Systems, Fractions, Percentages & Ratios",
       "path": "students/arithmetic/arithmetic_number_systems.json",
       "version": "1.1.0",
-      "sha256": "ab13b417a071966e5da6bb45312427a76dddd9bddcccc6a8d84b22d864ccba6b",
+      "sha256": "dafb75e96c931f0c0cc4f6e234871031f9d966caf6dbc8ba7b9f61e68920d65a",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -282,7 +282,7 @@
       "title": "Algebra, Linear Equations & Quadratic Equations",
       "path": "students/algebra/algebra_equations.json",
       "version": "1.1.0",
-      "sha256": "2914fc1bd65debec5885944779f78121d53465ad28483dcebb78e62b654c9844",
+      "sha256": "f447b63a79f4f385d22395e991eddf73f7251298454cbbf96e56f95db1b6e71b",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -294,7 +294,7 @@
       "title": "Geometry, Mensuration & Coordinate Geometry",
       "path": "students/geometry/geometry_mensuration.json",
       "version": "1.1.0",
-      "sha256": "90d93fd154185b973fa9dd28c6d1415d532ab69b3eee02311d8fb764fdbc4fcd",
+      "sha256": "007f8cb8717d03af6d74827f0db39622365f3092d91ea09957a8899c570642a9",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -306,7 +306,7 @@
       "title": "Trigonometry Foundations",
       "path": "students/trigonometry/trigonometry_foundations.json",
       "version": "1.1.0",
-      "sha256": "91bdd16af890d93f0493f939c310a656538dd36970848f98604f4ac0583cd0a5",
+      "sha256": "fe350b939e23ba2563936fd3ea1c98d9f376810708280a32d2aa0bb5f38c9cc0",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -318,7 +318,7 @@
       "title": "Statistics: Central Tendency & Dispersion",
       "path": "students/statistics/statistics_core.json",
       "version": "1.1.0",
-      "sha256": "0005830ecefab35467eabc3c6714aab6d5c97db3058d29d320a44121680730d9",
+      "sha256": "7c0a65545e37903056cf77f2d5948cf23ec6fb5a3074d698381604201f56c316",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -330,7 +330,7 @@
       "title": "Probability & Logical Reasoning",
       "path": "students/probability/probability_logical_reasoning.json",
       "version": "1.1.0",
-      "sha256": "cddd0707e5b20bf85a5010550009a2d2d961a98bb48c6dd1714a207452a33cfd",
+      "sha256": "6cdc97c816ec1830284664b81cc8946be91bcc0523bb33567e58c160a087a19c",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -342,7 +342,7 @@
       "title": "Student Quizzes, Timed Tests & Mock Examinations",
       "path": "students/quizzes/students_quizzes_bank.json",
       "version": "1.1.0",
-      "sha256": "c25abcda5bab6ab23ce2039b0d82dc27c172967325dcf011142e7f0aadc8fec1",
+      "sha256": "213e404619463288d35053e51fe933d827dc64d31dd2f433be8645eb73fa4a39",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -354,7 +354,7 @@
       "title": "Calculus: Differential & Integral Calculus",
       "path": "adults/calculus/calculus_diff_int.json",
       "version": "1.1.0",
-      "sha256": "249bd6733af51fe00b661d800aa104dce6efaf0ae6393702da6ced3993d4c5d1",
+      "sha256": "09a668dbbd0bdc08813f57e063b33614ec9bff21d78930281df2594f1ba5aaa2",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -366,7 +366,7 @@
       "title": "Linear Algebra & Matrices",
       "path": "adults/linear_algebra/linear_algebra_matrices.json",
       "version": "1.1.0",
-      "sha256": "e58f783e9329b35a0ce4257d8966ea789321d2bdf1a005715c5d77fdff473844",
+      "sha256": "c4be897279cf2c86f33e85b8ed6805a87ed00bb50e503ea8d7e52278a0adadab",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -378,7 +378,7 @@
       "title": "Ordinary Differential Equations",
       "path": "adults/differential_equations/differential_equations.json",
       "version": "1.1.0",
-      "sha256": "def90047938a70b53571a0b8631d4b1e18d38d388b6d06c521f19cf0351c33ce",
+      "sha256": "96c4e1a8f688a06581cb4e65434569fbda53cbae9d01db35c887708a474b4af9",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -390,7 +390,7 @@
       "title": "Probability Theory & Bayes' Theorem",
       "path": "adults/probability/probability_distributions.json",
       "version": "1.1.0",
-      "sha256": "abd802f9d720364ec160d45a46c829b0c0f5a169b11fd9da9bacd97d57c3e7f1",
+      "sha256": "952f251153c3fa7d850264509b7441293a8097faf351a67339e18ec200e90fa1",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -402,7 +402,7 @@
       "title": "Applied Statistics & Inference",
       "path": "adults/statistics/statistical_inference.json",
       "version": "1.1.0",
-      "sha256": "026a0efe0ef5248ade148dd0ddc4df786a0695260e9b55776c1b34e92c16d800",
+      "sha256": "a9efbf30aa6834baf86741b7f761df424ae71e35ad64039ca8165938503bac6e",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -414,7 +414,7 @@
       "title": "Discrete Math, Logic, Number Theory, Set Theory & Aptitude",
       "path": "adults/advanced_math/advanced_foundations.json",
       "version": "1.1.0",
-      "sha256": "187456d5ad5677343d11fe49acdee57ba7a4eade708cf1462b80b27e40a12425",
+      "sha256": "a3b8a00ba145f9ffaa004138d25cd23ff14ef1e4d118c21f875b5e70204f23e1",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -426,7 +426,7 @@
       "title": "Mental Math Speed Drills",
       "path": "games/mental_math/mental_math_drills.json",
       "version": "1.1.0",
-      "sha256": "fc4795c82d9d3eaac981624743854ff448e205777b880d96ee213361d9c1d3c3",
+      "sha256": "d8e5a282ce2ba7215b831bd8891ce8319014bec9518378732f658175dd0328a4",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -438,7 +438,7 @@
       "title": "Number Puzzles & Sequences",
       "path": "games/number_puzzles/number_puzzles_bank.json",
       "version": "1.1.0",
-      "sha256": "3adb0b531e63ea2293c9e06ee7edb217abece40d186b3604a719c5ebad2b5cc0",
+      "sha256": "d5fe1a6d28447bb7a47cd88eaac1a8511a75fad1e81a3ed2bf1a297eee753551",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -450,7 +450,7 @@
       "title": "Quantitative Brain Training",
       "path": "games/brain_training/brain_training_bank.json",
       "version": "1.1.0",
-      "sha256": "13ac00a70a2537fccb77192f6140a95595ac17b57a74a462d57862bc4a4c2e71",
+      "sha256": "b847b4982670fb3409c54bab6153ebc070a27ad300384e4939b4ba01f7c350e6",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -522,7 +522,7 @@
       "title": "Logical & Analytical Reasoning",
       "path": "aptitude/reasoning/logical_reasoning.json",
       "version": "1.1.0",
-      "sha256": "b2aa69facc281c597d30c2d30ffd1438b6cb64ad8f3a9f93ccbe5593df76f156",
+      "sha256": "3b90f649f916e48bd8a7e49821d435c29328acc79af41d4e0903dc9fdacc3c42",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
@@ -534,7 +534,7 @@
       "title": "Competitive Quantitative Aptitude",
       "path": "aptitude/competitive_exams/competitive_quant.json",
       "version": "1.1.0",
-      "sha256": "a5433fea7a430b0df94be2c46f586b63f350564cc6cf4d837709228224999ada",
+      "sha256": "f6d972f7b5ffd375740eadd8dee3e51a2c8fac45fde4f45bc77e174918e00437",
       "minAppVersion": "1.0.0",
       "lastUpdatedUtc": "2026-11-29T09:20:00Z"
     },
