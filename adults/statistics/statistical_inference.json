@@ -1,59 +1,350 @@
 {
   "id": "adults_statistics",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "adults",
   "category": "statistics",
-  "title": "Applied Statistics & Inference",
-  "summary": "Sample variance, standard deviation, z-scores, and confidence interval interpretation.",
+  "title": "Applied Statistics, Inference & Hypothesis Testing",
+  "summary": "Master variance, z-scores, sampling distributions, confidence intervals, hypothesis testing, and correlation.",
   "lessons": [
     {
       "id": "ad_stat_l1",
       "level": 1,
       "title": "Variance, Standard Deviation & Z-Scores",
       "subject": "Statistics",
-      "estimatedMinutes": 14,
+      "estimatedMinutes": 12,
       "learningObjectives": [
-        "Compute population variance and z-scores",
-        "Interpret empirical rule (68-95-99.7)"
+        "Distinguish sample variance (n - 1) from population variance (n)",
+        "Standardize scores with z = (x - μ)/σ"
       ],
       "sections": [
         {
-          "title": "Standardization with Z-Scores",
-          "explanation": "A z-score measures how many standard deviations an observation x lies from the mean μ: z = (x - μ) / σ.",
-          "formulaTex": "z = \\frac{x - \\mu}{\\sigma}",
+          "title": "Standardization & Degrees of Freedom",
+          "explanation": "Sample variance divides by n - 1 (Bessel's correction) for unbiased estimation. Z-scores measure signed distance from the mean in SD units.",
+          "formulaTex": "z = \\frac{x - \\mu}{\\sigma}, \\quad s^2 = \\frac{1}{n-1}\\sum (x_i - \\bar{x})^2",
           "solvedExamples": [
             {
-              "problem": "Scores follow μ = 70, σ = 8. Find the z-score for x = 86.",
-              "steps": ["z = (86 - 70) / 8 = 16 / 8 = 2.0"],
-              "answer": "z = 2.0"
+              "problem": "x = 85, μ = 70, σ = 10 → z?",
+              "steps": [
+                "z = (85 - 70) / 10 = 1.5."
+              ],
+              "answer": "1.5"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "ad_stat_q1",
-          "prompt": "Find the population variance σ² of [2, 4, 6, 8].",
-          "type": "mcq",
-          "difficulty": "medium",
-          "options": ["4", "5", "6.67", "2.24"],
-          "correctIndex": 1,
-          "correctAnswer": "5",
-          "explanation": "Mean μ = 5. Squared deviations: (-3)² + (-1)² + 1² + 3² = 9 + 1 + 1 + 9 = 20. σ² = 20 / 4 = 5.",
-          "objective": "Calculate population variance",
-          "points": 20
-        },
-        {
-          "id": "ad_stat_q2",
-          "prompt": "If μ = 100 and σ = 15, what value has z-score +2?",
+          "id": "as_l1_q1",
+          "prompt": "Given μ = 70, σ = 10, find z-score for x = 85:",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["115", "120", "130", "145"],
+          "options": [
+            "1.0",
+            "1.5",
+            "2.0",
+            "2.5"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1.5",
+          "explanation": "z = (85 - 70)/10 = 1.5.",
+          "points": 15,
+          "objective": "Z-score"
+        },
+        {
+          "id": "as_l1_q2",
+          "prompt": "Why does sample variance s² divide by (n - 1) instead of n?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Easier division",
+            "Bessel's unbiased estimation correction",
+            "Smaller numbers",
+            "Normalizing to 1"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Bessel's unbiased estimation correction",
+          "explanation": "Using sample mean reduces degrees of freedom to n - 1 to yield an unbiased population variance estimate.",
+          "points": 20,
+          "objective": "Sample variance"
+        },
+        {
+          "id": "as_l1_q3",
+          "prompt": "Sample data [2, 4, 6]: find sample standard deviation s:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "√2",
+            "2",
+            "√8",
+            "4"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "2",
+          "explanation": "Mean=4; sum squared devs=(4+0+4)=8; s² = 8/(3-1) = 4 → s = 2.",
+          "points": 20,
+          "objective": "Compute sample SD"
+        },
+        {
+          "id": "as_l1_q4",
+          "prompt": "An observation has z = -2.5 with μ = 50 and σ = 4. Find raw value x:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "40",
+            "45",
+            "55",
+            "60"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "40",
+          "explanation": "x = 50 + (-2.5)(4) = 40.",
+          "points": 20,
+          "objective": "Invert z-score"
+        },
+        {
+          "id": "as_l1_q5",
+          "prompt": "Skewed income distribution with high extreme salaries typically satisfies:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "Mean < Median",
+            "Mean = Median",
+            "Mean > Median",
+            "SD = 0"
+          ],
           "correctIndex": 2,
-          "correctAnswer": "130",
-          "explanation": "x = μ + zσ = 100 + 2(15) = 130.",
-          "objective": "Convert z-score back to raw score",
-          "points": 15
+          "correctAnswer": "Mean > Median",
+          "explanation": "Right-skewed high outliers pull the mean above the median.",
+          "points": 15,
+          "objective": "Skewness & center"
+        }
+      ]
+    },
+    {
+      "id": "ad_stat_l2",
+      "level": 2,
+      "title": "Sampling Distributions & Confidence Intervals",
+      "subject": "Statistics",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Calculate standard error SE = σ / √n",
+        "Construct confidence intervals and understand margin of error scaling"
+      ],
+      "sections": [
+        {
+          "title": "Central Limit Theorem & Confidence Intervals",
+          "explanation": "As sample size n increases, sample means follow Normal(μ, σ/√n). Halving the margin of error requires quadrupling sample size (4n).",
+          "formulaTex": "\\text{SE} = \\frac{\\sigma}{\\sqrt{n}}, \\quad \\text{CI} = \\bar{x} \\pm z^*\\frac{\\sigma}{\\sqrt{n}}",
+          "solvedExamples": [
+            {
+              "problem": "σ = 20, n = 100. Find standard error of the mean.",
+              "steps": [
+                "SE = 20 / √100 = 20 / 10 = 2."
+              ],
+              "answer": "2"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "as_l2_q1",
+          "prompt": "Population σ = 20 and sample size n = 100. Standard error of sample mean?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0.2",
+            "2",
+            "4",
+            "10"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "2",
+          "explanation": "SE = 20 / √100 = 2.",
+          "points": 15,
+          "objective": "Standard error"
+        },
+        {
+          "id": "as_l2_q2",
+          "prompt": "To cut a confidence interval's Margin of Error in HALF, sample size n must multiply by:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2",
+            "4",
+            "8",
+            "16"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4",
+          "explanation": "Because SE ∝ 1/√n, √4 = 2 cuts margin of error by 2.",
+          "points": 20,
+          "objective": "Sample size planning"
+        },
+        {
+          "id": "as_l2_q3",
+          "prompt": "A 95% CI for mean weight is [62.4, 67.6]. What is the sample mean and margin of error?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "x̄ = 65.0, ME = 2.6",
+            "x̄ = 64.0, ME = 3.6",
+            "x̄ = 65.0, ME = 5.2",
+            "x̄ = 66.0, ME = 1.6"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "x̄ = 65.0, ME = 2.6",
+          "explanation": "Midpoint = (62.4 + 67.6)/2 = 65.0; ME = 67.6 - 65.0 = 2.6.",
+          "points": 20,
+          "objective": "Read CI bounds"
+        },
+        {
+          "id": "as_l2_q4",
+          "prompt": "Changing confidence level from 95% to 99% (same data) makes the CI:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "Narrower",
+            "Wider",
+            "Unchanged",
+            "Shifted right"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Wider",
+          "explanation": "Higher confidence increases z*, widening the interval.",
+          "points": 15,
+          "objective": "Confidence level tradeoff"
+        },
+        {
+          "id": "as_l2_q5",
+          "prompt": "Central Limit Theorem states sample mean X̄ approaches Normal distribution for large n:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "Only if population is Normal",
+            "For any finite-variance population",
+            "Only if σ < 1",
+            "Only if n = 1"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "For any finite-variance population",
+          "explanation": "CLT guarantees approximate normality of X̄ for large n regardless of underlying population shape (with finite variance).",
+          "points": 25,
+          "objective": "Central Limit Theorem"
+        }
+      ]
+    },
+    {
+      "id": "ad_stat_l3",
+      "level": 3,
+      "title": "Hypothesis Testing, p-Values & Linear Correlation",
+      "subject": "Statistics",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Interpret p-values against significance level α and distinguish Type I vs Type II errors",
+        "Compute linear correlation bounds and R² explained variance"
+      ],
+      "sections": [
+        {
+          "title": "Hypothesis Decisions & Regression",
+          "explanation": "Reject H₀ when p-value ≤ α. Type I error (probability α) rejects a true H₀; Type II error (probability β) fails to reject a false H₀.",
+          "formulaTex": "r \\in [-1, 1], \\quad R^2 = r^2",
+          "solvedExamples": [
+            {
+              "problem": "Correlation r = -0.8. What % of y-variance is explained by x?",
+              "steps": [
+                "R² = (-0.8)² = 0.64 = 64%."
+              ],
+              "answer": "64%"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "as_l3_q1",
+          "prompt": "At α = 0.05, a test yields p-value = 0.018. Correct decision?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "Fail to reject H₀",
+            "Reject H₀ (statistically significant)",
+            "Accept H₀ as proven",
+            "Increase α"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Reject H₀ (statistically significant)",
+          "explanation": "Since p = 0.018 ≤ 0.05, reject the null hypothesis H₀.",
+          "points": 15,
+          "objective": "p-value decision"
+        },
+        {
+          "id": "as_l3_q2",
+          "prompt": "Rejecting H₀ when H₀ is actually TRUE is a:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Type I error (false positive)",
+            "Type II error (false negative)",
+            "Statistical power",
+            "Bias"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Type I error (false positive)",
+          "explanation": "Type I error occurs when a true null hypothesis is rejected (rate α).",
+          "points": 20,
+          "objective": "Error types"
+        },
+        {
+          "id": "as_l3_q3",
+          "prompt": "If Pearson correlation r = -0.8, what % of variance in Y is explained by X (R²)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "16%",
+            "40%",
+            "64%",
+            "80%"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "64%",
+          "explanation": "Coefficient of determination R² = (-0.8)² = 0.64 = 64%.",
+          "points": 20,
+          "objective": "R-squared"
+        },
+        {
+          "id": "as_l3_q4",
+          "prompt": "Test statistic z = (x̄ - μ₀) / (σ/√n) with x̄ = 106, μ₀ = 100, σ = 15, n = 25:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1.5",
+            "2.0",
+            "2.5",
+            "3.0"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "2.0",
+          "explanation": "SE = 15/5 = 3; z = (106 - 100)/3 = 2.0.",
+          "points": 20,
+          "objective": "One-sample z-test"
+        },
+        {
+          "id": "as_l3_q5",
+          "prompt": "If r = 0.9 between height and weight, what does this imply?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Strong positive linear association",
+            "Zero variance",
+            "Weight causes height directly",
+            "Slope is 0.9"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Strong positive linear association",
+          "explanation": "r near +1 shows strong positive linear association (not automatically causation).",
+          "points": 20,
+          "objective": "Correlation interpretation"
         }
       ]
     }

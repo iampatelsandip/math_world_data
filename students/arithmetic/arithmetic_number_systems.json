@@ -1,130 +1,702 @@
 {
   "id": "students_arithmetic",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "students",
   "category": "arithmetic",
-  "title": "Arithmetic, Number Systems, Fractions, Percentages & Ratios",
-  "summary": "Core foundations across Number Systems, Fractions, Decimals, Percentages, and Ratio & Proportion.",
+  "title": "Arithmetic, Number Systems, Fractions, Decimals, Percentages & Ratios",
+  "summary": "Complete high-school foundations covering order of operations, real numbers, fractions, decimals, percentage applications, and proportionality.",
   "lessons": [
     {
       "id": "st_arith_l1",
       "level": 1,
-      "title": "Number Systems & Rational Fractions",
-      "subject": "Number Systems",
+      "title": "Arithmetic Operations, BODMAS & HCF/LCM",
+      "subject": "Arithmetic",
       "estimatedMinutes": 10,
       "learningObjectives": [
-        "Classify natural, whole, integer, rational, and irrational numbers",
-        "Perform exact fraction and decimal operations"
+        "Apply strict order of operations (Brackets, Orders, Division/Multiplication, Addition/Subtraction)",
+        "Use prime factorization to find HCF and LCM"
       ],
       "sections": [
         {
-          "title": "Rational vs Irrational Numbers",
-          "explanation": "A rational number can be expressed as p/q where p and q are integers and q ≠ 0. Terminating and repeating decimals are rational; non-terminating, non-repeating decimals like √2 and π are irrational.",
-          "formulaTex": "\\mathbb{N} \\subset \\mathbb{W} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}",
+          "title": "Order of Operations & Divisibility",
+          "explanation": "Evaluate grouping brackets first, then exponents/roots, then multiplication and division left-to-right, and finally addition and subtraction left-to-right.",
+          "formulaTex": "\\text{HCF}(a,b) \\times \\text{LCM}(a,b) = a \\times b",
           "solvedExamples": [
             {
-              "problem": "Evaluate 3/4 + 5/6 as an exact simplified fraction.",
+              "problem": "Evaluate 3 + 4 × (10 - 6)² ÷ 8",
               "steps": [
-                "Find the least common denominator of 4 and 6: LCM(4, 6) = 12",
-                "Convert: 3/4 = 9/12 and 5/6 = 10/12",
-                "Add numerators: (9 + 10)/12 = 19/12"
+                "Brackets: 10 - 6 = 4.",
+                "Exponent: 4² = 16.",
+                "Left-to-right ×/÷: 4 × 16 = 64; 64 ÷ 8 = 8.",
+                "Add: 3 + 8 = 11."
               ],
-              "answer": "19/12"
+              "answer": "11"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "st_ar_q1",
-          "prompt": "Which of the following numbers is irrational?",
+          "id": "sa_l1_q1",
+          "prompt": "Evaluate: 3 + 4 × (10 - 6)² ÷ 8",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["0.75", "22/7", "√5", "-3"],
-          "correctIndex": 2,
-          "correctAnswer": "√5",
-          "explanation": "5 is not a perfect square, so √5 cannot be written as a ratio of two integers.",
-          "objective": "Identify irrational numbers",
-          "points": 15
+          "options": [
+            "7",
+            "11",
+            "14",
+            "19"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "11",
+          "explanation": "4 × 16 ÷ 8 = 8; 3 + 8 = 11.",
+          "points": 10,
+          "objective": "Order of operations"
         },
         {
-          "id": "st_ar_q2",
-          "prompt": "Evaluate 2/3 + 3/5.",
-          "formulaTex": "\\frac{2}{3} + \\frac{3}{5}",
+          "id": "sa_l1_q2",
+          "prompt": "Find the LCM of 12 and 18.",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "6",
+            "24",
+            "36",
+            "72"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "36",
+          "explanation": "12 = 2²×3 and 18 = 2×3², so LCM = 2²×3² = 36.",
+          "points": 10,
+          "objective": "LCM"
+        },
+        {
+          "id": "sa_l1_q3",
+          "prompt": "If HCF(a, b) = 8 and LCM(a, b) = 96, what is a × b?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["5/8", "19/15", "6/15", "11/15"],
+          "options": [
+            "104",
+            "384",
+            "768",
+            "864"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "768",
+          "explanation": "Product of two integers equals HCF × LCM = 8 × 96 = 768.",
+          "points": 15,
+          "objective": "HCF-LCM identity"
+        },
+        {
+          "id": "sa_l1_q4",
+          "prompt": "What remainder does 547 leave when divided by 9?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2",
+            "5",
+            "7",
+            "8"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "7",
+          "explanation": "Digit sum 5 + 4 + 7 = 16, and 16 ÷ 9 leaves remainder 7.",
+          "points": 15,
+          "objective": "Modulo 9 divisibility"
+        },
+        {
+          "id": "sa_l1_q5",
+          "prompt": "Evaluate (-4) × (-5) - (-6):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "14",
+            "26",
+            "-26",
+            "-14"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "19/15",
-          "explanation": "Common denominator is 15: 2/3 = 10/15 and 3/5 = 9/15, so 10/15 + 9/15 = 19/15.",
-          "objective": "Add unlike fractions",
-          "points": 15
+          "correctAnswer": "26",
+          "explanation": "(-4)(-5) = 20 and -(-6) = +6 → 20 + 6 = 26.",
+          "points": 10,
+          "objective": "Integer signs"
         }
       ]
     },
     {
       "id": "st_arith_l2",
       "level": 2,
-      "title": "Decimals, Percentages & Ratio-Proportion",
-      "subject": "Percentages",
-      "estimatedMinutes": 10,
+      "title": "Number Systems: Rational, Irrational & Surds",
+      "subject": "Number Systems",
+      "estimatedMinutes": 11,
       "learningObjectives": [
-        "Compute percentage increase and decrease accurately",
-        "Solve direct proportion and ratio partition problems"
+        "Classify rational, irrational, integer, and natural numbers",
+        "Simplify radicals and rationalize denominators"
       ],
       "sections": [
         {
-          "title": "Percentage Multiplier & Ratio Sharing",
-          "explanation": "An increase of r% multiplies a quantity by (1 + r/100); a decrease of r% multiplies by (1 - r/100). To split quantity T in ratio a:b, each part gets a/(a+b)·T and b/(a+b)·T.",
-          "formulaTex": "\\text{New Value} = \\text{Original} \\times \\left(1 \\pm \\frac{r}{100}\\right)",
+          "title": "Real Number Line & Radicals",
+          "explanation": "Rational numbers equal p/q with integers p, q ≠ 0 and terminate or repeat. Irrational numbers have non-terminating, non-repeating decimals.",
+          "formulaTex": "\\frac{1}{\\sqrt{a}} = \\frac{\\sqrt{a}}{a}",
           "solvedExamples": [
             {
-              "problem": "A jacket priced at 1200 is discounted by 15%. Find the sale price.",
+              "problem": "Simplify √75 + √12",
               "steps": [
-                "Multiplier = 1 - 0.15 = 0.85",
-                "1200 × 0.85 = 1020"
+                "√75 = √(25×3) = 5√3.",
+                "√12 = √(4×3) = 2√3.",
+                "5√3 + 2√3 = 7√3."
               ],
-              "answer": "1020"
+              "answer": "7√3"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "st_ar_q3",
-          "prompt": "A price rises from 200 to 250. What is the percentage increase?",
-          "type": "mcq",
-          "difficulty": "medium",
-          "options": ["20%", "25%", "30%", "50%"],
-          "correctIndex": 1,
-          "correctAnswer": "25%",
-          "explanation": "Increase = 250 - 200 = 50. Percentage increase = (50 / 200) × 100% = 25%.",
-          "objective": "Calculate percentage increase",
-          "points": 15
-        },
-        {
-          "id": "st_ar_q4",
-          "prompt": "Divide 140 in the ratio 3 : 4. What is the larger share?",
-          "type": "mcq",
-          "difficulty": "medium",
-          "options": ["60", "80", "70", "90"],
-          "correctIndex": 1,
-          "correctAnswer": "80",
-          "explanation": "Total parts = 3 + 4 = 7. One part = 140 ÷ 7 = 20. Larger share = 4 × 20 = 80.",
-          "objective": "Partition quantities by ratio",
-          "points": 15
-        },
-        {
-          "id": "st_ar_q5",
-          "prompt": "Evaluate 0.25 × 0.4.",
+          "id": "sa_l2_q1",
+          "prompt": "Which number is IRRATIONAL?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["0.01", "0.1", "1.0", "0.14"],
+          "options": [
+            "√49",
+            "0.333...",
+            "√50",
+            "-7/4"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "√50",
+          "explanation": "√50 = 5√2 cannot be written as an exact integer ratio p/q.",
+          "points": 10,
+          "objective": "Classify real numbers"
+        },
+        {
+          "id": "sa_l2_q2",
+          "prompt": "Simplify √75 + √12:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "√87",
+            "7√3",
+            "10√3",
+            "5√6"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "0.1",
-          "explanation": "25 × 4 = 100, and with 2 + 1 = 3 decimal places, 0.100 = 0.1.",
-          "objective": "Multiply decimals",
-          "points": 10
+          "correctAnswer": "7√3",
+          "explanation": "5√3 + 2√3 = 7√3.",
+          "points": 15,
+          "objective": "Simplify surds"
+        },
+        {
+          "id": "sa_l2_q3",
+          "prompt": "Rationalize the denominator of 6 / √3:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2√3",
+            "3√2",
+            "6√3",
+            "√18"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "2√3",
+          "explanation": "Multiply by √3/√3: (6√3)/3 = 2√3.",
+          "points": 15,
+          "objective": "Rationalizing denominators"
+        },
+        {
+          "id": "sa_l2_q4",
+          "prompt": "Evaluate (2 + √5)(2 - √5):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "-1",
+            "1",
+            "9",
+            "4 - √5"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "-1",
+          "explanation": "(a+b)(a-b) = a² - b² = 4 - 5 = -1.",
+          "points": 15,
+          "objective": "Conjugate products"
+        },
+        {
+          "id": "sa_l2_q5",
+          "prompt": "Between which two consecutive integers does √40 lie?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "5 and 6",
+            "6 and 7",
+            "7 and 8",
+            "4 and 5"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "6 and 7",
+          "explanation": "36 < 40 < 49, so 6 < √40 < 7.",
+          "points": 10,
+          "objective": "Estimate irrationals"
+        }
+      ]
+    },
+    {
+      "id": "st_arith_l3",
+      "level": 3,
+      "title": "Complex & Algebraic Fractions",
+      "subject": "Fractions",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Perform multi-operation fraction arithmetic fluently",
+        "Simplify compound fractions using reciprocals"
+      ],
+      "sections": [
+        {
+          "title": "Fraction Operations & Reciprocals",
+          "explanation": "Divide fractions by multiplying by the reciprocal. For compound fractions, simplify numerator and denominator separately before dividing.",
+          "formulaTex": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{ad}{bc}",
+          "solvedExamples": [
+            {
+              "problem": "Compute (2/3 + 1/4) ÷ (11/6)",
+              "steps": [
+                "2/3 + 1/4 = 8/12 + 3/12 = 11/12.",
+                "(11/12) × (6/11) = 6/12 = 1/2."
+              ],
+              "answer": "1/2"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sa_l3_q1",
+          "prompt": "Compute (2/3 + 1/4) ÷ (11/6):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1/4",
+            "1/2",
+            "3/4",
+            "11/18"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1/2",
+          "explanation": "(11/12) × (6/11) = 6/12 = 1/2.",
+          "points": 15,
+          "objective": "Compound fractions"
+        },
+        {
+          "id": "sa_l3_q2",
+          "prompt": "Subtract mixed numbers: 3 1/4 - 1 5/8",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1 3/8",
+            "1 5/8",
+            "2 1/8",
+            "2 3/8"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1 5/8",
+          "explanation": "13/4 - 13/8 = 26/8 - 13/8 = 13/8 = 1 5/8.",
+          "points": 15,
+          "objective": "Mixed fractions"
+        },
+        {
+          "id": "sa_l3_q3",
+          "prompt": "What is the reciprocal of 2 1/3?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "3/2",
+            "3/7",
+            "7/3",
+            "1/6"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3/7",
+          "explanation": "2 1/3 = 7/3, whose reciprocal is 3/7.",
+          "points": 10,
+          "objective": "Reciprocals"
+        },
+        {
+          "id": "sa_l3_q4",
+          "prompt": "Which fraction lies strictly BETWEEN 3/5 and 4/5?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1/2",
+            "7/10",
+            "5/6",
+            "9/10"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "7/10",
+          "explanation": "3/5 = 0.6 and 4/5 = 0.8; 7/10 = 0.7 lies strictly between.",
+          "points": 15,
+          "objective": "Ordering fractions"
+        },
+        {
+          "id": "sa_l3_q5",
+          "prompt": "Simplify (5x / 6) ÷ (15 / 12x) for x ≠ 0:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "2x² / 3",
+            "3x² / 2",
+            "5 / 8",
+            "2 / 3"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "2x² / 3",
+          "explanation": "(5x/6) × (12x/15) = 60x² / 90 = 2x² / 3.",
+          "points": 20,
+          "objective": "Algebraic fractions"
+        }
+      ]
+    },
+    {
+      "id": "st_arith_l4",
+      "level": 4,
+      "title": "Decimals & Scientific Notation",
+      "subject": "Decimals",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Convert repeating decimals into reduced fractions",
+        "Multiply and divide numbers in scientific notation"
+      ],
+      "sections": [
+        {
+          "title": "Repeating Decimals & Standard Form",
+          "explanation": "To convert x = 0.181818..., multiply by 100 to shift two repeating digits: 100x - x = 18, so 99x = 18 → x = 2/11.",
+          "formulaTex": "a \\times 10^m \\cdot b \\times 10^n = (ab) \\times 10^{m+n}",
+          "solvedExamples": [
+            {
+              "problem": "Compute (4.2 × 10⁵) × (2 × 10⁻²)",
+              "steps": [
+                "4.2 × 2 = 8.4.",
+                "10⁵ × 10⁻² = 10³.",
+                "8.4 × 10³ = 8400."
+              ],
+              "answer": "8.4 × 10³"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sa_l4_q1",
+          "prompt": "Express 0.181818... (repeating 18) as a reduced fraction:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "9/50",
+            "2/11",
+            "3/16",
+            "1/6"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "2/11",
+          "explanation": "18/99 simplifies by 9 to 2/11.",
+          "points": 15,
+          "objective": "Repeating decimals"
+        },
+        {
+          "id": "sa_l4_q2",
+          "prompt": "Compute (4.2 × 10⁵) × (2 × 10⁻²):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "8.4 × 10³",
+            "8.4 × 10⁷",
+            "2.1 × 10³",
+            "8.4 × 10⁻³"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "8.4 × 10³",
+          "explanation": "4.2×2 = 8.4 and exponents add: 5 + (-2) = 3.",
+          "points": 15,
+          "objective": "Scientific notation"
+        },
+        {
+          "id": "sa_l4_q3",
+          "prompt": "Evaluate 0.045 ÷ 0.005:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0.9",
+            "9",
+            "90",
+            "0.09"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "9",
+          "explanation": "Multiply both by 1000: 45 ÷ 5 = 9.",
+          "points": 10,
+          "objective": "Decimal division"
+        },
+        {
+          "id": "sa_l4_q4",
+          "prompt": "Round 14.9684 to 2 decimal places:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "14.96",
+            "14.97",
+            "15.00",
+            "14.90"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "14.97",
+          "explanation": "Third decimal digit is 8 ≥ 5, so 96 rounds up to 97 → 14.97.",
+          "points": 10,
+          "objective": "Rounding decimals"
+        },
+        {
+          "id": "sa_l4_q5",
+          "prompt": "Express 0.00056 in scientific notation:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "5.6 × 10⁻³",
+            "5.6 × 10⁻⁴",
+            "56 × 10⁻⁵",
+            "0.56 × 10⁻³"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5.6 × 10⁻⁴",
+          "explanation": "Decimal point moves 4 places right to get 5.6 → 5.6 × 10⁻⁴.",
+          "points": 15,
+          "objective": "Scientific notation"
+        }
+      ]
+    },
+    {
+      "id": "st_arith_l5",
+      "level": 5,
+      "title": "Percentages, Profit/Loss & Compound Growth",
+      "subject": "Percentages",
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "Calculate successive percentage multipliers",
+        "Solve profit/loss, discount, and compound interest problems"
+      ],
+      "sections": [
+        {
+          "title": "Multiplier Method",
+          "explanation": "An increase of p% multiplies by (1 + p/100); a decrease of p% multiplies by (1 - p/100).",
+          "formulaTex": "A = P\\left(1 + \\frac{r}{100}\\right)^t",
+          "solvedExamples": [
+            {
+              "problem": "A jacket price rises 25%, then is discounted 20%. Net % change?",
+              "steps": [
+                "1.25 × 0.80 = 1.00.",
+                "Net change = 0%."
+              ],
+              "answer": "0%"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sa_l5_q1",
+          "prompt": "A price increases by 25% and then decreases by 20%. Net percentage change?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "+5%",
+            "0%",
+            "-5%",
+            "+2.5%"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "0%",
+          "explanation": "Multiplier = 1.25 × 0.80 = 1.00 → 0% change.",
+          "points": 15,
+          "objective": "Successive percentages"
+        },
+        {
+          "id": "sa_l5_q2",
+          "prompt": "An item sells for 540 at a 20% profit. What was the cost price?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "432",
+            "450",
+            "480",
+            "500"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "450",
+          "explanation": "Cost × 1.20 = 540 → Cost = 540 ÷ 1.20 = 450.",
+          "points": 15,
+          "objective": "Reverse profit percentage"
+        },
+        {
+          "id": "sa_l5_q3",
+          "prompt": "Find compound interest on 1000 at 10% per annum for 2 years.",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "200",
+            "205",
+            "210",
+            "220"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "210",
+          "explanation": "Amount = 1000 × 1.1² = 1210; CI = 1210 - 1000 = 210.",
+          "points": 15,
+          "objective": "Compound interest"
+        },
+        {
+          "id": "sa_l5_q4",
+          "prompt": "A population grows from 4000 to 4600. What is the percentage increase?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "12%",
+            "15%",
+            "16%",
+            "20%"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "15%",
+          "explanation": "600 / 4000 = 0.15 = 15%.",
+          "points": 10,
+          "objective": "Percentage change"
+        },
+        {
+          "id": "sa_l5_q5",
+          "prompt": "A town shrinks by 10% each year. Starting at 10,000, population after 2 years?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "8000",
+            "8100",
+            "8200",
+            "9000"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "8100",
+          "explanation": "10,000 × 0.9 × 0.9 = 8100.",
+          "points": 20,
+          "objective": "Compound depreciation"
+        }
+      ]
+    },
+    {
+      "id": "st_arith_l6",
+      "level": 6,
+      "title": "Ratio, Direct & Inverse Proportion",
+      "subject": "Ratio and Proportion",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Combine ratios across shared terms A:B and B:C",
+        "Distinguish and compute direct and inverse variation"
+      ],
+      "sections": [
+        {
+          "title": "Direct vs. Inverse Variation",
+          "explanation": "Direct variation keeps y/x constant (more workers build more units). Inverse variation keeps x·y constant (more pumps empty a tank in less time).",
+          "formulaTex": "x_1 y_1 = x_2 y_2 \\quad (\\text{inverse})",
+          "solvedExamples": [
+            {
+              "problem": "6 pumps drain a pool in 4 hrs. How long for 8 identical pumps?",
+              "steps": [
+                "6 × 4 = 8 × t",
+                "t = 24 ÷ 8 = 3 hours."
+              ],
+              "answer": "3 hours"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sa_l6_q1",
+          "prompt": "6 identical pumps empty a tank in 4 hours. How long for 8 pumps?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2.5 hours",
+            "3 hours",
+            "3.5 hours",
+            "5.3 hours"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3 hours",
+          "explanation": "Inverse proportion: 6 × 4 = 8 × t → t = 3 hours.",
+          "points": 15,
+          "objective": "Inverse variation"
+        },
+        {
+          "id": "sa_l6_q2",
+          "prompt": "If A : B = 2 : 3 and B : C = 4 : 5, find A : C:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2 : 5",
+            "8 : 15",
+            "3 : 5",
+            "6 : 15"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "8 : 15",
+          "explanation": "Scale B to 12: A:B = 8:12 and B:C = 12:15 → A:C = 8 : 15.",
+          "points": 15,
+          "objective": "Compound ratios"
+        },
+        {
+          "id": "sa_l6_q3",
+          "prompt": "y is directly proportional to x. If y = 18 when x = 6, find y when x = 11.",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "27",
+            "30",
+            "33",
+            "36"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "33",
+          "explanation": "Constant k = 18/6 = 3; y = 3 × 11 = 33.",
+          "points": 10,
+          "objective": "Direct proportion"
+        },
+        {
+          "id": "sa_l6_q4",
+          "prompt": "Divide 900 in the ratio 2 : 3 : 4. What is the largest share?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "200",
+            "300",
+            "400",
+            "450"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "400",
+          "explanation": "Total parts = 9 → 100 each; largest share = 4 × 100 = 400.",
+          "points": 10,
+          "objective": "Three-way ratio split"
+        },
+        {
+          "id": "sa_l6_q5",
+          "prompt": "On a 1 : 50,000 map, two towns are 4 cm apart. Actual distance in km?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "0.2 km",
+            "2 km",
+            "5 km",
+            "20 km"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "2 km",
+          "explanation": "4 × 50,000 cm = 200,000 cm = 2000 m = 2 km.",
+          "points": 20,
+          "objective": "Map scale ratio"
         }
       ]
     }

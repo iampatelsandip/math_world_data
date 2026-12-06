@@ -1,110 +1,694 @@
 {
   "id": "adults_advanced_math",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "adults",
   "category": "advanced_math",
-  "title": "Discrete Math, Logic, Number Theory, Set Theory & Aptitude",
-  "summary": "Propositional logic, combinatorics, modular arithmetic, set operations, and quantitative aptitude.",
+  "title": "Discrete Math, Logic, Number Theory, Sets, Advanced Algebra & Aptitude",
+  "summary": "Comprehensive quantitative mastery spanning combinatorics, graph theory, modular primes, sets, formal logic, complex algebra, and aptitude.",
   "lessons": [
     {
       "id": "ad_adv_l1",
       "level": 1,
-      "title": "Discrete Mathematics, Sets & Logic",
-      "subject": "Discrete Math & Set Theory",
+      "title": "Discrete Mathematics: Combinatorics & Graph Theory",
+      "subject": "Discrete Mathematics",
       "estimatedMinutes": 14,
       "learningObjectives": [
-        "Apply De Morgan's laws and inclusion-exclusion",
-        "Compute combinations C(n, k) and truth tables"
+        "Distinguish permutations, combinations, and pigeonhole bounds",
+        "Apply handshaking lemma and Euler's planar graph formula"
       ],
       "sections": [
         {
-          "title": "Inclusion-Exclusion & Logic Implication",
-          "explanation": "For finite sets A and B, |A ∪ B| = |A| + |B| - |A ∩ B|. In propositional logic, P → Q is equivalent to ¬P ∨ Q and its contrapositive ¬Q → ¬P.",
-          "formulaTex": "|A \\cup B| = |A| + |B| - |A \\cap B|",
+          "title": "Counting Principles & Graphs",
+          "explanation": "Use n! / (r!(n-r)!) when order does not matter. In any simple graph, sum of vertex degrees equals 2|E|.",
+          "formulaTex": "\\binom{n}{r} = \\frac{n!}{r!(n-r)!}, \\quad \\sum_{v} \\deg(v) = 2|E|",
           "solvedExamples": [
             {
-              "problem": "If |A| = 18, |B| = 15, and |A ∩ B| = 6, find |A ∪ B|.",
-              "steps": ["18 + 15 - 6 = 27"],
-              "answer": "27"
+              "problem": "Compute C(8, 3)",
+              "steps": [
+                "(8 × 7 × 6) / (3 × 2 × 1) = 56."
+              ],
+              "answer": "56"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "ad_adv_q1",
-          "prompt": "How many subsets does a set with 5 elements have (including ∅ and itself)?",
+          "id": "adv_l1_q1",
+          "prompt": "Compute C(8, 3) (ways to pick a 3-person team from 8):",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["10", "25", "31", "32"],
-          "correctIndex": 3,
-          "correctAnswer": "32",
-          "explanation": "The power set of an n-element set has 2^n subsets; 2^5 = 32.",
-          "objective": "Determine power set cardinality",
-          "points": 15
+          "options": [
+            "24",
+            "56",
+            "112",
+            "336"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "56",
+          "explanation": "(8×7×6)/(3×2×1) = 56.",
+          "points": 15,
+          "objective": "Combinations"
         },
         {
-          "id": "ad_adv_q2",
-          "prompt": "Evaluate C(6, 2), the number of ways to choose 2 items from 6.",
+          "id": "adv_l1_q2",
+          "prompt": "How many distinct permutations of the letters in 'LEVEL'?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["12", "15", "30", "18"],
+          "options": [
+            "20",
+            "30",
+            "60",
+            "120"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "30",
+          "explanation": "5! / (2! × 2!) = 120 / 4 = 30.",
+          "points": 20,
+          "objective": "Multiset permutations"
+        },
+        {
+          "id": "adv_l1_q3",
+          "prompt": "A tree graph has 15 vertices. How many edges MUST it have?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "14",
+          "explanation": "Every connected tree on n vertices has exactly n - 1 = 14 edges.",
+          "points": 20,
+          "objective": "Tree graph theorem"
+        },
+        {
+          "id": "adv_l1_q4",
+          "prompt": "Every vertex in a 10-vertex graph has degree 3. Number of edges |E|?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "10",
+            "15",
+            "20",
+            "30"
+          ],
           "correctIndex": 1,
           "correctAnswer": "15",
-          "explanation": "C(6, 2) = (6 × 5) / (2 × 1) = 15.",
-          "objective": "Compute binomial coefficients",
-          "points": 15
+          "explanation": "Sum of degrees = 10 × 3 = 30 = 2|E| → |E| = 15.",
+          "points": 20,
+          "objective": "Handshaking lemma"
+        },
+        {
+          "id": "adv_l1_q5",
+          "prompt": "Minimum socks drawn in the dark from black/white/blue drawer to guarantee 2 matching socks:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "4",
+          "explanation": "By Pigeonhole Principle, 3 colors require 3 + 1 = 4 socks.",
+          "points": 20,
+          "objective": "Pigeonhole principle"
         }
       ]
     },
     {
       "id": "ad_adv_l2",
       "level": 2,
-      "title": "Number Theory & Quantitative Aptitude",
-      "subject": "Number Theory & Aptitude",
+      "title": "Number Theory: Primes, GCD & Modular Arithmetic",
+      "subject": "Number Theory",
       "estimatedMinutes": 14,
       "learningObjectives": [
-        "Apply Euclidean GCD and modular congruence",
-        "Solve compound interest and rate-work aptitude problems"
+        "Run Euclidean algorithm and compute modular inverses",
+        "Apply Fermat's Little Theorem and Euler's totient φ(n)"
       ],
       "sections": [
         {
-          "title": "GCD, Modular Arithmetic & Work Rates",
-          "explanation": "Using gcd(a, b) × lcm(a, b) = ab links divisors and multiples. For combined work rates, add individual rates 1/t₁ + 1/t₂ = 1/T.",
-          "formulaTex": "\\gcd(a,b) \\cdot \\operatorname{lcm}(a,b) = a \\cdot b",
+          "title": "Modular Arithmetic & Totients",
+          "explanation": "If p is prime and gcd(a, p) = 1, Fermat's Little Theorem states a^(p-1) ≡ 1 (mod p). Euler's totient counts integers 1..n coprime to n.",
+          "formulaTex": "a^{\\phi(n)} \\equiv 1 \\pmod{n}, \\quad \\phi(pq) = (p-1)(q-1)",
           "solvedExamples": [
             {
-              "problem": "Pipe A fills a tank in 3 hours and Pipe B in 6 hours. How fast together?",
-              "steps": ["Combined rate = 1/3 + 1/6 = 3/6 = 1/2 tank/hr", "Time = 2 hours"],
-              "answer": "2 hours"
+              "problem": "Compute 3¹⁰ mod 7",
+              "steps": [
+                "3⁶ ≡ 1 (mod 7).",
+                "3¹⁰ = 3⁶·3⁴ ≡ 81 ≡ 4 (mod 7)."
+              ],
+              "answer": "4"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "ad_adv_q3",
-          "prompt": "What is gcd(84, 36)?",
+          "id": "adv_l2_q1",
+          "prompt": "Find gcd(84, 30) via Euclidean Algorithm:",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["6", "12", "18", "4"],
-          "correctIndex": 1,
-          "correctAnswer": "12",
-          "explanation": "Euclidean algorithm: 84 = 2(36) + 12, and 36 = 3(12) + 0 → gcd = 12.",
-          "objective": "Apply Euclidean algorithm",
-          "points": 15
+          "difficulty": "easy",
+          "options": [
+            "2",
+            "3",
+            "6",
+            "12"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "6",
+          "explanation": "84 = 2(30) + 24; 30 = 1(24) + 6; 24 = 4(6) + 0 → gcd = 6.",
+          "points": 15,
+          "objective": "Euclidean algorithm"
         },
         {
-          "id": "ad_adv_q4",
-          "prompt": "Find 17² mod 5.",
+          "id": "adv_l2_q2",
+          "prompt": "Evaluate 3¹⁰ mod 7:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "1",
+            "2",
+            "4",
+            "5"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "4",
+          "explanation": "3⁶ ≡ 1 (mod 7) → 3⁴ = 81 = 11×7 + 4 ≡ 4.",
+          "points": 25,
+          "objective": "Fermat little theorem"
+        },
+        {
+          "id": "adv_l2_q3",
+          "prompt": "Compute Euler's totient φ(15):",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["1", "2", "3", "4"],
-          "correctIndex": 3,
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "8",
+          "explanation": "φ(3×5) = (3 - 1)(5 - 1) = 2 × 4 = 8.",
+          "points": 20,
+          "objective": "Euler totient"
+        },
+        {
+          "id": "adv_l2_q4",
+          "prompt": "Find the multiplicative inverse of 3 modulo 11:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "3",
+            "4",
+            "7",
+            "9"
+          ],
+          "correctIndex": 1,
           "correctAnswer": "4",
-          "explanation": "17 ≡ 2 (mod 5), so 17² ≡ 2² = 4 (mod 5).",
-          "objective": "Compute modular residues",
-          "points": 15
+          "explanation": "3 × 4 = 12 ≡ 1 (mod 11).",
+          "points": 20,
+          "objective": "Modular inverse"
+        },
+        {
+          "id": "adv_l2_q5",
+          "prompt": "How many trailing zeros are in 25! (factorial)?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "6",
+          "explanation": "Count factors of 5: ⌊25/5⌋ + ⌊25/25⌋ = 5 + 1 = 6.",
+          "points": 25,
+          "objective": "Legendre formula"
+        }
+      ]
+    },
+    {
+      "id": "ad_adv_l3",
+      "level": 3,
+      "title": "Set Theory: Power Sets, Relations & De Morgan's Laws",
+      "subject": "Set Theory",
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "Calculate power set cardinality and Cartesian products",
+        "Identify equivalence relations (reflexive, symmetric, transitive)"
+      ],
+      "sections": [
+        {
+          "title": "Set Operations & Relations",
+          "explanation": "Power set P(S) contains 2^|S| subsets. De Morgan's laws invert union and intersection under complementation.",
+          "formulaTex": "|\\mathcal{P}(S)| = 2^{|S|}, \\quad (A \\cup B)' = A' \\cap B'",
+          "solvedExamples": [
+            {
+              "problem": "Number of proper subsets of S = {a, b, c, d}",
+              "steps": [
+                "Total subsets = 2⁴ = 16; proper subsets exclude S itself → 15."
+              ],
+              "answer": "15"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "adv_l3_q1",
+          "prompt": "How many total subsets are in Power Set P(S) if |S| = 5?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "10",
+            "16",
+            "25",
+            "32"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "32",
+          "explanation": "2⁵ = 32 subsets.",
+          "points": 15,
+          "objective": "Power set cardinality"
+        },
+        {
+          "id": "adv_l3_q2",
+          "prompt": "By De Morgan's Law, (A ∪ B)' equals:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "A' ∪ B'",
+            "A' ∩ B'",
+            "A ∩ B",
+            "(A ∩ B)'"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "A' ∩ B'",
+          "explanation": "Complement turns union into intersection: A' ∩ B'.",
+          "points": 15,
+          "objective": "De Morgan laws"
+        },
+        {
+          "id": "adv_l3_q3",
+          "prompt": "If |A| = 3 and |B| = 4, find |A × B| (Cartesian product):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "7",
+            "12",
+            "64",
+            "81"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "12",
+          "explanation": "|A × B| = 3 × 4 = 12 ordered pairs.",
+          "points": 15,
+          "objective": "Cartesian product"
+        },
+        {
+          "id": "adv_l3_q4",
+          "prompt": "If A ⊆ B and |B| = 10, |A| = 4, what is |B - A|?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "4",
+            "6",
+            "10",
+            "14"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "6",
+          "explanation": "10 - 4 = 6 elements in B but not A.",
+          "points": 15,
+          "objective": "Set difference"
+        },
+        {
+          "id": "adv_l3_q5",
+          "prompt": "Which property makes a relation EQUIVALENCE alongside symmetry & transitivity?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Antisymmetry",
+            "Reflexivity",
+            "Irreflexivity",
+            "Totality"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Reflexivity",
+          "explanation": "An equivalence relation is reflexive, symmetric, and transitive.",
+          "points": 20,
+          "objective": "Equivalence relations"
+        }
+      ]
+    },
+    {
+      "id": "ad_adv_l4",
+      "level": 4,
+      "title": "Mathematical Logic: Connectives, Truth Tables & Quantifiers",
+      "subject": "Mathematical Logic",
+      "estimatedMinutes": 13,
+      "learningObjectives": [
+        "Evaluate implications P → Q, contrapositives, and tautologies",
+        "Negate universal and existential statements accurately"
+      ],
+      "sections": [
+        {
+          "title": "Propositional & Predicate Equivalence",
+          "explanation": "P → Q is false ONLY when P is true and Q is false (logically identical to ¬P ∨ Q and its contrapositive ¬Q → ¬P).",
+          "formulaTex": "(P \\to Q) \\equiv (\\neg P \\lor Q) \\equiv (\\neg Q \\to \\neg P)",
+          "solvedExamples": [
+            {
+              "problem": "Negate: ∀x ∈ ℝ, x² ≥ 0",
+              "steps": [
+                "Flip ∀ to ∃ and negate predicate: ∃x ∈ ℝ, x² < 0."
+              ],
+              "answer": "∃x ∈ ℝ, x² < 0"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "adv_l4_q1",
+          "prompt": "When is the implication P → Q FALSE?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "P true, Q false",
+            "P false, Q true",
+            "P false, Q false",
+            "Never"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "P true, Q false",
+          "explanation": "An implication fails ONLY when hypothesis P holds yet conclusion Q fails.",
+          "points": 15,
+          "objective": "Implication truth table"
+        },
+        {
+          "id": "adv_l4_q2",
+          "prompt": "Negation of ¬(∃x, P(x)):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "∃x, ¬P(x)",
+            "∀x, ¬P(x)",
+            "∀x, P(x)",
+            "¬∀x, P(x)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "∀x, ¬P(x)",
+          "explanation": "Negating 'there exists' gives 'for all not': ∀x, ¬P(x).",
+          "points": 20,
+          "objective": "Quantifier negation"
+        },
+        {
+          "id": "adv_l4_q3",
+          "prompt": "Which expression is ALWAYS a tautology?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "P ∧ ¬P",
+            "P ∨ ¬P",
+            "P → ¬P",
+            "(P ∧ Q) ↔ P"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "P ∨ ¬P",
+          "explanation": "Law of Excluded Middle: P ∨ ¬P is true for every truth assignment.",
+          "points": 15,
+          "objective": "Tautologies"
+        },
+        {
+          "id": "adv_l4_q4",
+          "prompt": "P → Q is logically equivalent to:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Q → P",
+            "¬P → ¬Q",
+            "¬Q → ¬P",
+            "P ↔ Q"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "¬Q → ¬P",
+          "explanation": "Contrapositive ¬Q → ¬P always matches P → Q.",
+          "points": 20,
+          "objective": "Contrapositive"
+        },
+        {
+          "id": "adv_l4_q5",
+          "prompt": "Valid inference rule: From (P → Q) and ¬Q, conclude ¬P. Name?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "Modus Ponens",
+            "Modus Tollens",
+            "Affirming Consequent",
+            "Disjunctive Syllogism"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Modus Tollens",
+          "explanation": "Denying the consequent Q yields ¬P by Modus Tollens.",
+          "points": 25,
+          "objective": "Inference rules"
+        }
+      ]
+    },
+    {
+      "id": "ad_adv_l5",
+      "level": 5,
+      "title": "Advanced Algebra: Complex Numbers, Logs & Infinite Series",
+      "subject": "Advanced Algebra",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Perform complex arithmetic, moduli, and Euler powers iⁿ",
+        "Solve logarithmic equations and infinite geometric series"
+      ],
+      "sections": [
+        {
+          "title": "Complex Plane & Convergent Series",
+          "explanation": "Complex modulus |a + bi| = √(a² + b²). An infinite geometric series converges to a/(1 - r) whenever |r| < 1.",
+          "formulaTex": "S_\\infty = \\frac{a}{1 - r} \\; (|r| < 1), \\quad |a + bi| = \\sqrt{a^2 + b^2}",
+          "solvedExamples": [
+            {
+              "problem": "Compute 1 + 1/3 + 1/9 + 1/27 + ...",
+              "steps": [
+                "a = 1, r = 1/3.",
+                "S = 1 / (1 - 1/3) = 3/2."
+              ],
+              "answer": "3/2"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "adv_l5_q1",
+          "prompt": "Evaluate modulus |3 - 4i|:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "1",
+            "5",
+            "7",
+            "25"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5",
+          "explanation": "√(3² + (-4)²) = √25 = 5.",
+          "points": 15,
+          "objective": "Complex modulus"
+        },
+        {
+          "id": "adv_l5_q2",
+          "prompt": "Compute i²⁵ where i² = -1:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1",
+            "-1",
+            "i",
+            "-i"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "i",
+          "explanation": "25 = 4×6 + 1 → i²⁵ = i¹ = i.",
+          "points": 20,
+          "objective": "Powers of i"
+        },
+        {
+          "id": "adv_l5_q3",
+          "prompt": "Evaluate log₃(81) - log₂(8):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "4"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1",
+          "explanation": "4 - 3 = 1.",
+          "points": 15,
+          "objective": "Logarithms"
+        },
+        {
+          "id": "adv_l5_q4",
+          "prompt": "Sum the infinite geometric series 1 + 1/3 + 1/9 + ...:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "4/3",
+            "3/2",
+            "2",
+            "3"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3/2",
+          "explanation": "a = 1, r = 1/3 → 1 / (2/3) = 3/2.",
+          "points": 20,
+          "objective": "Infinite geometric series"
+        },
+        {
+          "id": "adv_l5_q5",
+          "prompt": "Solve log₂(x) + log₂(x - 2) = 3 (x > 2):",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "4",
+          "explanation": "x(x - 2) = 2³ = 8 → x² - 2x - 8 = 0 → x = 4.",
+          "points": 25,
+          "objective": "Logarithmic equations"
+        }
+      ]
+    },
+    {
+      "id": "ad_adv_l6",
+      "level": 6,
+      "title": "Quantitative Aptitude: Speed, Work, Mixtures & Growth",
+      "subject": "Aptitude Mathematics",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Apply harmonic mean for round-trip average speeds",
+        "Solve combined work-rate and concentration mixture problems"
+      ],
+      "sections": [
+        {
+          "title": "Rate & Mixture Frameworks",
+          "explanation": "Add rates (not times!) when workers or pipes act together. Equal-distance round-trip average speed is the harmonic mean 2v₁v₂/(v₁ + v₂).",
+          "formulaTex": "v_{\\text{avg}} = \\frac{2v_1 v_2}{v_1 + v_2}, \\quad \\frac{1}{T} = \\frac{1}{t_1} + \\frac{1}{t_2}",
+          "solvedExamples": [
+            {
+              "problem": "Drive out at 40 km/h and return same route at 60 km/h. Average speed?",
+              "steps": [
+                "2(40)(60) / (40 + 60) = 4800 / 100 = 48 km/h."
+              ],
+              "answer": "48 km/h"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "adv_l6_q1",
+          "prompt": "Travel A→B at 40 km/h and return B→A at 60 km/h. Overall average speed?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "45 km/h",
+            "48 km/h",
+            "50 km/h",
+            "52 km/h"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "48 km/h",
+          "explanation": "2×40×60 / (40+60) = 48 km/h.",
+          "points": 20,
+          "objective": "Harmonic speed"
+        },
+        {
+          "id": "adv_l6_q2",
+          "prompt": "Pipe A fills a tank in 6 hours; Pipe B in 12 hours. Together?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "3 hours",
+            "4 hours",
+            "4.5 hours",
+            "9 hours"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4 hours",
+          "explanation": "1/6 + 1/12 = 3/12 = 1/4 → 4 hours.",
+          "points": 15,
+          "objective": "Combined rates"
+        },
+        {
+          "id": "adv_l6_q3",
+          "prompt": "Mix 20 L of 10% salt with 30 L of 20% salt. Resulting concentration?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "14%",
+            "15%",
+            "16%",
+            "18%"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "16%",
+          "explanation": "Total salt = 2 + 6 = 8 L in 50 L → 8/50 = 16%.",
+          "points": 20,
+          "objective": "Alligation mixtures"
+        },
+        {
+          "id": "adv_l6_q4",
+          "prompt": "A 150 m train moving at 72 km/h passes a pole in how many seconds?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "5 s",
+            "7.5 s",
+            "10 s",
+            "12 s"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "7.5 s",
+          "explanation": "72 km/h = 20 m/s; t = 150 / 20 = 7.5 s.",
+          "points": 20,
+          "objective": "Train relative motion"
+        },
+        {
+          "id": "adv_l6_q5",
+          "prompt": "Money doubles in 6 years at compound interest. When does it become 8× original sum?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "12 years",
+            "18 years",
+            "24 years",
+            "36 years"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "18 years",
+          "explanation": "8 = 2³ requires 3 doubling periods: 3 × 6 = 18 years.",
+          "points": 25,
+          "objective": "Exponential doubling"
         }
       ]
     }

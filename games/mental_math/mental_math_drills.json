@@ -1,55 +1,341 @@
 {
   "id": "games_mental_math",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "students",
   "title": "Mental Math Speed Drills",
   "games": [
     {
       "gameId": "mental_math_sprint",
       "title": "Mental Math Sprint",
-      "instructions": "Solve rapid arithmetic and percentage expressions using mental shortcuts.",
+      "instructions": "Calculate percentages, squares, mental products, and algebraic shortcuts quickly!",
       "levels": [
         {
           "level": 1,
-          "difficulty": "medium",
+          "difficulty": "easy",
           "timeLimitSeconds": 45,
-          "targetScore": 40,
+          "targetScore": 50,
           "questions": [
             {
-              "id": "mms_1",
-              "prompt": "Calculate 15% of 200.",
+              "id": "mms_l1_1",
+              "prompt": "Compute 15 × 12:",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["20", "25", "30", "35"],
+              "options": [
+                "160",
+                "170",
+                "180",
+                "190"
+              ],
               "correctIndex": 2,
-              "correctAnswer": "30",
-              "explanation": "10% of 200 is 20, 5% is 10, so 15% is 20 + 10 = 30.",
-              "objective": "Benchmark percentages",
-              "points": 15
+              "correctAnswer": "180",
+              "explanation": "15 × 10 + 15 × 2 = 150 + 30 = 180.",
+              "points": 15,
+              "objective": "Mental multiplication"
             },
             {
-              "id": "mms_2",
-              "prompt": "Compute 25 × 16 mentally.",
+              "id": "mms_l1_2",
+              "prompt": "What is 25% of 240?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "50",
+                "60",
+                "75",
+                "80"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "60",
+              "explanation": "240 ÷ 4 = 60.",
+              "points": 15,
+              "objective": "Percentage shortcut"
+            },
+            {
+              "id": "mms_l1_3",
+              "prompt": "Evaluate 19²:",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "321",
+                "341",
+                "361",
+                "381"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "361",
+              "explanation": "(20 - 1)² = 400 - 40 + 1 = 361.",
+              "points": 15,
+              "objective": "Rapid squaring"
+            },
+            {
+              "id": "mms_l1_4",
+              "prompt": "Compute 325 + 475:",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "780",
+                "790",
+                "800",
+                "810"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "800",
+              "explanation": "25 + 75 = 100; 300 + 400 + 100 = 800.",
+              "points": 10,
+              "objective": "Friendly sums"
+            },
+            {
+              "id": "mms_l1_5",
+              "prompt": "Compute 1000 - 436:",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "554",
+                "564",
+                "574",
+                "664"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "564",
+              "explanation": "436 + 564 = 1000.",
+              "points": 15,
+              "objective": "Complement to 1000"
+            },
+            {
+              "id": "mms_l1_6",
+              "prompt": "What is 14 × 11?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "144",
+                "154",
+                "164",
+                "141"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "154",
+              "explanation": "14 × 10 + 14 = 154.",
+              "points": 10,
+              "objective": "×11 trick"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 45,
+          "targetScore": 75,
+          "questions": [
+            {
+              "id": "mms_l2_1",
+              "prompt": "Compute 18% of 50:",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["350", "400", "425", "360"],
-              "correctIndex": 1,
-              "correctAnswer": "400",
-              "explanation": "25 × 16 = (25 × 4) × 4 = 100 × 4 = 400.",
-              "objective": "Factorization shortcut",
-              "points": 15
+              "options": [
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9",
+              "explanation": "18% of 50 = 50% of 18 = 9.",
+              "points": 15,
+              "objective": "Symmetric percent trick"
             },
             {
-              "id": "mms_3",
-              "prompt": "Evaluate 99 × 14.",
+              "id": "mms_l2_2",
+              "prompt": "Compute 35²:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "1025",
+                "1125",
+                "1225",
+                "1325"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "1225",
+              "explanation": "3 × 4 = 12 followed by 25 → 1225.",
+              "points": 15,
+              "objective": "Squaring numbers ending in 5"
+            },
+            {
+              "id": "mms_l2_3",
+              "prompt": "Evaluate 29 × 31:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "889",
+                "899",
+                "901",
+                "909"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "899",
+              "explanation": "(30 - 1)(30 + 1) = 900 - 1 = 899.",
+              "points": 20,
+              "objective": "Difference of squares"
+            },
+            {
+              "id": "mms_l2_4",
+              "prompt": "Divide 648 ÷ 12:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "52",
+                "54",
+                "56",
+                "58"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "54",
+              "explanation": "600 ÷ 12 = 50 and 48 ÷ 12 = 4 → 54.",
+              "points": 15,
+              "objective": "Mental division"
+            },
+            {
+              "id": "mms_l2_5",
+              "prompt": "What is 12.5% of 320?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "32",
+                "40",
+                "45",
+                "48"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "40",
+              "explanation": "12.5% = 1/8; 320 ÷ 8 = 40.",
+              "points": 20,
+              "objective": "Fraction-percent equivalence"
+            },
+            {
+              "id": "mms_l2_6",
+              "prompt": "Compute 48 × 25:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "1100",
+                "1200",
+                "1250",
+                "1400"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "1200",
+              "explanation": "48 × (100/4) = 12 × 100 = 1200.",
+              "points": 15,
+              "objective": "Multiply by 25 trick"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 40,
+          "targetScore": 100,
+          "questions": [
+            {
+              "id": "mms_l3_1",
+              "prompt": "Compute 103 × 107:",
               "type": "mcq",
               "difficulty": "hard",
-              "options": ["1376", "1386", "1396", "1406"],
+              "options": [
+                "10921",
+                "11021",
+                "11121",
+                "11221"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "1386",
-              "explanation": "(100 - 1) × 14 = 1400 - 14 = 1386.",
-              "objective": "Distributive mental math",
-              "points": 20
+              "correctAnswer": "11021",
+              "explanation": "(100+3)(100+7) = 10000 + 1000 + 21 = 11021.",
+              "points": 25,
+              "objective": "Near-100 shortcut"
+            },
+            {
+              "id": "mms_l3_2",
+              "prompt": "Evaluate √(14² + 48²):",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "49",
+                "50",
+                "52",
+                "54"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "50",
+              "explanation": "Double of (7, 24, 25) Pythagorean triple → 2 × 25 = 50.",
+              "points": 25,
+              "objective": "Scaled triples"
+            },
+            {
+              "id": "mms_l3_3",
+              "prompt": "What is 37.5% of 160?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "48",
+                "54",
+                "60",
+                "64"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "60",
+              "explanation": "37.5% = 3/8; (160 ÷ 8) × 3 = 60.",
+              "points": 20,
+              "objective": "Eighths percents"
+            },
+            {
+              "id": "mms_l3_4",
+              "prompt": "Evaluate 99² + 99:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "9801",
+                "9899",
+                "9900",
+                "9999"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9900",
+              "explanation": "99(99 + 1) = 99 × 100 = 9900.",
+              "points": 20,
+              "objective": "Factoring shortcut"
+            },
+            {
+              "id": "mms_l3_5",
+              "prompt": "Compute 1 + 2 + 3 + ... + 20:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "190",
+                "200",
+                "210",
+                "220"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "210",
+              "explanation": "20 × 21 / 2 = 210.",
+              "points": 20,
+              "objective": "Gauss sum"
+            },
+            {
+              "id": "mms_l3_6",
+              "prompt": "Evaluate (45² - 35²) ÷ 10:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "70",
+                "80",
+                "90",
+                "100"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "80",
+              "explanation": "(45 - 35)(45 + 35) ÷ 10 = 10 × 80 ÷ 10 = 80.",
+              "points": 25,
+              "objective": "Algebraic cancellation"
             }
           ]
         }

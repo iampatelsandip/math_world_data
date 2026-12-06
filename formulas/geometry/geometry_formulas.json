@@ -1,24 +1,112 @@
 {
   "id": "formulas_geometry",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "category": "geometry",
-  "title": "Geometry & Mensuration Formulas",
+  "title": "Geometry, Coordinate & Mensuration Formulas",
   "formulas": [
     {
-      "id": "f_circle_area",
-      "name": "Circle Area & Circumference",
-      "expressionTex": "A = \\pi r^2, \\quad C = 2\\pi r",
-      "plainText": "A = πr², C = 2πr",
-      "variables": [{ "symbol": "r", "meaning": "Circle radius" }],
-      "example": "r = 5 → A = 25π ≈ 78.54"
+      "id": "f_pythag",
+      "name": "Pythagorean Theorem",
+      "expressionTex": "a^2 + b^2 = c^2",
+      "plainText": "a^2 + b^2 = c^2",
+      "variables": [
+        {
+          "symbol": "c",
+          "meaning": "Hypotenuse"
+        }
+      ],
+      "example": "5² + 12² = 13²."
     },
     {
-      "id": "f_sphere_vol",
+      "id": "f_circle",
+      "name": "Circle Area & Circumference",
+      "expressionTex": "A = \\pi r^2, \\quad C = 2\\pi r",
+      "plainText": "A = pi*r^2, C = 2*pi*r",
+      "variables": [
+        {
+          "symbol": "r",
+          "meaning": "Radius"
+        }
+      ],
+      "example": "r = 7 → C ≈ 44, A ≈ 154."
+    },
+    {
+      "id": "f_dist",
+      "name": "Euclidean Distance",
+      "expressionTex": "d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}",
+      "plainText": "d = sqrt((x2-x1)^2 + (y2-y1)^2)",
+      "variables": [
+        {
+          "symbol": "(x,y)",
+          "meaning": "Cartesian coordinates"
+        }
+      ],
+      "example": "d((1,2),(7,10)) = 10."
+    },
+    {
+      "id": "f_slope",
+      "name": "Line Slope & Perpendicularity",
+      "expressionTex": "m = \\frac{y_2 - y_1}{x_2 - x_1}, \\quad m_1 m_2 = -1",
+      "plainText": "m = (y2-y1)/(x2-x1); perp: m1*m2 = -1",
+      "variables": [
+        {
+          "symbol": "m",
+          "meaning": "Line slope"
+        }
+      ],
+      "example": "Perpendicular to m=2 has m=-1/2."
+    },
+    {
+      "id": "f_heron",
+      "name": "Heron's Triangle Area",
+      "expressionTex": "A = \\sqrt{s(s-a)(s-b)(s-c)}, \\; s = \\frac{a+b+c}{2}",
+      "plainText": "A = sqrt(s*(s-a)*(s-b)*(s-c))",
+      "variables": [
+        {
+          "symbol": "s",
+          "meaning": "Semi-perimeter"
+        }
+      ],
+      "example": "3-4-5: s=6 → √(6×3×2×1) = 6."
+    },
+    {
+      "id": "f_cyl",
+      "name": "Cylinder Volume & Surface Area",
+      "expressionTex": "V = \\pi r^2 h, \\quad \\text{TSA} = 2\\pi r(r + h)",
+      "plainText": "V = pi*r^2*h, TSA = 2*pi*r*(r+h)",
+      "variables": [
+        {
+          "symbol": "h",
+          "meaning": "Cylinder height"
+        }
+      ],
+      "example": "r=3, h=10 → V = 90π."
+    },
+    {
+      "id": "f_cone",
+      "name": "Right Cone Volume & Curved Area",
+      "expressionTex": "V = \\frac{1}{3}\\pi r^2 h, \\quad l = \\sqrt{r^2 + h^2}",
+      "plainText": "V = (1/3)*pi*r^2*h, slant l = sqrt(r^2+h^2)",
+      "variables": [
+        {
+          "symbol": "l",
+          "meaning": "Slant height"
+        }
+      ],
+      "example": "r=3, h=4 → l=5, V=12π."
+    },
+    {
+      "id": "f_sphere",
       "name": "Sphere Volume & Surface Area",
       "expressionTex": "V = \\frac{4}{3}\\pi r^3, \\quad S = 4\\pi r^2",
-      "plainText": "V = (4/3)πr³, S = 4πr²",
-      "variables": [{ "symbol": "r", "meaning": "Sphere radius" }],
-      "example": "r = 3 → V = 36π, S = 36π"
+      "plainText": "V = (4/3)*pi*r^3, SA = 4*pi*r^2",
+      "variables": [
+        {
+          "symbol": "r",
+          "meaning": "Sphere radius"
+        }
+      ],
+      "example": "r=3 → V=36π, SA=36π."
     }
   ]
 }

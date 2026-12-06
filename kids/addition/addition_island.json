@@ -1,35 +1,36 @@
 {
   "id": "kids_addition_island",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "kids",
   "category": "addition",
   "worldName": "Addition Island",
   "ageBand": "6-7",
-  "title": "Addition Island: Joining & Number Bonds",
-  "summary": "Build fluent mental addition with single-digit sums, making 10, two-digit sums, and story problems.",
+  "title": "Addition Island: Number Bonds & Regrouping",
+  "summary": "Build fast mental addition using number bonds to 10, place value sums, carrying tens, and story problems.",
   "lessons": [
     {
       "id": "ai_l1",
       "level": 1,
-      "title": "Making 10 & Quick Sums",
+      "title": "Making 10 & Single-Digit Sums",
       "subject": "Addition",
       "estimatedMinutes": 6,
       "learningObjectives": [
-        "Add two numbers fluently using counting on and making 10"
+        "Memorize number pairs that make 10",
+        "Bridge through 10 for fast addition"
       ],
       "sections": [
         {
           "title": "Bridge Through 10",
-          "explanation": "To add numbers like 8 + 5 easily, split 5 into 2 + 3. First make 10 (8 + 2 = 10), then add the remaining 3 to get 13.",
+          "explanation": "Split the smaller number to complete 10 first, then add the leftover part. For 8 + 5, split 5 into 2 + 3: (8 + 2) + 3 = 13.",
           "solvedExamples": [
             {
-              "problem": "8 + 5 = ?",
+              "problem": "9 + 6",
               "steps": [
-                "8 needs 2 to make 10",
-                "Split 5 into 2 + 3",
-                "10 + 3 = 13"
+                "9 needs 1 to make 10.",
+                "Split 6 = 1 + 5.",
+                "10 + 5 = 15."
               ],
-              "answer": "13"
+              "answer": "15"
             }
           ]
         }
@@ -37,64 +38,114 @@
       "practiceQuestions": [
         {
           "id": "ai_l1_q1",
-          "prompt": "What is 7 + 6?",
+          "prompt": "Which number pairs with 4 to make 10?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["12", "13", "14", "11"],
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "13",
-          "explanation": "Split 6 into 3 + 3. Then 7 + 3 = 10, and 10 + 3 = 13.",
-          "objective": "Bridge through ten",
-          "points": 10
+          "correctAnswer": "6",
+          "explanation": "4 + 6 = 10.",
+          "points": 10,
+          "objective": "Bonds to 10"
         },
         {
           "id": "ai_l1_q2",
-          "prompt": "Maya has 9 seashells and finds 8 more. How many seashells does she have now?",
+          "prompt": "What is 8 + 5?",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["16", "17", "18", "15"],
+          "difficulty": "easy",
+          "options": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "17",
-          "explanation": "9 + 1 = 10, and 8 - 1 = 7 left over, so 10 + 7 = 17.",
-          "objective": "Solve addition word problems",
-          "points": 15
+          "correctAnswer": "13",
+          "explanation": "8 + 2 = 10, plus 3 = 13.",
+          "points": 10,
+          "objective": "Bridge through 10"
         },
         {
           "id": "ai_l1_q3",
-          "prompt": "Which number makes 10 when added to 4?",
+          "prompt": "Find 7 + 7 (doubles fact):",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["5", "6", "7", "4"],
+          "options": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "6",
-          "explanation": "4 + 6 = 10 is a ten-complement pair.",
-          "objective": "Recall number bonds to 10",
-          "points": 10
+          "correctAnswer": "14",
+          "explanation": "Double 7 is 7 + 7 = 14.",
+          "points": 10,
+          "objective": "Doubles addition"
+        },
+        {
+          "id": "ai_l1_q4",
+          "prompt": "What is 9 + 7?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "16",
+          "explanation": "9 + 1 = 10, and 10 + 6 = 16.",
+          "points": 10,
+          "objective": "Bridge through 10"
+        },
+        {
+          "id": "ai_l1_q5",
+          "prompt": "Mia collects 6 shells and Sam finds 8 shells. How many in total?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "13",
+            "14",
+            "15",
+            "12"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "14",
+          "explanation": "6 + 8 = 14 shells.",
+          "points": 10,
+          "objective": "Single-digit word problem"
         }
       ]
     },
     {
       "id": "ai_l2",
       "level": 2,
-      "title": "Two-Digit Addition",
-      "subject": "Place Value Addition",
+      "title": "Two-Digit Addition (Place Value)",
+      "subject": "Addition",
       "estimatedMinutes": 7,
       "learningObjectives": [
-        "Add two-digit numbers by grouping tens and ones"
+        "Add tens with tens and ones with ones",
+        "Use zero and commutative properties"
       ],
       "sections": [
         {
-          "title": "Add Tens and Ones",
-          "explanation": "Break each two-digit number into tens and ones. Add the tens together, add the ones together, and combine the results.",
+          "title": "Add Tens, Then Ones",
+          "explanation": "Break two-digit numbers into tens and ones: 24 + 32 = (20 + 30) + (4 + 2) = 56.",
           "solvedExamples": [
             {
-              "problem": "24 + 35 = ?",
+              "problem": "31 + 26",
               "steps": [
-                "Tens: 20 + 30 = 50",
-                "Ones: 4 + 5 = 9",
-                "50 + 9 = 59"
+                "Tens: 30 + 20 = 50.",
+                "Ones: 1 + 6 = 7.",
+                "50 + 7 = 57."
               ],
-              "answer": "59"
+              "answer": "57"
             }
           ]
         }
@@ -102,39 +153,317 @@
       "practiceQuestions": [
         {
           "id": "ai_l2_q1",
-          "prompt": "What is 23 + 15?",
+          "prompt": "What is 23 + 14?",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["37", "38", "39", "48"],
+          "difficulty": "easy",
+          "options": [
+            "36",
+            "37",
+            "38",
+            "47"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "38",
-          "explanation": "Tens: 20 + 10 = 30. Ones: 3 + 5 = 8. Total: 30 + 8 = 38.",
-          "objective": "Add two-digit numbers without regrouping",
-          "points": 15
+          "correctAnswer": "37",
+          "explanation": "20 + 10 = 30 and 3 + 4 = 7 → 37.",
+          "points": 10,
+          "objective": "Place value addition"
         },
         {
           "id": "ai_l2_q2",
-          "prompt": "What is 28 + 16?",
+          "prompt": "Calculate 45 + 30:",
           "type": "mcq",
-          "difficulty": "hard",
-          "options": ["34", "44", "42", "46"],
-          "correctIndex": 1,
-          "correctAnswer": "44",
-          "explanation": "Ones: 8 + 6 = 14 (1 ten and 4 ones). Tens: 20 + 10 + 10 = 40. Total: 44.",
-          "objective": "Add two-digit numbers with regrouping",
-          "points": 20
+          "difficulty": "easy",
+          "options": [
+            "65",
+            "70",
+            "75",
+            "85"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "75",
+          "explanation": "Adding 3 tens to 4 tens gives 75.",
+          "points": 10,
+          "objective": "Adding multiples of 10"
         },
         {
           "id": "ai_l2_q3",
-          "prompt": "A basket has 32 red balls and 20 blue balls. How many balls in total?",
+          "prompt": "What is 52 + 0?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["42", "52", "50", "62"],
-          "correctIndex": 1,
+          "options": [
+            "0",
+            "50",
+            "52",
+            "53"
+          ],
+          "correctIndex": 2,
           "correctAnswer": "52",
-          "explanation": "Adding 20 adds 2 tens: 32 + 20 = 52.",
-          "objective": "Add multiples of 10",
-          "points": 10
+          "explanation": "Adding zero leaves the number unchanged: 52.",
+          "points": 10,
+          "objective": "Additive identity"
+        },
+        {
+          "id": "ai_l2_q4",
+          "prompt": "If 18 + 21 = 39, what is 21 + 18?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "38",
+            "39",
+            "40",
+            "29"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "39",
+          "explanation": "Order does not change the sum: 21 + 18 = 39.",
+          "points": 10,
+          "objective": "Commutative property"
+        },
+        {
+          "id": "ai_l2_q5",
+          "prompt": "Find 61 + 28:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "88",
+            "89",
+            "90",
+            "79"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "89",
+          "explanation": "60 + 20 = 80 and 1 + 8 = 9 → 89.",
+          "points": 15,
+          "objective": "Two-digit addition"
+        }
+      ]
+    },
+    {
+      "id": "ai_l3",
+      "level": 3,
+      "title": "Addition with Carrying (Regrouping)",
+      "subject": "Addition",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Trade 10 ones for 1 ten when ones sum to 10 or more",
+        "Add two-digit numbers accurately with regrouping"
+      ],
+      "sections": [
+        {
+          "title": "Trading 10 Ones for 1 Ten",
+          "explanation": "Add ones first. If the ones sum to 10 or more, keep the extra ones digit and carry 1 ten into the tens column.",
+          "solvedExamples": [
+            {
+              "problem": "28 + 15",
+              "steps": [
+                "Ones: 8 + 5 = 13 (write 3, carry 1 ten).",
+                "Tens: 2 + 1 + 1 = 4 tens.",
+                "Total = 43."
+              ],
+              "answer": "43"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ai_l3_q1",
+          "prompt": "What is 27 + 16?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "33",
+            "43",
+            "44",
+            "53"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "43",
+          "explanation": "7 + 6 = 13 (write 3, carry 1); 2 + 1 + 1 = 4 tens → 43.",
+          "points": 15,
+          "objective": "Regroup ones to tens"
+        },
+        {
+          "id": "ai_l3_q2",
+          "prompt": "Calculate 39 + 25:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "54",
+            "63",
+            "64",
+            "65"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "64",
+          "explanation": "39 + 1 = 40; 40 + 24 = 64.",
+          "points": 15,
+          "objective": "Two-digit regrouping"
+        },
+        {
+          "id": "ai_l3_q3",
+          "prompt": "What is 48 + 47?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "85",
+            "94",
+            "95",
+            "96"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "95",
+          "explanation": "8 + 7 = 15 (write 5, carry 1); 4 + 4 + 1 = 9 → 95.",
+          "points": 15,
+          "objective": "Two-digit regrouping"
+        },
+        {
+          "id": "ai_l3_q4",
+          "prompt": "Find 56 + 38:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "84",
+            "94",
+            "95",
+            "104"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "94",
+          "explanation": "6 + 8 = 14 → 90 + 4 = 94.",
+          "points": 15,
+          "objective": "Regrouping fluency"
+        },
+        {
+          "id": "ai_l3_q5",
+          "prompt": "What is 65 + 35?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "90",
+            "95",
+            "100",
+            "105"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "100",
+          "explanation": "60 + 30 = 90 and 5 + 5 = 10 → 100.",
+          "points": 15,
+          "objective": "Making 100"
+        }
+      ]
+    },
+    {
+      "id": "ai_l4",
+      "level": 4,
+      "title": "Three-Number Sums & Word Problems",
+      "subject": "Word Problems",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Group compatible addends to simplify three-number addition",
+        "Solve two-step addition word problems"
+      ],
+      "sections": [
+        {
+          "title": "Look for Friendly Pairs First",
+          "explanation": "When adding three numbers, look for two numbers that add to a multiple of 10 first.",
+          "solvedExamples": [
+            {
+              "problem": "14 + 27 + 16",
+              "steps": [
+                "Notice 14 + 16 = 30.",
+                "30 + 27 = 57."
+              ],
+              "answer": "57"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ai_l4_q1",
+          "prompt": "Find 15 + 28 + 15:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "48",
+            "53",
+            "58",
+            "68"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "58",
+          "explanation": "15 + 15 = 30, then 30 + 28 = 58.",
+          "points": 15,
+          "objective": "Grouping addends"
+        },
+        {
+          "id": "ai_l4_q2",
+          "prompt": "A library shelf has 124 books. Another 53 books are added. How many books?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "167",
+            "177",
+            "187",
+            "176"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "177",
+          "explanation": "124 + 53 = 177 books.",
+          "points": 15,
+          "objective": "Three-digit addition"
+        },
+        {
+          "id": "ai_l4_q3",
+          "prompt": "Ravi scores 29 points in Round 1 and 34 in Round 2. Total points?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "53",
+            "62",
+            "63",
+            "64"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "63",
+          "explanation": "29 + 34 = 63 points.",
+          "points": 15,
+          "objective": "Addition word problem"
+        },
+        {
+          "id": "ai_l4_q4",
+          "prompt": "What is 145 + 138?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "273",
+            "282",
+            "283",
+            "293"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "283",
+          "explanation": "145 + 138 = 283.",
+          "points": 20,
+          "objective": "Three-digit regrouping"
+        },
+        {
+          "id": "ai_l4_q5",
+          "prompt": "A bus picks up 18 kids at Stop A, 12 at Stop B, and 17 at Stop C. Total kids?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "45",
+            "46",
+            "47",
+            "48"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "47",
+          "explanation": "18 + 12 = 30, plus 17 = 47 kids.",
+          "points": 15,
+          "objective": "Multi-step word problem"
         }
       ]
     }

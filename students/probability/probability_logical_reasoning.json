@@ -1,30 +1,32 @@
 {
   "id": "students_probability",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "students",
   "category": "probability",
-  "title": "Probability & Logical Reasoning",
-  "summary": "Sample spaces, complementary events, independent events, and deductive logic.",
+  "title": "Probability & Deductive Logical Reasoning",
+  "summary": "Explore classical probability, compound independent events, Venn diagrams, syllogisms, and deductive reasoning.",
   "lessons": [
     {
       "id": "st_prob_l1",
       "level": 1,
-      "title": "Probability & Deductive Reasoning",
-      "subject": "Probability & Logical Reasoning",
-      "estimatedMinutes": 11,
+      "title": "Sample Spaces, Events & Complements",
+      "subject": "Probability",
+      "estimatedMinutes": 10,
       "learningObjectives": [
-        "Compute probabilities of single and independent compound events",
-        "Solve number-series and syllogism reasoning items"
+        "Calculate P(E) using equally likely sample spaces",
+        "Apply the complement rule P(not E) = 1 - P(E)"
       ],
       "sections": [
         {
           "title": "Classical Probability & Complements",
-          "explanation": "For equally likely outcomes, P(E) = favorable outcomes / total outcomes, and P(not E) = 1 - P(E). For independent events A and B, P(A and B) = P(A) × P(B).",
+          "explanation": "Probability always lies between 0 (impossible) and 1 (certain). The probability an event does not occur is 1 - P(E).",
           "formulaTex": "P(E) = \\frac{n(E)}{n(S)}, \\quad P(E') = 1 - P(E)",
           "solvedExamples": [
             {
-              "problem": "What is the probability of rolling an even number on a fair 6-sided die?",
-              "steps": ["Even outcomes: {2, 4, 6} (3 outcomes)", "Total outcomes: 6", "P = 3/6 = 1/2"],
+              "problem": "Roll a fair 6-sided die. Find P(prime number).",
+              "steps": [
+                "Primes in {1,2,3,4,5,6} are {2,3,5} → 3/6 = 1/2."
+              ],
               "answer": "1/2"
             }
           ]
@@ -32,40 +34,317 @@
       ],
       "practiceQuestions": [
         {
-          "id": "st_prob_q1",
-          "prompt": "A bag has 3 red, 5 blue, and 2 green balls. What is the probability of NOT picking a red ball?",
-          "type": "mcq",
-          "difficulty": "medium",
-          "options": ["3/10", "7/10", "1/2", "4/5"],
-          "correctIndex": 1,
-          "correctAnswer": "7/10",
-          "explanation": "Total = 10 balls. P(red) = 3/10, so P(not red) = 1 - 3/10 = 7/10.",
-          "objective": "Use complementary probability",
-          "points": 15
-        },
-        {
-          "id": "st_prob_q2",
-          "prompt": "Two fair coins are tossed once. What is the probability of getting two heads?",
+          "id": "prob_l1_q1",
+          "prompt": "A bag holds 3 red, 5 blue, 2 green marbles. Find P(not green).",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["1/2", "1/3", "1/4", "3/4"],
+          "options": [
+            "1/5",
+            "3/10",
+            "4/5",
+            "7/10"
+          ],
           "correctIndex": 2,
-          "correctAnswer": "1/4",
-          "explanation": "Sample space {HH, HT, TH, TT} has 4 equally likely outcomes; only HH has two heads → 1/4.",
-          "objective": "Compute independent coin toss probability",
-          "points": 15
+          "correctAnswer": "4/5",
+          "explanation": "P(green) = 2/10 = 1/5 → P(not green) = 1 - 1/5 = 4/5.",
+          "points": 10,
+          "objective": "Complement rule"
         },
         {
-          "id": "st_prob_q3",
-          "prompt": "Logical sequence: 3, 6, 11, 18, 27, ___. Find the next number.",
+          "id": "prob_l1_q2",
+          "prompt": "Roll a fair 6-sided die. Probability of getting a number > 4?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "1/6",
+            "1/3",
+            "1/2",
+            "2/3"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1/3",
+          "explanation": "{5, 6} out of 6 outcomes = 2/6 = 1/3.",
+          "points": 10,
+          "objective": "Dice probability"
+        },
+        {
+          "id": "prob_l1_q3",
+          "prompt": "Probability of rain is 0.37. Probability it does NOT rain?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0.37",
+            "0.53",
+            "0.63",
+            "0.73"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "0.63",
+          "explanation": "1 - 0.37 = 0.63.",
+          "points": 10,
+          "objective": "Decimal complement"
+        },
+        {
+          "id": "prob_l1_q4",
+          "prompt": "One letter chosen at random from 'MATHEMATICS'. Find P(letter is M):",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["36", "38", "40", "35"],
+          "options": [
+            "1/11",
+            "2/11",
+            "3/11",
+            "2/9"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "38",
-          "explanation": "Differences increase by 2 each step (+3, +5, +7, +9), so next difference is +11: 27 + 11 = 38.",
-          "objective": "Solve second-order difference logic",
-          "points": 15
+          "correctAnswer": "2/11",
+          "explanation": "'MATHEMATICS' has 11 letters and 2 Ms → 2/11.",
+          "points": 15,
+          "objective": "Sample space count"
+        },
+        {
+          "id": "prob_l1_q5",
+          "prompt": "Standard 52-card deck: probability of drawing a red Queen?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1/52",
+            "1/26",
+            "1/13",
+            "2/26"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1/26",
+          "explanation": "2 red Queens (Hearts & Diamonds) out of 52 cards = 2/52 = 1/26.",
+          "points": 15,
+          "objective": "Card deck probability"
+        }
+      ]
+    },
+    {
+      "id": "st_prob_l2",
+      "level": 2,
+      "title": "Compound & Independent Events",
+      "subject": "Probability",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Multiply independent probabilities P(A and B) = P(A)·P(B)",
+        "Use inclusion-exclusion P(A or B) = P(A) + P(B) - P(A and B)"
+      ],
+      "sections": [
+        {
+          "title": "AND vs. OR Probability",
+          "explanation": "For independent events, multiply probabilities for AND. For OR, add probabilities and subtract overlap.",
+          "formulaTex": "P(A \\cup B) = P(A) + P(B) - P(A \\cap B)",
+          "solvedExamples": [
+            {
+              "problem": "Toss 2 fair coins. Find P(at least one Head).",
+              "steps": [
+                "P(no Head) = P(TT) = 1/4.",
+                "P(at least one H) = 1 - 1/4 = 3/4."
+              ],
+              "answer": "3/4"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "prob_l2_q1",
+          "prompt": "Toss 2 fair coins. What is P(at least one Head)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1/4",
+            "1/2",
+            "3/4",
+            "1"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "3/4",
+          "explanation": "1 - P(TT) = 1 - 1/4 = 3/4.",
+          "points": 15,
+          "objective": "At least one rule"
+        },
+        {
+          "id": "prob_l2_q2",
+          "prompt": "Roll two fair dice. Probability the sum equals 9?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1/12",
+            "1/9",
+            "1/6",
+            "5/36"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1/9",
+          "explanation": "Pairs summing to 9: (3,6), (4,5), (5,4), (6,3) → 4/36 = 1/9.",
+          "points": 15,
+          "objective": "Two-dice sums"
+        },
+        {
+          "id": "prob_l2_q3",
+          "prompt": "P(A) = 0.5, P(B) = 0.4, A and B independent. Find P(A or B):",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "0.70",
+            "0.80",
+            "0.90",
+            "0.20"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "0.70",
+          "explanation": "P(A and B) = 0.5×0.4 = 0.2; P(A or B) = 0.5 + 0.4 - 0.2 = 0.70.",
+          "points": 20,
+          "objective": "Inclusion-exclusion"
+        },
+        {
+          "id": "prob_l2_q4",
+          "prompt": "Draw 2 cards WITHOUT replacement from 4 Aces & 4 Kings. P(both Aces)?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "1/4",
+            "3/14",
+            "1/16",
+            "4/14"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3/14",
+          "explanation": "(4/8) × (3/7) = 12/56 = 3/14.",
+          "points": 20,
+          "objective": "Without replacement"
+        },
+        {
+          "id": "prob_l2_q5",
+          "prompt": "Toss 3 fair coins. Probability all 3 show Heads?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "1/3",
+            "1/6",
+            "1/8",
+            "3/8"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "1/8",
+          "explanation": "(1/2)³ = 1/8.",
+          "points": 10,
+          "objective": "Independent coins"
+        }
+      ]
+    },
+    {
+      "id": "st_prob_l3",
+      "level": 3,
+      "title": "Logical Reasoning, Venn Diagrams & Syllogisms",
+      "subject": "Logical Reasoning",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Evaluate valid conclusions from universal and existential premises",
+        "Solve two-set Venn overlap counts and deductive patterns"
+      ],
+      "sections": [
+        {
+          "title": "Venn Inclusion & Formal Deduction",
+          "explanation": "Never assume the converse of 'All A are B'! Also use n(A ∪ B) = n(A) + n(B) - n(A ∩ B) for set overlap problems.",
+          "solvedExamples": [
+            {
+              "problem": "All squares are rectangles. All rectangles have 4 right angles. Conclusion?",
+              "steps": [
+                "Transitive chain: Squares ⊂ Rectangles ⊂ Right-angle shapes."
+              ],
+              "answer": "All squares have 4 right angles"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "prob_l3_q1",
+          "prompt": "Premises: All poets are writers. Some writers are teachers. Must 'Some poets are teachers' be true?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Yes, always true",
+            "No, not necessarily",
+            "Only if all teachers write",
+            "Impossible"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "No, not necessarily",
+          "explanation": "Teachers could overlap only the non-poet part of writers.",
+          "points": 15,
+          "objective": "Syllogism validity"
+        },
+        {
+          "id": "prob_l3_q2",
+          "prompt": "In 40 students, 24 take Physics, 18 take Chemistry, and 8 take BOTH. How many take NEITHER?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "6",
+          "explanation": "At least one = 24 + 18 - 8 = 34; neither = 40 - 34 = 6.",
+          "points": 15,
+          "objective": "Venn diagram count"
+        },
+        {
+          "id": "prob_l3_q3",
+          "prompt": "Next term in pattern: 2, 6, 12, 20, 30, ___",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "38",
+            "40",
+            "42",
+            "44"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "42",
+          "explanation": "Differences +4, +6, +8, +10, so +12 → 42.",
+          "points": 10,
+          "objective": "Pattern deduction"
+        },
+        {
+          "id": "prob_l3_q4",
+          "prompt": "Statement: 'If it snows, the road closes.' Which is LOGICALLY EQUIVALENT?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "If the road closes, it snowed",
+            "If the road does not close, it did not snow",
+            "If it does not snow, the road stays open",
+            "None"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "If the road does not close, it did not snow",
+          "explanation": "A conditional P → Q is always equivalent to its contrapositive ¬Q → ¬P.",
+          "points": 20,
+          "objective": "Contrapositive logic"
+        },
+        {
+          "id": "prob_l3_q5",
+          "prompt": "Four runners A, B, C, D: A beat B; C finished right behind D; B beat D. Who finished FIRST?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "A",
+          "explanation": "Order is A > B > D > C, so A finished first.",
+          "points": 15,
+          "objective": "Deductive ordering"
         }
       ]
     }

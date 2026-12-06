@@ -1,6 +1,6 @@
 {
   "languageCode": "en",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "nativeName": "English",
   "translations": {
     "welcome_kids": "Welcome back, Explorer!",
@@ -9,6 +9,24 @@
     "online_required_title": "Internet Connection Required",
     "online_required_body": "Lessons, quizzes, and games require an active internet connection to load and verify content.",
     "correct_feedback": "Well done! That is mathematically right.",
-    "incorrect_feedback": "Not quite—check the explanation to master the method."
+    "incorrect_feedback": "Not quite—check the explanation to master the method.",
+    "daily_challenge": "Daily Challenge",
+    "continue_learning": "Continue Learning",
+    "stars_collected": "Stars Collected",
+    "learning_streak": "Learning Streak",
+    "level_complete": "Level Complete!",
+    "game_over": "Game Over",
+    "next_level": "Next Level",
+    "replay": "Replay",
+    "start_game": "Start Game",
+    "pause_game": "Pause",
+    "resume_game": "Resume",
+    "accuracy": "Accuracy",
+    "solution_review": "Solution Review",
+    "formulas": "Formula Library",
+    "tools": "Mathematical Tools",
+    "achievements": "Achievements",
+    "offline_blocked": "You are offline. Connect to the internet to start this activity.",
+    "retry_connection": "Retry Connection"
   }
 }

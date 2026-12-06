@@ -1,6 +1,6 @@
 {
   "id": "kids_games_bank",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "kids",
   "title": "Kids Games & Puzzle Planet Bank",
   "games": [
@@ -13,55 +13,278 @@
           "level": 1,
           "difficulty": "easy",
           "timeLimitSeconds": 45,
-          "targetScore": 30,
+          "targetScore": 40,
           "questions": [
             {
-              "id": "nc_1",
+              "id": "nc_l1_1",
               "prompt": "Catch an EVEN number!",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["3", "8", "5", "9"],
+              "options": [
+                "3",
+                "8",
+                "5",
+                "9"
+              ],
               "correctIndex": 1,
               "correctAnswer": "8",
-              "explanation": "8 ends in 8 and can be shared into two equal groups of 4, so 8 is even.",
-              "objective": "Identify even numbers",
-              "points": 10
+              "explanation": "8 divides evenly by 2 (4 + 4), so 8 is even.",
+              "points": 10,
+              "objective": "Even numbers"
             },
             {
-              "id": "nc_2",
+              "id": "nc_l1_2",
               "prompt": "Catch a number GREATER than 12!",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["9", "11", "15", "7"],
+              "options": [
+                "9",
+                "11",
+                "15",
+                "7"
+              ],
               "correctIndex": 2,
               "correctAnswer": "15",
-              "explanation": "15 is bigger than 12, while 7, 9, and 11 are smaller than 12.",
-              "objective": "Compare numbers",
-              "points": 10
+              "explanation": "15 > 12, while 7, 9, and 11 are smaller.",
+              "points": 10,
+              "objective": "Compare numbers"
             },
             {
-              "id": "nc_3",
-              "prompt": "Catch a multiple of 5!",
-              "type": "mcq",
-              "difficulty": "medium",
-              "options": ["14", "20", "18", "22"],
-              "correctIndex": 1,
-              "correctAnswer": "20",
-              "explanation": "Multiples of 5 end in 0 or 5, and 5 × 4 = 20.",
-              "objective": "Recognize multiples of 5",
-              "points": 15
-            },
-            {
-              "id": "nc_4",
-              "prompt": "Catch a number that makes 10 with 3!",
+              "id": "nc_l1_3",
+              "prompt": "Catch the number that pairs with 3 to make 10!",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["6", "7", "8", "5"],
+              "options": [
+                "6",
+                "7",
+                "8",
+                "5"
+              ],
               "correctIndex": 1,
               "correctAnswer": "7",
               "explanation": "3 + 7 = 10.",
-              "objective": "Number bonds to 10",
-              "points": 10
+              "points": 10,
+              "objective": "Number bonds"
+            },
+            {
+              "id": "nc_l1_4",
+              "prompt": "Catch an ODD number!",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "4",
+                "6",
+                "10",
+                "13"
+              ],
+              "correctIndex": 3,
+              "correctAnswer": "13",
+              "explanation": "13 ends in 3 and leaves 1 when paired into twos.",
+              "points": 10,
+              "objective": "Odd numbers"
+            },
+            {
+              "id": "nc_l1_5",
+              "prompt": "Catch a number LESS than 6!",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "4",
+                "7",
+                "9",
+                "11"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "4",
+              "explanation": "4 is less than 6.",
+              "points": 10,
+              "objective": "Less than"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 45,
+          "targetScore": 55,
+          "questions": [
+            {
+              "id": "nc_l2_1",
+              "prompt": "Catch a multiple of 5!",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "14",
+                "20",
+                "18",
+                "22"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "20",
+              "explanation": "Multiples of 5 end in 0 or 5; 5 × 4 = 20.",
+              "points": 15,
+              "objective": "Multiples of 5"
+            },
+            {
+              "id": "nc_l2_2",
+              "prompt": "Catch a number BETWEEN 24 and 30!",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "21",
+                "27",
+                "32",
+                "19"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "27",
+              "explanation": "24 < 27 < 30.",
+              "points": 15,
+              "objective": "Number range"
+            },
+            {
+              "id": "nc_l2_3",
+              "prompt": "Catch a multiple of 3!",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "14",
+                "17",
+                "21",
+                "25"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "21",
+              "explanation": "3 × 7 = 21.",
+              "points": 15,
+              "objective": "Multiples of 3"
+            },
+            {
+              "id": "nc_l2_4",
+              "prompt": "Catch the number equal to 4 tens + 6 ones!",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "64",
+                "40",
+                "46",
+                "10"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "46",
+              "explanation": "40 + 6 = 46.",
+              "points": 15,
+              "objective": "Place value"
+            },
+            {
+              "id": "nc_l2_5",
+              "prompt": "Catch a number that rounds to 50!",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "38",
+                "48",
+                "61",
+                "34"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "48",
+              "explanation": "48 is only 2 away from 50.",
+              "points": 15,
+              "objective": "Rounding"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 40,
+          "targetScore": 70,
+          "questions": [
+            {
+              "id": "nc_l3_1",
+              "prompt": "Catch a PRIME number!",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "9",
+                "15",
+                "17",
+                "21"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "17",
+              "explanation": "17 has only two factors: 1 and 17.",
+              "points": 20,
+              "objective": "Prime numbers"
+            },
+            {
+              "id": "nc_l3_2",
+              "prompt": "Catch a multiple of BOTH 4 and 6!",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "16",
+                "18",
+                "24",
+                "30"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "24",
+              "explanation": "24 ÷ 4 = 6 and 24 ÷ 6 = 4.",
+              "points": 20,
+              "objective": "Common multiples"
+            },
+            {
+              "id": "nc_l3_3",
+              "prompt": "Catch a SQUARE number!",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "18",
+                "25",
+                "30",
+                "32"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "25",
+              "explanation": "5 × 5 = 25, so 25 is a square number.",
+              "points": 20,
+              "objective": "Square numbers"
+            },
+            {
+              "id": "nc_l3_4",
+              "prompt": "Catch a factor of 36!",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "8",
+                "9",
+                "10",
+                "14"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "9",
+              "explanation": "36 ÷ 9 = 4 cleanly.",
+              "points": 20,
+              "objective": "Factors"
+            },
+            {
+              "id": "nc_l3_5",
+              "prompt": "Catch the decimal EQUAL to 3/4!",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "0.34",
+                "0.5",
+                "0.75",
+                "0.8"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "0.75",
+              "explanation": "3 ÷ 4 = 0.75.",
+              "points": 20,
+              "objective": "Fraction-decimal equivalence"
             }
           ]
         }
@@ -70,7 +293,7 @@
     {
       "gameId": "balloon_pop",
       "title": "Balloon Pop",
-      "instructions": "Pop the floating balloon carrying the correct answer to the math problem!",
+      "instructions": "Pop the floating balloon carrying the correct answer to the math expression!",
       "levels": [
         {
           "level": 1,
@@ -79,52 +302,275 @@
           "targetScore": 40,
           "questions": [
             {
-              "id": "bp_1",
+              "id": "bp_l1_1",
               "prompt": "Pop the balloon for: 5 + 4 = ?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["8", "9", "10", "7"],
+              "options": [
+                "8",
+                "9",
+                "10",
+                "7"
+              ],
               "correctIndex": 1,
               "correctAnswer": "9",
               "explanation": "5 + 4 = 9.",
-              "objective": "Single-digit addition",
-              "points": 10
+              "points": 10,
+              "objective": "Single-digit addition"
             },
             {
-              "id": "bp_2",
+              "id": "bp_l1_2",
               "prompt": "Pop the balloon for: 12 - 5 = ?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["6", "7", "8", "9"],
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
               "correctIndex": 1,
               "correctAnswer": "7",
-              "explanation": "12 - 2 = 10, then 10 - 3 = 7.",
-              "objective": "Basic subtraction",
-              "points": 10
+              "explanation": "12 - 5 = 7.",
+              "points": 10,
+              "objective": "Basic subtraction"
             },
             {
-              "id": "bp_3",
-              "prompt": "Pop the balloon for: 3 × 5 = ?",
+              "id": "bp_l1_3",
+              "prompt": "Pop the balloon for: 8 + 6 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "13",
+                "14",
+                "15",
+                "12"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "14",
+              "explanation": "8 + 6 = 14.",
+              "points": 10,
+              "objective": "Addition through 10"
+            },
+            {
+              "id": "bp_l1_4",
+              "prompt": "Pop the balloon for: 16 - 9 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "5"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "9 + 7 = 16, so 16 - 9 = 7.",
+              "points": 10,
+              "objective": "Subtraction facts"
+            },
+            {
+              "id": "bp_l1_5",
+              "prompt": "Pop the balloon for: 9 + 9 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "16",
+                "17",
+                "18",
+                "19"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "18",
+              "explanation": "Double 9 is 18.",
+              "points": 10,
+              "objective": "Doubles"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 45,
+          "targetScore": 55,
+          "questions": [
+            {
+              "id": "bp_l2_1",
+              "prompt": "Pop the balloon for: 3 × 6 = ?",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["12", "15", "18", "10"],
-              "correctIndex": 1,
-              "correctAnswer": "15",
-              "explanation": "3 groups of 5 equals 15.",
-              "objective": "Basic multiplication",
-              "points": 15
+              "options": [
+                "12",
+                "15",
+                "18",
+                "21"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "18",
+              "explanation": "3 × 6 = 18.",
+              "points": 15,
+              "objective": "Basic multiplication"
             },
             {
-              "id": "bp_4",
-              "prompt": "Pop the balloon for: 24 ÷ 4 = ?",
+              "id": "bp_l2_2",
+              "prompt": "Pop the balloon for: 24 + 17 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "31",
+                "41",
+                "42",
+                "51"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "41",
+              "explanation": "24 + 17 = 41.",
+              "points": 15,
+              "objective": "Two-digit addition"
+            },
+            {
+              "id": "bp_l2_3",
+              "prompt": "Pop the balloon for: 52 - 18 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "34",
+                "36",
+                "44",
+                "46"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "34",
+              "explanation": "52 - 18 = 34.",
+              "points": 15,
+              "objective": "Borrowing subtraction"
+            },
+            {
+              "id": "bp_l2_4",
+              "prompt": "Pop the balloon for: 36 ÷ 4 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9",
+              "explanation": "4 × 9 = 36.",
+              "points": 15,
+              "objective": "Division facts"
+            },
+            {
+              "id": "bp_l2_5",
+              "prompt": "Pop the balloon for: 7 × 6 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "36",
+                "42",
+                "48",
+                "49"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "42",
+              "explanation": "7 × 6 = 42.",
+              "points": 15,
+              "objective": "Times tables"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 40,
+          "targetScore": 75,
+          "questions": [
+            {
+              "id": "bp_l3_1",
+              "prompt": "Pop the balloon for: 12 × 8 = ?",
               "type": "mcq",
               "difficulty": "hard",
-              "options": ["5", "6", "7", "8"],
+              "options": [
+                "84",
+                "92",
+                "96",
+                "104"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "96",
+              "explanation": "10 × 8 + 2 × 8 = 80 + 16 = 96.",
+              "points": 20,
+              "objective": "12 times table"
+            },
+            {
+              "id": "bp_l3_2",
+              "prompt": "Pop the balloon for: 100 - 37 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "63",
+                "67",
+                "73",
+                "53"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "63",
+              "explanation": "100 - 37 = 63.",
+              "points": 20,
+              "objective": "Complements to 100"
+            },
+            {
+              "id": "bp_l3_3",
+              "prompt": "Pop the balloon for: 25% of 80 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "16",
+                "20",
+                "25",
+                "40"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "6",
-              "explanation": "4 × 6 = 24, so 24 ÷ 4 = 6.",
-              "objective": "Basic division",
-              "points": 20
+              "correctAnswer": "20",
+              "explanation": "80 ÷ 4 = 20.",
+              "points": 20,
+              "objective": "Percentages"
+            },
+            {
+              "id": "bp_l3_4",
+              "prompt": "Pop the balloon for: 84 ÷ 7 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "11",
+                "12",
+                "13",
+                "14"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "12",
+              "explanation": "7 × 12 = 84.",
+              "points": 20,
+              "objective": "Two-digit division"
+            },
+            {
+              "id": "bp_l3_5",
+              "prompt": "Pop the balloon for: 3 + 4 × 5 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "35",
+                "23",
+                "27",
+                "19"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "23",
+              "explanation": "Multiply first: 4 × 5 = 20, then 3 + 20 = 23.",
+              "points": 20,
+              "objective": "Order of operations"
             }
           ]
         }
@@ -133,49 +579,284 @@
     {
       "gameId": "fruit_addition",
       "title": "Fruit Addition",
-      "instructions": "Count and combine the fruit baskets to pick the right total!",
+      "instructions": "Count and add fruit baskets together accurately!",
       "levels": [
         {
           "level": 1,
           "difficulty": "easy",
-          "timeLimitSeconds": 60,
-          "targetScore": 30,
+          "timeLimitSeconds": 50,
+          "targetScore": 40,
           "questions": [
             {
-              "id": "fa_1",
-              "prompt": "🍎🍎🍎 + 🍌🍌🍌🍌 = ?",
+              "id": "fa_l1_1",
+              "prompt": "🍎 4 apples + 🍏 5 apples = ?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["6", "7", "8", "5"],
+              "options": [
+                "8",
+                "9",
+                "10",
+                "11"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "7",
-              "explanation": "3 apples plus 4 bananas equals 7 fruits.",
-              "objective": "Visual addition",
-              "points": 10
+              "correctAnswer": "9",
+              "explanation": "4 + 5 = 9 apples.",
+              "points": 10,
+              "objective": "Fruit counting sums"
             },
             {
-              "id": "fa_2",
-              "prompt": "🍓×6 + 🍊×7 = ?",
+              "id": "fa_l1_2",
+              "prompt": "🍌 7 bananas + 🍌 6 bananas = ?",
               "type": "mcq",
-              "difficulty": "medium",
-              "options": ["12", "13", "14", "15"],
+              "difficulty": "easy",
+              "options": [
+                "12",
+                "13",
+                "14",
+                "15"
+              ],
               "correctIndex": 1,
               "correctAnswer": "13",
-              "explanation": "6 + 7 = 6 + 4 + 3 = 13.",
-              "objective": "Mental addition",
-              "points": 15
+              "explanation": "7 + 3 = 10, plus 3 = 13.",
+              "points": 10,
+              "objective": "Bridge through 10"
             },
             {
-              "id": "fa_3",
-              "prompt": "🍇×14 + 🍐×9 = ?",
+              "id": "fa_l1_3",
+              "prompt": "🍇 8 grapes + 🍓 8 strawberries = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "14",
+                "15",
+                "16",
+                "17"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "16",
+              "explanation": "8 + 8 = 16 fruits.",
+              "points": 10,
+              "objective": "Doubles addition"
+            },
+            {
+              "id": "fa_l1_4",
+              "prompt": "🍊 9 oranges + 🍐 4 pears = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "12",
+                "13",
+                "14",
+                "15"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "13",
+              "explanation": "9 + 4 = 13.",
+              "points": 10,
+              "objective": "Single-digit addition"
+            },
+            {
+              "id": "fa_l1_5",
+              "prompt": "🥭 6 mangoes + 🍍 9 pineapples = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "14",
+                "15",
+                "16",
+                "17"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "15",
+              "explanation": "6 + 9 = 15.",
+              "points": 10,
+              "objective": "Single-digit addition"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 45,
+          "targetScore": 55,
+          "questions": [
+            {
+              "id": "fa_l2_1",
+              "prompt": "Basket A has 12 cherries + Basket B has 15 cherries. Total?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "26",
+                "27",
+                "28",
+                "29"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "27",
+              "explanation": "12 + 15 = 27 cherries.",
+              "points": 15,
+              "objective": "Two-digit fruit sum"
+            },
+            {
+              "id": "fa_l2_2",
+              "prompt": "🍉 18 melon slices + 🍓 14 berries = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "30",
+                "31",
+                "32",
+                "34"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "32",
+              "explanation": "18 + 14 = 32.",
+              "points": 15,
+              "objective": "Addition with regrouping"
+            },
+            {
+              "id": "fa_l2_3",
+              "prompt": "You pick 9 apples, 8 pears, and 6 plums. Total fruit?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "21",
+                "22",
+                "23",
+                "24"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "23",
+              "explanation": "9 + 8 + 6 = 23.",
+              "points": 15,
+              "objective": "Three-addend addition"
+            },
+            {
+              "id": "fa_l2_4",
+              "prompt": "Crate 1: 26 oranges + Crate 2: 19 oranges = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "35",
+                "44",
+                "45",
+                "46"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "45",
+              "explanation": "26 + 19 = 45 oranges.",
+              "points": 15,
+              "objective": "Regrouping"
+            },
+            {
+              "id": "fa_l2_5",
+              "prompt": "🍋 34 lemons + 🍏 28 apples = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "52",
+                "62",
+                "63",
+                "72"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "62",
+              "explanation": "34 + 28 = 62.",
+              "points": 15,
+              "objective": "Two-digit regrouping"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 45,
+          "targetScore": 70,
+          "questions": [
+            {
+              "id": "fa_l3_1",
+              "prompt": "Farm Stand sells 47 apples on Monday and 58 on Tuesday. Total?",
               "type": "mcq",
               "difficulty": "hard",
-              "options": ["22", "23", "24", "21"],
+              "options": [
+                "95",
+                "104",
+                "105",
+                "115"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "105",
+              "explanation": "47 + 58 = 105 apples.",
+              "points": 20,
+              "objective": "Cross 100 addition"
+            },
+            {
+              "id": "fa_l3_2",
+              "prompt": "3 crates each hold 16 mangoes + 14 extra mangoes. Total?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "48",
+                "58",
+                "62",
+                "64"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "62",
+              "explanation": "3 × 16 = 48; 48 + 14 = 62 mangoes.",
+              "points": 20,
+              "objective": "Multiply & add"
+            },
+            {
+              "id": "fa_l3_3",
+              "prompt": "125 cherries + 87 blueberries = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "202",
+                "212",
+                "213",
+                "222"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "23",
-              "explanation": "14 + 10 - 1 = 23.",
-              "objective": "Add near 10",
-              "points": 20
+              "correctAnswer": "212",
+              "explanation": "125 + 87 = 212.",
+              "points": 20,
+              "objective": "Three-digit addition"
+            },
+            {
+              "id": "fa_l3_4",
+              "prompt": "You had 45 berries, ate 12, then picked 29 more. How many now?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "52",
+                "62",
+                "64",
+                "72"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "62",
+              "explanation": "45 - 12 = 33; 33 + 29 = 62.",
+              "points": 20,
+              "objective": "Two-step fruit puzzle"
+            },
+            {
+              "id": "fa_l3_5",
+              "prompt": "Half of 28 apples + double of 13 pears = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "36",
+                "40",
+                "42",
+                "54"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "40",
+              "explanation": "14 + 26 = 40 fruits.",
+              "points": 20,
+              "objective": "Combined operations"
             }
           ]
         }
@@ -184,49 +865,284 @@
     {
       "gameId": "math_racing",
       "title": "Math Racing",
-      "instructions": "Answer quickly to boost your race car across the finish line!",
+      "instructions": "Solve quick speed equations to turbo-boost your race car past the finish line!",
       "levels": [
         {
           "level": 1,
-          "difficulty": "medium",
+          "difficulty": "easy",
           "timeLimitSeconds": 45,
-          "targetScore": 40,
+          "targetScore": 45,
           "questions": [
             {
-              "id": "mr_1",
-              "prompt": "Boost 1: 9 + 8 = ?",
+              "id": "mr_l1_1",
+              "prompt": "Turbo Boost: 10 + 15 = ?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["16", "17", "18", "15"],
+              "options": [
+                "20",
+                "25",
+                "30",
+                "35"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "17",
-              "explanation": "9 + 8 = 10 + 7 = 17.",
-              "objective": "Addition speed",
-              "points": 10
+              "correctAnswer": "25",
+              "explanation": "10 + 15 = 25.",
+              "points": 10,
+              "objective": "Mental addition"
             },
             {
-              "id": "mr_2",
-              "prompt": "Boost 2: 7 × 4 = ?",
+              "id": "mr_l1_2",
+              "prompt": "Turbo Boost: 20 - 6 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "12",
+                "14",
+                "16",
+                "18"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "14",
+              "explanation": "20 - 6 = 14.",
+              "points": 10,
+              "objective": "Mental subtraction"
+            },
+            {
+              "id": "mr_l1_3",
+              "prompt": "Turbo Boost: 5 × 5 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "20",
+                "25",
+                "30",
+                "35"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "25",
+              "explanation": "5 × 5 = 25.",
+              "points": 10,
+              "objective": "Times tables"
+            },
+            {
+              "id": "mr_l1_4",
+              "prompt": "Turbo Boost: Double 14 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "24",
+                "26",
+                "28",
+                "30"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "28",
+              "explanation": "14 + 14 = 28.",
+              "points": 10,
+              "objective": "Doubling"
+            },
+            {
+              "id": "mr_l1_5",
+              "prompt": "Turbo Boost: Half of 18 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9",
+              "explanation": "18 ÷ 2 = 9.",
+              "points": 10,
+              "objective": "Halving"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 40,
+          "targetScore": 60,
+          "questions": [
+            {
+              "id": "mr_l2_1",
+              "prompt": "Nitro Boost: 4 × 9 = ?",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["24", "28", "32", "21"],
+              "options": [
+                "32",
+                "36",
+                "40",
+                "45"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "28",
-              "explanation": "7 × 4 = 28.",
-              "objective": "Multiplication speed",
-              "points": 15
+              "correctAnswer": "36",
+              "explanation": "4 × 9 = 36.",
+              "points": 15,
+              "objective": "Multiplication sprint"
             },
             {
-              "id": "mr_3",
-              "prompt": "Boost 3: 50 - 17 = ?",
+              "id": "mr_l2_2",
+              "prompt": "Nitro Boost: 35 + 29 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "54",
+                "63",
+                "64",
+                "66"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "64",
+              "explanation": "35 + 30 - 1 = 64.",
+              "points": 15,
+              "objective": "Mental compensation"
+            },
+            {
+              "id": "mr_l2_3",
+              "prompt": "Nitro Boost: 48 ÷ 6 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "8",
+              "explanation": "6 × 8 = 48.",
+              "points": 15,
+              "objective": "Division sprint"
+            },
+            {
+              "id": "mr_l2_4",
+              "prompt": "Nitro Boost: 73 - 25 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "46",
+                "48",
+                "52",
+                "58"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "48",
+              "explanation": "73 - 25 = 48.",
+              "points": 15,
+              "objective": "Mental subtraction"
+            },
+            {
+              "id": "mr_l2_5",
+              "prompt": "Nitro Boost: 9 × 7 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "56",
+                "63",
+                "64",
+                "72"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "63",
+              "explanation": "9 × 7 = 63.",
+              "points": 15,
+              "objective": "Times tables"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 35,
+          "targetScore": 80,
+          "questions": [
+            {
+              "id": "mr_l3_1",
+              "prompt": "Finish Sprint: 15 × 6 = ?",
               "type": "mcq",
               "difficulty": "hard",
-              "options": ["33", "37", "43", "23"],
-              "correctIndex": 0,
-              "correctAnswer": "33",
-              "explanation": "50 - 10 = 40, and 40 - 7 = 33.",
-              "objective": "Subtraction speed",
-              "points": 20
+              "options": [
+                "80",
+                "85",
+                "90",
+                "95"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "90",
+              "explanation": "10 × 6 + 5 × 6 = 60 + 30 = 90.",
+              "points": 20,
+              "objective": "Fast multiplication"
+            },
+            {
+              "id": "mr_l3_2",
+              "prompt": "Finish Sprint: 120 ÷ 8 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "12",
+                "14",
+                "15",
+                "16"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "15",
+              "explanation": "8 × 15 = 120.",
+              "points": 20,
+              "objective": "Division sprint"
+            },
+            {
+              "id": "mr_l3_3",
+              "prompt": "Finish Sprint: Car travels 60 km/h for 2.5 hours. Distance?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "120 km",
+                "140 km",
+                "150 km",
+                "180 km"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "150 km",
+              "explanation": "60 × 2.5 = 150 km.",
+              "points": 20,
+              "objective": "Speed-time-distance"
+            },
+            {
+              "id": "mr_l3_4",
+              "prompt": "Finish Sprint: 19 × 5 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "85",
+                "95",
+                "105",
+                "115"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "95",
+              "explanation": "20 × 5 - 5 = 95.",
+              "points": 20,
+              "objective": "Mental shortcut"
+            },
+            {
+              "id": "mr_l3_5",
+              "prompt": "Finish Sprint: 250 - 78 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "162",
+                "172",
+                "178",
+                "182"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "172",
+              "explanation": "250 - 78 = 172.",
+              "points": 20,
+              "objective": "Subtraction sprint"
             }
           ]
         }
@@ -235,49 +1151,284 @@
     {
       "gameId": "treasure_hunt",
       "title": "Treasure Hunt",
-      "instructions": "Solve each clue along the island trail to unlock the treasure chest!",
+      "instructions": "Crack every island math clue to unlock the golden treasure chest!",
       "levels": [
         {
           "level": 1,
-          "difficulty": "medium",
-          "timeLimitSeconds": 75,
-          "targetScore": 40,
+          "difficulty": "easy",
+          "timeLimitSeconds": 60,
+          "targetScore": 45,
           "questions": [
             {
-              "id": "th_1",
-              "prompt": "Clue 1: Walk 12 steps north, then 8 steps more. Total steps?",
+              "id": "th_l1_1",
+              "prompt": "Clue 1: Walk 10 steps north, then 4 steps back. How far north?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["18", "20", "22", "16"],
+              "options": [
+                "4",
+                "6",
+                "10",
+                "14"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "6",
+              "explanation": "10 - 4 = 6 steps north.",
+              "points": 10,
+              "objective": "Direction steps"
+            },
+            {
+              "id": "th_l1_2",
+              "prompt": "Clue 2: Each chest has 5 gold coins. How many coins in 4 chests?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "15",
+                "20",
+                "25",
+                "30"
+              ],
               "correctIndex": 1,
               "correctAnswer": "20",
-              "explanation": "12 + 8 = 20 steps.",
-              "objective": "Addition trail clues",
-              "points": 10
+              "explanation": "4 × 5 = 20 gold coins.",
+              "points": 10,
+              "objective": "Equal groups"
             },
             {
-              "id": "th_2",
-              "prompt": "Clue 2: The chest code is half of 36.",
+              "id": "th_l1_3",
+              "prompt": "Clue 3: Which number key opens Lock 18: 9 + ___ = 18?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9",
+              "explanation": "9 + 9 = 18.",
+              "points": 10,
+              "objective": "Number bond"
+            },
+            {
+              "id": "th_l1_4",
+              "prompt": "Clue 4: Find the even treasure code between 11 and 15!",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "12 and 14",
+                "11 and 13",
+                "13 and 15",
+                "15 and 17"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "12 and 14",
+              "explanation": "The even numbers strictly between 11 and 15 are 12 and 14.",
+              "points": 10,
+              "objective": "Even codes"
+            },
+            {
+              "id": "th_l1_5",
+              "prompt": "Clue 5: 25 gems divided into 5 bags equally gives ___ gems per bag.",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "4",
+                "5",
+                "6",
+                "10"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "5",
+              "explanation": "25 ÷ 5 = 5 gems per bag.",
+              "points": 10,
+              "objective": "Equal sharing"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 55,
+          "targetScore": 60,
+          "questions": [
+            {
+              "id": "th_l2_1",
+              "prompt": "Island Map: 1/2 of 36 rubies are red. How many are red?",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["16", "18", "19", "14"],
-              "correctIndex": 1,
+              "options": [
+                "12",
+                "16",
+                "18",
+                "20"
+              ],
+              "correctIndex": 2,
               "correctAnswer": "18",
-              "explanation": "36 ÷ 2 = 18.",
-              "objective": "Halving two-digit numbers",
-              "points": 15
+              "explanation": "36 ÷ 2 = 18 rubies.",
+              "points": 15,
+              "objective": "Fractions of treasure"
             },
             {
-              "id": "th_3",
-              "prompt": "Clue 3: 4 gold keys each hold 9 gems. Total gems?",
+              "id": "th_l2_2",
+              "prompt": "Bridge Toll: 50 coins minus 23 coins leaves how many coins?",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["32", "36", "40", "28"],
+              "options": [
+                "23",
+                "27",
+                "33",
+                "37"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "36",
-              "explanation": "4 × 9 = 36 gems.",
-              "objective": "Multiplication clue solving",
-              "points": 15
+              "correctAnswer": "27",
+              "explanation": "50 - 23 = 27 coins.",
+              "points": 15,
+              "objective": "Making change"
+            },
+            {
+              "id": "th_l2_3",
+              "prompt": "Cave Lock: 6 × 7 + 8 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "48",
+                "50",
+                "52",
+                "56"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "50",
+              "explanation": "6 × 7 = 42, plus 8 = 50.",
+              "points": 15,
+              "objective": "Two-step arithmetic"
+            },
+            {
+              "id": "th_l2_4",
+              "prompt": "Palm Tree Count: 3 rows of 8 coconuts + 5 fallen coconuts = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "24",
+                "27",
+                "29",
+                "32"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "29",
+              "explanation": "3 × 8 + 5 = 24 + 5 = 29 coconuts.",
+              "points": 15,
+              "objective": "Multiply then add"
+            },
+            {
+              "id": "th_l2_5",
+              "prompt": "Secret Pattern: 4, 8, 12, 16, ___",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "18",
+                "20",
+                "22",
+                "24"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "20",
+              "explanation": "Skip counting by 4 gives 20.",
+              "points": 15,
+              "objective": "Pattern clue"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 55,
+          "targetScore": 75,
+          "questions": [
+            {
+              "id": "th_l3_1",
+              "prompt": "Vault Code: A rectangular map is 12 cm by 7 cm. What is its PERIMETER?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "19 cm",
+                "38 cm",
+                "42 cm",
+                "84 cm"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "38 cm",
+              "explanation": "Perimeter = 2 × (12 + 7) = 38 cm.",
+              "points": 20,
+              "objective": "Perimeter clue"
+            },
+            {
+              "id": "th_l3_2",
+              "prompt": "Pirate Riddles: I am a multiple of 9 between 50 and 60. What am I?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "51",
+                "54",
+                "56",
+                "59"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "54",
+              "explanation": "9 × 6 = 54 lies between 50 and 60.",
+              "points": 20,
+              "objective": "Divisibility riddle"
+            },
+            {
+              "id": "th_l3_3",
+              "prompt": "Chest Split: Share 72 coins in ratio 4 : 5. How many is the LARGER share?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "32",
+                "36",
+                "40",
+                "45"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "40",
+              "explanation": "72 ÷ (4 + 5) = 8 per part; larger share = 5 × 8 = 40.",
+              "points": 20,
+              "objective": "Ratio sharing"
+            },
+            {
+              "id": "th_l3_4",
+              "prompt": "Compass Code: 25% of 160 pearls + 10% of 100 pearls = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "45",
+                "50",
+                "55",
+                "60"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "50",
+              "explanation": "40 + 10 = 50 pearls.",
+              "points": 20,
+              "objective": "Percentage clue"
+            },
+            {
+              "id": "th_l3_5",
+              "prompt": "Golden Key: Solve 4x - 7 = 29 for x.",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9",
+              "explanation": "4x = 36 → x = 9.",
+              "points": 20,
+              "objective": "Equation lock"
             }
           ]
         }
@@ -286,49 +1437,284 @@
     {
       "gameId": "number_puzzle",
       "title": "Number Puzzle",
-      "instructions": "Arrange and deduce missing puzzle values using number patterns and logic!",
+      "instructions": "Spot the hidden rule and fill in the missing number in each sequence!",
       "levels": [
         {
           "level": 1,
-          "difficulty": "medium",
-          "timeLimitSeconds": 90,
+          "difficulty": "easy",
+          "timeLimitSeconds": 50,
           "targetScore": 40,
           "questions": [
             {
-              "id": "np_1",
-              "prompt": "Puzzle: 5, 10, 15, ___, 25",
+              "id": "np_l1_1",
+              "prompt": "What comes next: 2, 4, 6, 8, ___",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["18", "20", "22", "19"],
+              "options": [
+                "9",
+                "10",
+                "11",
+                "12"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "10",
+              "explanation": "Add 2 each step → 10.",
+              "points": 10,
+              "objective": "Skip count by 2"
+            },
+            {
+              "id": "np_l1_2",
+              "prompt": "What comes next: 5, 10, 15, ___, 25",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "18",
+                "20",
+                "22",
+                "24"
+              ],
               "correctIndex": 1,
               "correctAnswer": "20",
-              "explanation": "Count by 5s: 15 + 5 = 20.",
-              "objective": "Number pattern deduction",
-              "points": 10
+              "explanation": "Add 5 each step → 20.",
+              "points": 10,
+              "objective": "Skip count by 5"
             },
             {
-              "id": "np_2",
-              "prompt": "Two numbers add to 15 and their difference is 3. What is the larger number?",
+              "id": "np_l1_3",
+              "prompt": "What comes next: 10, 20, 30, ___, 50",
               "type": "mcq",
-              "difficulty": "hard",
-              "options": ["8", "9", "10", "12"],
+              "difficulty": "easy",
+              "options": [
+                "35",
+                "40",
+                "45",
+                "60"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "9",
-              "explanation": "9 + 6 = 15 and 9 - 6 = 3, so the larger number is 9.",
-              "objective": "Solve sum-and-difference puzzles",
-              "points": 20
+              "correctAnswer": "40",
+              "explanation": "Add 10 each step → 40.",
+              "points": 10,
+              "objective": "Tens sequence"
             },
             {
-              "id": "np_3",
-              "prompt": "Puzzle: 2, 4, 8, 16, ___",
+              "id": "np_l1_4",
+              "prompt": "Count backward: 15, 13, 11, 9, ___",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "8",
+                "7",
+                "6",
+                "5"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "Subtract 2 each step → 7.",
+              "points": 10,
+              "objective": "Descending by 2"
+            },
+            {
+              "id": "np_l1_5",
+              "prompt": "Find the missing tile: 1, 4, 7, 10, ___",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "11",
+                "12",
+                "13",
+                "14"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "13",
+              "explanation": "Add 3 each step → 10 + 3 = 13.",
+              "points": 10,
+              "objective": "Add 3 sequence"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 50,
+          "targetScore": 60,
+          "questions": [
+            {
+              "id": "np_l2_1",
+              "prompt": "Find the next term: 3, 6, 12, 24, ___",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["24", "32", "20", "30"],
+              "options": [
+                "30",
+                "36",
+                "42",
+                "48"
+              ],
+              "correctIndex": 3,
+              "correctAnswer": "48",
+              "explanation": "Each number doubles: 24 × 2 = 48.",
+              "points": 15,
+              "objective": "Doubling sequence"
+            },
+            {
+              "id": "np_l2_2",
+              "prompt": "Find the next term: 1, 4, 9, 16, ___",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "20",
+                "24",
+                "25",
+                "36"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "25",
+              "explanation": "Square numbers: 1², 2², 3², 4², 5² = 25.",
+              "points": 15,
+              "objective": "Square sequence"
+            },
+            {
+              "id": "np_l2_3",
+              "prompt": "Find the missing middle number: 12, 18, ___, 30, 36",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "22",
+                "24",
+                "25",
+                "28"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "32",
-              "explanation": "Each number doubles: 16 × 2 = 32.",
-              "objective": "Recognize doubling patterns",
-              "points": 15
+              "correctAnswer": "24",
+              "explanation": "Add 6 each time: 18 + 6 = 24.",
+              "points": 15,
+              "objective": "Arithmetic sequence"
+            },
+            {
+              "id": "np_l2_4",
+              "prompt": "Reverse puzzle: 100, 85, 70, 55, ___",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "35",
+                "40",
+                "45",
+                "50"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "40",
+              "explanation": "Subtract 15 each step: 55 - 15 = 40.",
+              "points": 15,
+              "objective": "Decreasing sequence"
+            },
+            {
+              "id": "np_l2_5",
+              "prompt": "Alternating jump: 2, 5, 4, 7, 6, ___",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "8",
+                "9",
+                "10",
+                "11"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "9",
+              "explanation": "Pattern is +3, -1 repeating: 6 + 3 = 9.",
+              "points": 15,
+              "objective": "Alternating step"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 50,
+          "targetScore": 75,
+          "questions": [
+            {
+              "id": "np_l3_1",
+              "prompt": "Fibonacci pattern: 1, 1, 2, 3, 5, 8, ___",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "11",
+                "12",
+                "13",
+                "15"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "13",
+              "explanation": "Each term is the sum of the previous two: 5 + 8 = 13.",
+              "points": 20,
+              "objective": "Fibonacci rule"
+            },
+            {
+              "id": "np_l3_2",
+              "prompt": "Growing differences: 2, 3, 5, 8, 12, ___",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "15",
+                "16",
+                "17",
+                "18"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "17",
+              "explanation": "Differences are +1, +2, +3, +4, so next is +5: 12 + 5 = 17.",
+              "points": 20,
+              "objective": "Second-order difference"
+            },
+            {
+              "id": "np_l3_3",
+              "prompt": "Cube pattern: 1, 8, 27, 64, ___",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "81",
+                "100",
+                "125",
+                "144"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "125",
+              "explanation": "Perfect cubes: 1³, 2³, 3³, 4³, 5³ = 125.",
+              "points": 20,
+              "objective": "Cube sequence"
+            },
+            {
+              "id": "np_l3_4",
+              "prompt": "Halving pattern: 160, 80, 40, 20, ___",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "5",
+                "8",
+                "10",
+                "15"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "10",
+              "explanation": "Divide by 2 each step: 20 ÷ 2 = 10.",
+              "points": 15,
+              "objective": "Geometric halving"
+            },
+            {
+              "id": "np_l3_5",
+              "prompt": "Find x: 2, 6, 18, 54, x",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "108",
+                "144",
+                "162",
+                "216"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "162",
+              "explanation": "Multiply by 3 each step: 54 × 3 = 162.",
+              "points": 20,
+              "objective": "Geometric ×3"
             }
           ]
         }
@@ -337,49 +1723,284 @@
     {
       "gameId": "shape_matching",
       "title": "Shape Matching",
-      "instructions": "Match geometric shapes with their exact side and corner properties!",
+      "instructions": "Match each polygon or solid shape with its exact sides, corners, or properties!",
       "levels": [
         {
           "level": 1,
           "difficulty": "easy",
-          "timeLimitSeconds": 60,
-          "targetScore": 30,
+          "timeLimitSeconds": 50,
+          "targetScore": 40,
           "questions": [
             {
-              "id": "sm_1",
-              "prompt": "Which shape has 3 sides and 3 corners?",
+              "id": "sm_l1_1",
+              "prompt": "Match this 3-sided polygon: Which shape is a triangle?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["Square", "Triangle", "Pentagon", "Circle"],
+              "options": [
+                "Square",
+                "Triangle",
+                "Pentagon",
+                "Hexagon"
+              ],
               "correctIndex": 1,
               "correctAnswer": "Triangle",
-              "explanation": "A triangle always has 3 sides and 3 angles.",
-              "objective": "Classify triangles",
-              "points": 10
+              "explanation": "A triangle has 3 straight sides and 3 corners.",
+              "points": 10,
+              "objective": "Triangle"
             },
             {
-              "id": "sm_2",
-              "prompt": "Which shape has 4 equal sides and 4 right angles?",
+              "id": "sm_l1_2",
+              "prompt": "Which shape is a square with 4 equal sides?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["Triangle", "Square", "Pentagon", "Oval"],
-              "correctIndex": 1,
+              "options": [
+                "Circle",
+                "Triangle",
+                "Square",
+                "Hexagon"
+              ],
+              "correctIndex": 2,
               "correctAnswer": "Square",
-              "explanation": "A square has 4 equal sides and 4 right (90°) angles.",
-              "objective": "Identify square properties",
-              "points": 10
+              "explanation": "A square has 4 equal sides and 4 right angles.",
+              "points": 10,
+              "objective": "Square"
             },
             {
-              "id": "sm_3",
-              "prompt": "How many sides does an octagon have?",
+              "id": "sm_l1_3",
+              "prompt": "Which round shape is a circle with 0 straight sides?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "Circle",
+                "Rectangle",
+                "Pentagon",
+                "Octagon"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "Circle",
+              "explanation": "A circle has 0 straight sides and 0 corners.",
+              "points": 10,
+              "objective": "Circle"
+            },
+            {
+              "id": "sm_l1_4",
+              "prompt": "A door looks like which 4-sided shape (rectangle)?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "Triangle",
+                "Rectangle",
+                "Pentagon",
+                "Circle"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "Rectangle",
+              "explanation": "A rectangle has 4 right angles and opposite sides equal.",
+              "points": 10,
+              "objective": "Rectangle"
+            },
+            {
+              "id": "sm_l1_5",
+              "prompt": "How many corners does a pentagon have?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "5",
+              "explanation": "A pentagon has 5 sides and 5 vertices.",
+              "points": 10,
+              "objective": "Pentagon"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 50,
+          "targetScore": 60,
+          "questions": [
+            {
+              "id": "sm_l2_1",
+              "prompt": "Honeycomb cells form which 6-sided shape (hexagon)?",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["6", "7", "8", "10"],
+              "options": [
+                "Pentagon",
+                "Hexagon",
+                "Octagon",
+                "Triangle"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "Hexagon",
+              "explanation": "A hexagon has 6 sides.",
+              "points": 15,
+              "objective": "Hexagon"
+            },
+            {
+              "id": "sm_l2_2",
+              "prompt": "A stop sign forms an 8-sided octagon. How many sides is that?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "10"
+              ],
               "correctIndex": 2,
               "correctAnswer": "8",
-              "explanation": "Octa- means 8 (like an octopus with 8 arms), so an octagon has 8 sides.",
-              "objective": "Identify polygon side counts",
-              "points": 15
+              "explanation": "An octagon has 8 sides.",
+              "points": 15,
+              "objective": "Octagon"
+            },
+            {
+              "id": "sm_l2_3",
+              "prompt": "Match the 5-sided house icon: Which shape is a pentagon?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "Pentagon (5 sides)",
+                "Hexagon (6 sides)",
+                "Square (4 sides)",
+                "Triangle (3 sides)"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "Pentagon (5 sides)",
+              "explanation": "Pentagon always has 5 sides.",
+              "points": 15,
+              "objective": "Pentagon sides"
+            },
+            {
+              "id": "sm_l2_4",
+              "prompt": "In a triangle, what do all 3 interior angles add up to?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "90°",
+                "180°",
+                "270°",
+                "360°"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "180°",
+              "explanation": "Interior angles of any triangle always sum to 180°.",
+              "points": 15,
+              "objective": "Triangle angle sum"
+            },
+            {
+              "id": "sm_l2_5",
+              "prompt": "Which polygon has MORE sides: hexagon or pentagon?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "Pentagon",
+                "Hexagon",
+                "Equal",
+                "Neither is a polygon"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "Hexagon",
+              "explanation": "Hexagon has 6 sides vs pentagon's 5 sides.",
+              "points": 15,
+              "objective": "Compare polygons"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 50,
+          "targetScore": 75,
+          "questions": [
+            {
+              "id": "sm_l3_1",
+              "prompt": "What is the perimeter of a regular hexagon with side 7 cm?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "35 cm",
+                "42 cm",
+                "48 cm",
+                "49 cm"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "42 cm",
+              "explanation": "6 equal sides × 7 cm = 42 cm.",
+              "points": 20,
+              "objective": "Hexagon perimeter"
+            },
+            {
+              "id": "sm_l3_2",
+              "prompt": "A rectangle has perimeter 24 cm and width 4 cm. What is its length?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "6 cm",
+                "8 cm",
+                "10 cm",
+                "12 cm"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "8 cm",
+              "explanation": "l + w = 12, so l = 12 - 4 = 8 cm.",
+              "points": 20,
+              "objective": "Reverse rectangle perimeter"
+            },
+            {
+              "id": "sm_l3_3",
+              "prompt": "Each interior angle of an equilateral triangle measures:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "45°",
+                "60°",
+                "90°",
+                "120°"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "60°",
+              "explanation": "180° ÷ 3 = 60°.",
+              "points": 20,
+              "objective": "Equilateral triangle angles"
+            },
+            {
+              "id": "sm_l3_4",
+              "prompt": "A regular octagon has perimeter 72 m. What is one side length?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "8 m",
+                "9 m",
+                "10 m",
+                "12 m"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "9 m",
+              "explanation": "72 ÷ 8 = 9 m.",
+              "points": 20,
+              "objective": "Octagon side"
+            },
+            {
+              "id": "sm_l3_5",
+              "prompt": "What is the sum of interior angles of a square or rectangle?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "180°",
+                "270°",
+                "360°",
+                "540°"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "360°",
+              "explanation": "4 right angles: 4 × 90° = 360°.",
+              "points": 20,
+              "objective": "Quadrilateral angles"
             }
           ]
         }
@@ -388,61 +2009,284 @@
     {
       "gameId": "memory_match",
       "title": "Memory Match",
-      "instructions": "Flip cards to pair each math expression with its matching value!",
+      "instructions": "Flip matching pairs of mathematical expressions and their equivalent values!",
       "levels": [
         {
           "level": 1,
           "difficulty": "easy",
-          "timeLimitSeconds": 90,
+          "timeLimitSeconds": 60,
           "targetScore": 40,
           "questions": [
             {
-              "id": "mem_1",
-              "prompt": "Match: 4 + 5",
+              "id": "mm_g_l1_1",
+              "prompt": "Flip Pair Match: 1/2 equals which value?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["9", "8", "10", "7"],
-              "correctIndex": 0,
-              "correctAnswer": "9",
-              "explanation": "4 + 5 = 9.",
-              "objective": "Expression-to-value equivalence",
-              "points": 10
-            },
-            {
-              "id": "mem_2",
-              "prompt": "Match: 3 × 6",
-              "type": "mcq",
-              "difficulty": "medium",
-              "options": ["15", "18", "21", "12"],
+              "options": [
+                "0.25",
+                "0.5",
+                "0.75",
+                "1.5"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "18",
-              "explanation": "3 × 6 = 18.",
-              "objective": "Multiplication equivalence",
-              "points": 15
+              "correctAnswer": "0.5",
+              "explanation": "1/2 = 0.5.",
+              "points": 10,
+              "objective": "Fraction-decimal pairs"
             },
             {
-              "id": "mem_3",
-              "prompt": "Match: 1/2 of 24",
+              "id": "mm_g_l1_2",
+              "prompt": "Flip Pair Match: 6 + 6 equals which expression?",
               "type": "mcq",
-              "difficulty": "medium",
-              "options": ["10", "12", "14", "8"],
+              "difficulty": "easy",
+              "options": [
+                "3 × 4",
+                "2 × 5",
+                "4 × 4",
+                "3 × 3"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "3 × 4",
+              "explanation": "6 + 6 = 12 and 3 × 4 = 12.",
+              "points": 10,
+              "objective": "Equivalent sums & products"
+            },
+            {
+              "id": "mm_g_l1_3",
+              "prompt": "Flip Pair Match: 100 cents equals:",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "1 dime",
+                "1 dollar",
+                "10 dollars",
+                "5 quarters"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "1 dollar",
+              "explanation": "100 cents = 1 dollar.",
+              "points": 10,
+              "objective": "Money equivalence"
+            },
+            {
+              "id": "mm_g_l1_4",
+              "prompt": "Flip Pair Match: 15 - 7 equals:",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "4 + 4",
+                "3 + 4",
+                "5 + 4",
+                "6 + 4"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "4 + 4",
+              "explanation": "15 - 7 = 8 and 4 + 4 = 8.",
+              "points": 10,
+              "objective": "Equivalent expressions"
+            },
+            {
+              "id": "mm_g_l1_5",
+              "prompt": "Flip Pair Match: 1 dozen equals:",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "10",
+                "12",
+                "20",
+                "24"
+              ],
               "correctIndex": 1,
               "correctAnswer": "12",
-              "explanation": "Half of 24 is 24 ÷ 2 = 12.",
-              "objective": "Fraction of a whole",
-              "points": 15
-            },
+              "explanation": "A dozen is always 12.",
+              "points": 10,
+              "objective": "Everyday math units"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 55,
+          "targetScore": 60,
+          "questions": [
             {
-              "id": "mem_4",
-              "prompt": "Match: 25 - 9",
+              "id": "mm_g_l2_1",
+              "prompt": "Match Pair: 3 × 8 equals:",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["14", "16", "18", "15"],
+              "options": [
+                "4 × 6",
+                "5 × 5",
+                "2 × 10",
+                "3 × 9"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "4 × 6",
+              "explanation": "3 × 8 = 24 and 4 × 6 = 24.",
+              "points": 15,
+              "objective": "Factor pairs of 24"
+            },
+            {
+              "id": "mm_g_l2_2",
+              "prompt": "Match Pair: 25% equals which fraction?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "1/2",
+                "1/3",
+                "1/4",
+                "1/5"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "1/4",
+              "explanation": "25/100 = 1/4.",
+              "points": 15,
+              "objective": "Percent-fraction match"
+            },
+            {
+              "id": "mm_g_l2_3",
+              "prompt": "Match Pair: 2 hours equals how many minutes?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "60 min",
+                "90 min",
+                "120 min",
+                "180 min"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "120 min",
+              "explanation": "2 × 60 = 120 minutes.",
+              "points": 15,
+              "objective": "Time conversion"
+            },
+            {
+              "id": "mm_g_l2_4",
+              "prompt": "Match Pair: 3² (3 squared) equals:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "6",
+                "9",
+                "12",
+                "27"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "16",
-              "explanation": "25 - 10 + 1 = 16.",
-              "objective": "Mental subtraction",
-              "points": 15
+              "correctAnswer": "9",
+              "explanation": "3 × 3 = 9.",
+              "points": 15,
+              "objective": "Squares"
+            },
+            {
+              "id": "mm_g_l2_5",
+              "prompt": "Match Pair: 0.75 equals:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "3/4",
+                "2/3",
+                "3/5",
+                "4/5"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "3/4",
+              "explanation": "0.75 = 75/100 = 3/4.",
+              "points": 15,
+              "objective": "Decimal-fraction match"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 50,
+          "targetScore": 75,
+          "questions": [
+            {
+              "id": "mm_g_l3_1",
+              "prompt": "Match Pair: 4³ equals:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "12",
+                "16",
+                "64",
+                "81"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "64",
+              "explanation": "4 × 4 × 4 = 64.",
+              "points": 20,
+              "objective": "Powers & cubes"
+            },
+            {
+              "id": "mm_g_l3_2",
+              "prompt": "Match Pair: 1 kilometer equals:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "100 m",
+                "500 m",
+                "1000 m",
+                "10000 m"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "1000 m",
+              "explanation": "1 km = 1000 meters.",
+              "points": 15,
+              "objective": "Metric conversion"
+            },
+            {
+              "id": "mm_g_l3_3",
+              "prompt": "Match Pair: √144 equals:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "11",
+                "12",
+                "13",
+                "14"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "12",
+              "explanation": "12 × 12 = 144, so √144 = 12.",
+              "points": 20,
+              "objective": "Square roots"
+            },
+            {
+              "id": "mm_g_l3_4",
+              "prompt": "Match Pair: 3/5 as a percentage:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "35%",
+                "50%",
+                "60%",
+                "75%"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "60%",
+              "explanation": "3/5 = 60/100 = 60%.",
+              "points": 20,
+              "objective": "Fraction-percent"
+            },
+            {
+              "id": "mm_g_l3_5",
+              "prompt": "Match Pair: 7 × 12 equals:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "84",
+                "91",
+                "78",
+                "96"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "84",
+              "explanation": "7 × 12 = 84.",
+              "points": 20,
+              "objective": "Tables"
             }
           ]
         }
@@ -451,61 +2295,284 @@
     {
       "gameId": "multiplication_challenge",
       "title": "Multiplication Challenge",
-      "instructions": "Beat the clock on times-table challenges from ×2 through ×12!",
+      "instructions": "Race the clock to conquer multiplication tables from ×2 up to ×12!",
       "levels": [
         {
           "level": 1,
-          "difficulty": "medium",
+          "difficulty": "easy",
           "timeLimitSeconds": 45,
-          "targetScore": 40,
+          "targetScore": 45,
           "questions": [
             {
-              "id": "mc_1",
+              "id": "mc_l1_1",
+              "prompt": "2 × 9 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "16",
+                "18",
+                "20",
+                "22"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "18",
+              "explanation": "2 × 9 = 18.",
+              "points": 10,
+              "objective": "×2 table"
+            },
+            {
+              "id": "mc_l1_2",
+              "prompt": "5 × 7 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "30",
+                "35",
+                "40",
+                "45"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "35",
+              "explanation": "5 × 7 = 35.",
+              "points": 10,
+              "objective": "×5 table"
+            },
+            {
+              "id": "mc_l1_3",
+              "prompt": "3 × 8 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "21",
+                "24",
+                "27",
+                "30"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "24",
+              "explanation": "3 × 8 = 24.",
+              "points": 10,
+              "objective": "×3 table"
+            },
+            {
+              "id": "mc_l1_4",
+              "prompt": "4 × 6 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "20",
+                "22",
+                "24",
+                "28"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "24",
+              "explanation": "4 × 6 = 24.",
+              "points": 10,
+              "objective": "×4 table"
+            },
+            {
+              "id": "mc_l1_5",
+              "prompt": "10 × 9 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "19",
+                "80",
+                "90",
+                "100"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "90",
+              "explanation": "10 × 9 = 90.",
+              "points": 10,
+              "objective": "×10 table"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 40,
+          "targetScore": 60,
+          "questions": [
+            {
+              "id": "mc_l2_1",
               "prompt": "7 × 8 = ?",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["54", "56", "58", "48"],
+              "options": [
+                "54",
+                "56",
+                "58",
+                "64"
+              ],
               "correctIndex": 1,
               "correctAnswer": "56",
-              "explanation": "7 × 8 = 56 (think 5-6-7-8: 56 = 7 × 8).",
-              "objective": "Recall 7 and 8 times tables",
-              "points": 15
+              "explanation": "7 × 8 = 56.",
+              "points": 15,
+              "objective": "×7 & ×8 tables"
             },
             {
-              "id": "mc_2",
+              "id": "mc_l2_2",
               "prompt": "9 × 6 = ?",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["54", "56", "45", "63"],
-              "correctIndex": 0,
+              "options": [
+                "48",
+                "52",
+                "54",
+                "63"
+              ],
+              "correctIndex": 2,
               "correctAnswer": "54",
-              "explanation": "(10 × 6) - 6 = 60 - 6 = 54.",
-              "objective": "Recall 9 times table",
-              "points": 15
+              "explanation": "9 × 6 = 54.",
+              "points": 15,
+              "objective": "×9 table"
             },
             {
-              "id": "mc_3",
+              "id": "mc_l2_3",
+              "prompt": "8 × 9 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "64",
+                "72",
+                "74",
+                "81"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "72",
+              "explanation": "8 × 9 = 72.",
+              "points": 15,
+              "objective": "×8 & ×9 tables"
+            },
+            {
+              "id": "mc_l2_4",
+              "prompt": "6 × 7 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "36",
+                "42",
+                "48",
+                "49"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "42",
+              "explanation": "6 × 7 = 42.",
+              "points": 15,
+              "objective": "×6 table"
+            },
+            {
+              "id": "mc_l2_5",
               "prompt": "11 × 7 = ?",
               "type": "mcq",
-              "difficulty": "easy",
-              "options": ["70", "77", "84", "67"],
+              "difficulty": "medium",
+              "options": [
+                "70",
+                "77",
+                "84",
+                "88"
+              ],
               "correctIndex": 1,
               "correctAnswer": "77",
               "explanation": "11 × 7 = 77.",
-              "objective": "Recall 11 times table",
-              "points": 10
-            },
+              "points": 15,
+              "objective": "×11 table"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 35,
+          "targetScore": 80,
+          "questions": [
             {
-              "id": "mc_4",
-              "prompt": "12 × 8 = ?",
+              "id": "mc_l3_1",
+              "prompt": "12 × 9 = ?",
               "type": "mcq",
               "difficulty": "hard",
-              "options": ["86", "96", "92", "88"],
+              "options": [
+                "96",
+                "104",
+                "108",
+                "112"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "108",
+              "explanation": "10 × 9 + 2 × 9 = 90 + 18 = 108.",
+              "points": 20,
+              "objective": "×12 table"
+            },
+            {
+              "id": "mc_l3_2",
+              "prompt": "12 × 11 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "121",
+                "132",
+                "144",
+                "122"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "96",
-              "explanation": "(10 × 8) + (2 × 8) = 80 + 16 = 96.",
-              "objective": "Recall 12 times table",
-              "points": 20
+              "correctAnswer": "132",
+              "explanation": "12 × 10 + 12 = 132.",
+              "points": 20,
+              "objective": "×12 table"
+            },
+            {
+              "id": "mc_l3_3",
+              "prompt": "15 × 7 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "95",
+                "100",
+                "105",
+                "115"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "105",
+              "explanation": "10 × 7 + 5 × 7 = 70 + 35 = 105.",
+              "points": 20,
+              "objective": "Mental multiplication"
+            },
+            {
+              "id": "mc_l3_4",
+              "prompt": "8 × 16 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "118",
+                "124",
+                "128",
+                "136"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "128",
+              "explanation": "8 × 10 + 8 × 6 = 80 + 48 = 128.",
+              "points": 20,
+              "objective": "Distributive speed"
+            },
+            {
+              "id": "mc_l3_5",
+              "prompt": "What missing factor completes 13 × ___ = 91?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "13 × 7 = 70 + 21 = 91.",
+              "points": 20,
+              "objective": "Inverse multiplication"
             }
           ]
         }
@@ -514,49 +2581,284 @@
     {
       "gameId": "missing_number",
       "title": "Missing Number",
-      "instructions": "Find the hidden number that makes each equation balanced and true!",
+      "instructions": "Balance every equation by choosing the exact number that fits in the blank box!",
       "levels": [
         {
           "level": 1,
-          "difficulty": "medium",
-          "timeLimitSeconds": 60,
+          "difficulty": "easy",
+          "timeLimitSeconds": 50,
           "targetScore": 40,
           "questions": [
             {
-              "id": "mn_1",
-              "prompt": "? + 7 = 16",
+              "id": "mn_l1_1",
+              "prompt": "___ + 8 = 15",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["8", "9", "10", "7"],
-              "correctIndex": 1,
-              "correctAnswer": "9",
-              "explanation": "16 - 7 = 9, so 9 + 7 = 16.",
-              "objective": "Solve missing addend",
-              "points": 10
+              "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "7",
+              "explanation": "15 - 8 = 7.",
+              "points": 10,
+              "objective": "Missing addend"
             },
             {
-              "id": "mn_2",
-              "prompt": "6 × ? = 42",
+              "id": "mn_l1_2",
+              "prompt": "14 - ___ = 9",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "4",
+                "5",
+                "6",
+                "7"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "5",
+              "explanation": "14 - 9 = 5.",
+              "points": 10,
+              "objective": "Missing subtrahend"
+            },
+            {
+              "id": "mn_l1_3",
+              "prompt": "6 + ___ = 20",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "12",
+                "13",
+                "14",
+                "15"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "14",
+              "explanation": "20 - 6 = 14.",
+              "points": 10,
+              "objective": "Bonds to 20"
+            },
+            {
+              "id": "mn_l1_4",
+              "prompt": "___ - 4 = 11",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "7",
+                "13",
+                "15",
+                "16"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "15",
+              "explanation": "11 + 4 = 15.",
+              "points": 10,
+              "objective": "Missing minuend"
+            },
+            {
+              "id": "mn_l1_5",
+              "prompt": "5 × ___ = 35",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "5",
+                "6",
+                "7",
+                "8"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "7",
+              "explanation": "35 ÷ 5 = 7.",
+              "points": 10,
+              "objective": "Missing factor"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 45,
+          "targetScore": 60,
+          "questions": [
+            {
+              "id": "mn_l2_1",
+              "prompt": "___ × 8 = 72",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["6", "7", "8", "9"],
-              "correctIndex": 1,
-              "correctAnswer": "7",
-              "explanation": "42 ÷ 6 = 7, so 6 × 7 = 42.",
-              "objective": "Solve missing factor",
-              "points": 15
+              "options": [
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9",
+              "explanation": "9 × 8 = 72.",
+              "points": 15,
+              "objective": "Missing factor"
             },
             {
-              "id": "mn_3",
-              "prompt": "? - 14 = 19",
+              "id": "mn_l2_2",
+              "prompt": "54 ÷ ___ = 6",
               "type": "mcq",
-              "difficulty": "hard",
-              "options": ["5", "33", "23", "35"],
+              "difficulty": "medium",
+              "options": [
+                "7",
+                "8",
+                "9",
+                "12"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9",
+              "explanation": "54 ÷ 9 = 6.",
+              "points": 15,
+              "objective": "Missing divisor"
+            },
+            {
+              "id": "mn_l2_3",
+              "prompt": "27 + ___ = 60",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "23",
+                "33",
+                "37",
+                "43"
+              ],
               "correctIndex": 1,
               "correctAnswer": "33",
-              "explanation": "Add 14 back to 19: 19 + 14 = 33.",
-              "objective": "Solve missing minuend",
-              "points": 20
+              "explanation": "60 - 27 = 33.",
+              "points": 15,
+              "objective": "Missing two-digit addend"
+            },
+            {
+              "id": "mn_l2_4",
+              "prompt": "___ ÷ 7 = 8",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "48",
+                "54",
+                "56",
+                "63"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "56",
+              "explanation": "8 × 7 = 56.",
+              "points": 15,
+              "objective": "Missing dividend"
+            },
+            {
+              "id": "mn_l2_5",
+              "prompt": "2 × ___ + 3 = 17",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "2 × 7 = 14, and 14 + 3 = 17.",
+              "points": 15,
+              "objective": "Two-step missing box"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 45,
+          "targetScore": 75,
+          "questions": [
+            {
+              "id": "mn_l3_1",
+              "prompt": "3 × ___ - 5 = 25",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "8",
+                "9",
+                "10",
+                "11"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "10",
+              "explanation": "3 × 10 = 30; 30 - 5 = 25.",
+              "points": 20,
+              "objective": "Two-step linear balance"
+            },
+            {
+              "id": "mn_l3_2",
+              "prompt": "___ % of 80 = 20",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "15",
+                "20",
+                "25",
+                "30"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "25",
+              "explanation": "20/80 = 1/4 = 25%.",
+              "points": 20,
+              "objective": "Missing percent"
+            },
+            {
+              "id": "mn_l3_3",
+              "prompt": "(12 + ___) ÷ 4 = 7",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "12",
+                "16",
+                "18",
+                "20"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "16",
+              "explanation": "4 × 7 = 28; 28 - 12 = 16.",
+              "points": 20,
+              "objective": "Parentheses balance"
+            },
+            {
+              "id": "mn_l3_4",
+              "prompt": "15 × 6 = 9 × ___",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "8",
+                "9",
+                "10",
+                "12"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "10",
+              "explanation": "15 × 6 = 90, and 9 × 10 = 90.",
+              "points": 20,
+              "objective": "Equivalent products"
+            },
+            {
+              "id": "mn_l3_5",
+              "prompt": "___² + 11 = 60",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "60 - 11 = 49, and 7² = 49.",
+              "points": 20,
+              "objective": "Missing square base"
             }
           ]
         }
@@ -565,49 +2867,284 @@
     {
       "gameId": "daily_challenge",
       "title": "Daily Challenge",
-      "instructions": "Complete today's mixed math sprint to earn bonus stars and keep your streak alive!",
+      "instructions": "Complete today's mixed star sprint to grow your Math World learning streak!",
       "levels": [
         {
           "level": 1,
-          "difficulty": "medium",
-          "timeLimitSeconds": 60,
-          "targetScore": 40,
+          "difficulty": "easy",
+          "timeLimitSeconds": 50,
+          "targetScore": 45,
           "questions": [
             {
-              "id": "dc_1",
-              "prompt": "What is 15 + 27?",
+              "id": "dc_l1_1",
+              "prompt": "Warm-Up: 24 + 16 = ?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["32", "42", "43", "52"],
-              "correctIndex": 1,
-              "correctAnswer": "42",
-              "explanation": "15 + 20 = 35, and 35 + 7 = 42.",
-              "objective": "Mixed daily arithmetic",
-              "points": 15
+              "options": [
+                "30",
+                "38",
+                "40",
+                "42"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "40",
+              "explanation": "24 + 16 = 40.",
+              "points": 10,
+              "objective": "Daily addition"
             },
             {
-              "id": "dc_2",
-              "prompt": "A rectangle is 9 m long and 4 m wide. What is its area?",
+              "id": "dc_l1_2",
+              "prompt": "Warm-Up: 6 × 4 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "20",
+                "24",
+                "28",
+                "32"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "24",
+              "explanation": "6 × 4 = 24.",
+              "points": 10,
+              "objective": "Daily multiplication"
+            },
+            {
+              "id": "dc_l1_3",
+              "prompt": "Warm-Up: 30 - 12 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "16",
+                "18",
+                "20",
+                "22"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "18",
+              "explanation": "30 - 12 = 18.",
+              "points": 10,
+              "objective": "Daily subtraction"
+            },
+            {
+              "id": "dc_l1_4",
+              "prompt": "Warm-Up: Half of 26 = ?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "11",
+                "12",
+                "13",
+                "14"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "13",
+              "explanation": "26 ÷ 2 = 13.",
+              "points": 10,
+              "objective": "Halving"
+            },
+            {
+              "id": "dc_l1_5",
+              "prompt": "Warm-Up: How many sides does a rectangle have?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "4",
+              "explanation": "A rectangle has 4 sides.",
+              "points": 10,
+              "objective": "Shapes"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 50,
+          "targetScore": 60,
+          "questions": [
+            {
+              "id": "dc_l2_1",
+              "prompt": "Daily Mix: 1/4 of 48 = ?",
               "type": "mcq",
               "difficulty": "medium",
-              "options": ["26 m²", "36 m²", "13 m²", "32 m²"],
-              "correctIndex": 1,
-              "correctAnswer": "36 m²",
-              "explanation": "Area = length × width = 9 × 4 = 36 m².",
-              "objective": "Rectangle area",
-              "points": 15
+              "options": [
+                "8",
+                "10",
+                "12",
+                "16"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "12",
+              "explanation": "48 ÷ 4 = 12.",
+              "points": 15,
+              "objective": "Fraction of whole"
             },
             {
-              "id": "dc_3",
-              "prompt": "Which fraction equals 0.75?",
+              "id": "dc_l2_2",
+              "prompt": "Daily Mix: 45 minutes + 35 minutes equals:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "1 hr 10 min",
+                "1 hr 15 min",
+                "1 hr 20 min",
+                "1 hr 30 min"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "1 hr 20 min",
+              "explanation": "80 minutes = 1 hour 20 minutes.",
+              "points": 15,
+              "objective": "Time addition"
+            },
+            {
+              "id": "dc_l2_3",
+              "prompt": "Daily Mix: 9 × 8 - 12 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "56",
+                "60",
+                "64",
+                "72"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "60",
+              "explanation": "72 - 12 = 60.",
+              "points": 15,
+              "objective": "Order of operations"
+            },
+            {
+              "id": "dc_l2_4",
+              "prompt": "Daily Mix: Perimeter of an equilateral triangle with side 9 cm?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "18 cm",
+                "27 cm",
+                "36 cm",
+                "81 cm"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "27 cm",
+              "explanation": "3 × 9 = 27 cm.",
+              "points": 15,
+              "objective": "Perimeter"
+            },
+            {
+              "id": "dc_l2_5",
+              "prompt": "Daily Mix: 3.5 + 2.75 = ?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "5.25",
+                "6.05",
+                "6.25",
+                "6.50"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "6.25",
+              "explanation": "3.50 + 2.75 = 6.25.",
+              "points": 15,
+              "objective": "Decimal addition"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 50,
+          "targetScore": 80,
+          "questions": [
+            {
+              "id": "dc_l3_1",
+              "prompt": "Star Boss: 15% of 200 = ?",
               "type": "mcq",
               "difficulty": "hard",
-              "options": ["1/4", "2/3", "3/4", "4/5"],
+              "options": [
+                "20",
+                "25",
+                "30",
+                "40"
+              ],
               "correctIndex": 2,
-              "correctAnswer": "3/4",
-              "explanation": "0.75 = 75/100 = 3/4.",
-              "objective": "Decimal to fraction conversion",
-              "points": 20
+              "correctAnswer": "30",
+              "explanation": "10% is 20, 5% is 10 → 30.",
+              "points": 20,
+              "objective": "Daily percentage"
+            },
+            {
+              "id": "dc_l3_2",
+              "prompt": "Star Boss: Simplify ratio 18 : 24:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "2 : 3",
+                "3 : 4",
+                "4 : 5",
+                "6 : 8"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "3 : 4",
+              "explanation": "Divide both by 6 → 3 : 4.",
+              "points": 20,
+              "objective": "Ratios"
+            },
+            {
+              "id": "dc_l3_3",
+              "prompt": "Star Boss: Average (mean) of 10, 14, 18, 22?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "14",
+                "15",
+                "16",
+                "18"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "16",
+              "explanation": "Sum = 64; 64 ÷ 4 = 16.",
+              "points": 20,
+              "objective": "Mean average"
+            },
+            {
+              "id": "dc_l3_4",
+              "prompt": "Star Boss: Solve 5n + 4 = 49",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "7",
+                "8",
+                "9",
+                "10"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "9",
+              "explanation": "5n = 45 → n = 9.",
+              "points": 20,
+              "objective": "Algebra"
+            },
+            {
+              "id": "dc_l3_5",
+              "prompt": "Star Boss: Area of a 12 m × 8 m floor?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "40 m²",
+                "84 m²",
+                "96 m²",
+                "104 m²"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "96 m²",
+              "explanation": "12 × 8 = 96 m².",
+              "points": 20,
+              "objective": "Area"
             }
           ]
         }
@@ -616,49 +3153,284 @@
     {
       "gameId": "math_quiz",
       "title": "Math Quiz",
-      "instructions": "Test your overall Kids Math World skills across numbers, shapes, and operations!",
+      "instructions": "Test your complete Kids Math World skills across numbers, shapes, fractions, and logic!",
       "levels": [
         {
           "level": 1,
-          "difficulty": "medium",
-          "timeLimitSeconds": 75,
-          "targetScore": 40,
+          "difficulty": "easy",
+          "timeLimitSeconds": 60,
+          "targetScore": 45,
           "questions": [
             {
-              "id": "mq_1",
-              "prompt": "What is 100 - 37?",
-              "type": "mcq",
-              "difficulty": "medium",
-              "options": ["63", "73", "67", "53"],
-              "correctIndex": 0,
-              "correctAnswer": "63",
-              "explanation": "100 - 30 = 70, and 70 - 7 = 63.",
-              "objective": "Complements to 100",
-              "points": 15
-            },
-            {
-              "id": "mq_2",
-              "prompt": "How many minutes are in 1 hour and 15 minutes?",
+              "id": "mq_l1_1",
+              "prompt": "Which number is greatest: 14, 41, 29, 38?",
               "type": "mcq",
               "difficulty": "easy",
-              "options": ["65 minutes", "75 minutes", "85 minutes", "90 minutes"],
+              "options": [
+                "14",
+                "41",
+                "29",
+                "38"
+              ],
               "correctIndex": 1,
-              "correctAnswer": "75 minutes",
-              "explanation": "1 hour = 60 minutes, and 60 + 15 = 75 minutes.",
-              "objective": "Time unit conversion",
-              "points": 15
+              "correctAnswer": "41",
+              "explanation": "41 has 4 tens, more than all others.",
+              "points": 10,
+              "objective": "Comparing two-digit numbers"
             },
             {
-              "id": "mq_3",
-              "prompt": "What is 8 × 7 + 4?",
+              "id": "mq_l1_2",
+              "prompt": "What is 19 + 11?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "28",
+                "29",
+                "30",
+                "31"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "30",
+              "explanation": "19 + 1 + 10 = 30.",
+              "points": 10,
+              "objective": "Mental sums"
+            },
+            {
+              "id": "mq_l1_3",
+              "prompt": "How many months are in 1 year?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "10",
+                "12",
+                "24",
+                "52"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "12",
+              "explanation": "There are 12 months in a year.",
+              "points": 10,
+              "objective": "Calendar units"
+            },
+            {
+              "id": "mq_l1_4",
+              "prompt": "Which shape has 3 vertices?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "Square",
+                "Triangle",
+                "Circle",
+                "Hexagon"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "Triangle",
+              "explanation": "A triangle has 3 vertices.",
+              "points": 10,
+              "objective": "Geometry"
+            },
+            {
+              "id": "mq_l1_5",
+              "prompt": "What is 4 × 5?",
+              "type": "mcq",
+              "difficulty": "easy",
+              "options": [
+                "15",
+                "20",
+                "25",
+                "9"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "20",
+              "explanation": "4 × 5 = 20.",
+              "points": 10,
+              "objective": "Multiplication"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "difficulty": "medium",
+          "timeLimitSeconds": 55,
+          "targetScore": 60,
+          "questions": [
+            {
+              "id": "mq_l2_1",
+              "prompt": "What is 63 ÷ 9?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "7",
+              "explanation": "9 × 7 = 63.",
+              "points": 15,
+              "objective": "Division"
+            },
+            {
+              "id": "mq_l2_2",
+              "prompt": "Which fraction is equivalent to 2/3?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "4/6",
+                "3/6",
+                "4/9",
+                "5/6"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "4/6",
+              "explanation": "Multiply numerator & denominator by 2: 4/6.",
+              "points": 15,
+              "objective": "Fractions"
+            },
+            {
+              "id": "mq_l2_3",
+              "prompt": "How many grams equal 1 kilogram?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "100 g",
+                "500 g",
+                "1000 g",
+                "10000 g"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "1000 g",
+              "explanation": "1 kg = 1000 grams.",
+              "points": 15,
+              "objective": "Metric mass"
+            },
+            {
+              "id": "mq_l2_4",
+              "prompt": "Find the perimeter of a 7 cm square:",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "14 cm",
+                "21 cm",
+                "28 cm",
+                "49 cm"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "28 cm",
+              "explanation": "4 × 7 = 28 cm.",
+              "points": 15,
+              "objective": "Perimeter"
+            },
+            {
+              "id": "mq_l2_5",
+              "prompt": "What is 0.4 + 0.65?",
+              "type": "mcq",
+              "difficulty": "medium",
+              "options": [
+                "0.69",
+                "1.05",
+                "1.15",
+                "0.95"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "1.05",
+              "explanation": "0.40 + 0.65 = 1.05.",
+              "points": 15,
+              "objective": "Decimals"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "difficulty": "hard",
+          "timeLimitSeconds": 55,
+          "targetScore": 80,
+          "questions": [
+            {
+              "id": "mq_l3_1",
+              "prompt": "A bag holds 3 red, 2 blue, and 5 green marbles. Fraction of BLUE marbles?",
               "type": "mcq",
               "difficulty": "hard",
-              "options": ["56", "60", "88", "64"],
+              "options": [
+                "1/5",
+                "1/4",
+                "1/2",
+                "2/5"
+              ],
+              "correctIndex": 0,
+              "correctAnswer": "1/5",
+              "explanation": "Total = 10 marbles; 2/10 = 1/5.",
+              "points": 20,
+              "objective": "Fractions & probability"
+            },
+            {
+              "id": "mq_l3_2",
+              "prompt": "Solve: 6 × (8 - 3) + 4 = ?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "30",
+                "34",
+                "47",
+                "52"
+              ],
               "correctIndex": 1,
+              "correctAnswer": "34",
+              "explanation": "Parentheses first: 6 × 5 + 4 = 34.",
+              "points": 20,
+              "objective": "BODMAS"
+            },
+            {
+              "id": "mq_l3_3",
+              "prompt": "What is 40% of 150?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "45",
+                "50",
+                "60",
+                "75"
+              ],
+              "correctIndex": 2,
               "correctAnswer": "60",
-              "explanation": "Multiply first: 8 × 7 = 56, then add 4 to get 60.",
-              "objective": "Order of operations basics",
-              "points": 20
+              "explanation": "10% is 15, so 40% = 4 × 15 = 60.",
+              "points": 20,
+              "objective": "Percentage"
+            },
+            {
+              "id": "mq_l3_4",
+              "prompt": "If a train leaves at 2:15 PM and arrives at 4:00 PM, how long was the trip?",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "1 hr 35 min",
+                "1 hr 45 min",
+                "2 hr 15 min",
+                "1 hr 55 min"
+              ],
+              "correctIndex": 1,
+              "correctAnswer": "1 hr 45 min",
+              "explanation": "2:15 to 3:15 is 1 hr, plus 45 min to 4:00 → 1 hr 45 min.",
+              "points": 20,
+              "objective": "Elapsed time"
+            },
+            {
+              "id": "mq_l3_5",
+              "prompt": "Find x when 7x = 98:",
+              "type": "mcq",
+              "difficulty": "hard",
+              "options": [
+                "12",
+                "13",
+                "14",
+                "15"
+              ],
+              "correctIndex": 2,
+              "correctAnswer": "14",
+              "explanation": "98 ÷ 7 = 14.",
+              "points": 20,
+              "objective": "Basic algebra"
             }
           ]
         }

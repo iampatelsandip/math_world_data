@@ -1,14 +1,32 @@
 {
   "languageCode": "gu",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "nativeName": "ગુજરાતી",
   "translations": {
-    "welcome_kids": "પાછા આવવા બદલ સ્વાગત છે, સંશોધક!",
-    "welcome_students": "શું તમે ગણિતમાં આગળ વધવા તૈયાર છો?",
-    "welcome_adults": "ગાણિતિક અને માત્રાત્મક કાર્યસ્થળ",
+    "welcome_kids": "ફરી સ્વાગત છે, ગણિત મિત્ર!",
+    "welcome_students": "શું તમે તમારા ગણિતને આગળ વધારવા તૈયાર છો?",
+    "welcome_adults": "ગાણિતિક અને માત્રાત્મક કાર્યક્ષેત્ર",
     "online_required_title": "ઇન્ટરનેટ કનેક્શન જરૂરી છે",
     "online_required_body": "પાઠ, ક્વિઝ અને રમતો શરૂ કરવા માટે સક્રિય ઇન્ટરનેટ કનેક્શન જરૂરી છે.",
-    "correct_feedback": "શાબાશ! તમારો જવાબ બિલકુલ સાચો છે.",
-    "incorrect_feedback": "બરાબર નથી—રીત સમજવા માટે સમજૂતી જુઓ."
+    "correct_feedback": "શાબાશ! આ ગાણિતિક રીતે બિલકુલ સાચું છે.",
+    "incorrect_feedback": "થોડું ચૂક્યા—પદ્ધતિ સમજવા માટે સમજૂતી જુઓ.",
+    "daily_challenge": "દૈનિક પડકાર",
+    "continue_learning": "શીખવાનું ચાલુ રાખો",
+    "stars_collected": "એકત્રિત તારાઓ",
+    "learning_streak": "શીખવાની શ્રેણી",
+    "level_complete": "સ્તર પૂર્ણ!",
+    "game_over": "રમત સમાપ્ત",
+    "next_level": "આગળનું સ્તર",
+    "replay": "ફરી રમો",
+    "start_game": "રમત શરૂ કરો",
+    "pause_game": "થોભો",
+    "resume_game": "ચાલુ રાખો",
+    "accuracy": "ચોકસાઈ",
+    "solution_review": "ઉકેલ સમીક્ષા",
+    "formulas": "સૂત્ર લાઇબ્રેરી",
+    "tools": "ગાણિતિક સાધનો",
+    "achievements": "સિદ્ધિઓ",
+    "offline_blocked": "તમે ઑફલાઇન છો. આ પ્રવૃત્તિ શરૂ કરવા ઇન્ટરનેટથી જોડાઓ.",
+    "retry_connection": "ફરી પ્રયાસ કરો"
   }
 }

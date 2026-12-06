@@ -1,30 +1,32 @@
 {
   "id": "adults_linear_algebra",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "adults",
   "category": "linear_algebra",
-  "title": "Linear Algebra & Matrices",
-  "summary": "Vectors, dot products, matrix multiplication, determinants, inverses, and eigenvalues.",
+  "title": "Linear Algebra, Matrices, Vector Spaces & Eigenvalues",
+  "summary": "Master matrix operations, determinants, inverses, rank, vector orthogonality, and spectral theory.",
   "lessons": [
     {
       "id": "ad_la_l1",
       "level": 1,
-      "title": "Matrices, Determinants & Vector Spaces",
-      "subject": "Linear Algebra & Matrices",
-      "estimatedMinutes": 15,
+      "title": "Matrices, Transpose & Multiplication",
+      "subject": "Matrices",
+      "estimatedMinutes": 13,
       "learningObjectives": [
-        "Compute determinants and traces of 2×2 and 3×3 matrices",
-        "Evaluate vector dot products and orthogonality"
+        "Perform conformable matrix multiplication and transpose algebra",
+        "Compute traces and 2×2 determinants"
       ],
       "sections": [
         {
-          "title": "Determinant & Invertibility",
-          "explanation": "A square matrix A is invertible if and only if det(A) ≠ 0. For a 2×2 matrix [[a, b], [c, d]], det(A) = ad - bc.",
-          "formulaTex": "\\det\\begin{pmatrix}a & b\\\\ c & d\\end{pmatrix} = ad - bc",
+          "title": "Matrix Dimensions & Transpose Laws",
+          "explanation": "Multiplying an (m × n) matrix by an (n × p) matrix yields an (m × p) matrix. Transpose reverses product order: (AB)ᵀ = BᵀAᵀ.",
+          "formulaTex": "(AB)^T = B^T A^T, \\quad \\text{tr}(A) = \\sum_i a_{ii}",
           "solvedExamples": [
             {
-              "problem": "Find det(A) for A = [[4, 3], [2, 5]].",
-              "steps": ["det(A) = (4)(5) - (3)(2) = 20 - 6 = 14"],
+              "problem": "Compute det([[4, 3], [2, 5]])",
+              "steps": [
+                "(4)(5) - (3)(2) = 20 - 6 = 14."
+              ],
               "answer": "14"
             }
           ]
@@ -32,40 +34,433 @@
       ],
       "practiceQuestions": [
         {
-          "id": "ad_la_q1",
-          "prompt": "Find the determinant of A = [[5, 2], [3, 4]].",
+          "id": "la_l1_q1",
+          "prompt": "Compute det([[4, 3], [2, 5]]):",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["14", "26", "12", "-14"],
-          "correctIndex": 0,
+          "options": [
+            "8",
+            "14",
+            "20",
+            "26"
+          ],
+          "correctIndex": 1,
           "correctAnswer": "14",
-          "explanation": "det(A) = (5 × 4) - (2 × 3) = 20 - 6 = 14.",
-          "objective": "Compute 2×2 determinant",
-          "points": 15
+          "explanation": "4×5 - 3×2 = 14.",
+          "points": 15,
+          "objective": "2×2 determinant"
         },
         {
-          "id": "ad_la_q2",
-          "prompt": "Compute the dot product of u = (2, -3, 4) and v = (5, 2, -1).",
+          "id": "la_l1_q2",
+          "prompt": "If A is 2×3 and B is 3×5, what is the dimension of AB?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "2×5",
+            "3×3",
+            "5×2",
+            "Undefined"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "2×5",
+          "explanation": "Inner dimensions 3=3 match; outer dimensions give 2×5.",
+          "points": 15,
+          "objective": "Matrix conformability"
+        },
+        {
+          "id": "la_l1_q3",
+          "prompt": "Simplify (AB)ᵀ (transpose of product):",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["0", "2", "12", "-2"],
-          "correctIndex": 0,
-          "correctAnswer": "0",
-          "explanation": "u·v = (2)(5) + (-3)(2) + (4)(-1) = 10 - 6 - 4 = 0, so u and v are orthogonal.",
-          "objective": "Evaluate Euclidean dot product",
-          "points": 20
+          "options": [
+            "AᵀBᵀ",
+            "BᵀAᵀ",
+            "(BA)ᵀ",
+            "A⁻¹B⁻¹"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "BᵀAᵀ",
+          "explanation": "Transpose reverses multiplication order: BᵀAᵀ.",
+          "points": 20,
+          "objective": "Transpose identity"
         },
         {
-          "id": "ad_la_q3",
-          "prompt": "What is the trace of M = [[7, 1], [-2, 5]]?",
+          "id": "la_l1_q4",
+          "prompt": "Find trace([[7, 2], [-1, 5]]):",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["12", "37", "2", "6"],
-          "correctIndex": 0,
+          "options": [
+            "11",
+            "12",
+            "13",
+            "37"
+          ],
+          "correctIndex": 1,
           "correctAnswer": "12",
-          "explanation": "The trace is the sum of main diagonal entries: 7 + 5 = 12 (which also equals the sum of eigenvalues).",
-          "objective": "Compute matrix trace",
-          "points": 15
+          "explanation": "Sum of main diagonal entries: 7 + 5 = 12.",
+          "points": 15,
+          "objective": "Matrix trace"
+        },
+        {
+          "id": "la_l1_q5",
+          "prompt": "Compute [[1, 2], [0, 3]] × [[2], [4]]:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "[[10], [12]]",
+            "[[8], [12]]",
+            "[[6], [9]]",
+            "[[10], [6]]"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "[[10], [12]]",
+          "explanation": "Row 1: 1×2 + 2×4 = 10; Row 2: 0×2 + 3×4 = 12.",
+          "points": 20,
+          "objective": "Matrix-vector product"
+        }
+      ]
+    },
+    {
+      "id": "ad_la_l2",
+      "level": 2,
+      "title": "Determinants, Matrix Inverses & Rank",
+      "subject": "Matrices",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Invert 2×2 matrices using adjugates and determinants",
+        "Determine matrix invertibility and row rank"
+      ],
+      "sections": [
+        {
+          "title": "Inverses & Singular Matrices",
+          "explanation": "A square matrix is invertible if and only if det(A) ≠ 0, equivalently its columns are linearly independent (full rank).",
+          "formulaTex": "A^{-1} = \\frac{1}{ad - bc}\\begin{pmatrix} d & -b \\\\ -c & a \\end{pmatrix}",
+          "solvedExamples": [
+            {
+              "problem": "Invert A = [[3, 5], [1, 2]]",
+              "steps": [
+                "det(A) = 6 - 5 = 1.",
+                "Swap diagonal & negate off-diagonal: [[2, -5], [-1, 3]]."
+              ],
+              "answer": "[[2, -5], [-1, 3]]"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "la_l2_q1",
+          "prompt": "Find A⁻¹ for A = [[3, 5], [1, 2]]:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "[[2, -5], [-1, 3]]",
+            "[[3, -5], [-1, 2]]",
+            "[[2, 5], [1, 3]]",
+            "[[-2, 5], [1, -3]]"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "[[2, -5], [-1, 3]]",
+          "explanation": "det = 6 - 5 = 1 → (1/1)[[2, -5], [-1, 3]].",
+          "points": 20,
+          "objective": "2×2 matrix inverse"
+        },
+        {
+          "id": "la_l2_q2",
+          "prompt": "For what k is [[2, 3], [4, k]] SINGULAR (non-invertible)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "12"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "6",
+          "explanation": "det = 2k - 12 = 0 → k = 6.",
+          "points": 20,
+          "objective": "Singularity condition"
+        },
+        {
+          "id": "la_l2_q3",
+          "prompt": "What is the rank of [[1, 2, 3], [2, 4, 6]]?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1",
+          "explanation": "Row 2 is 2 × Row 1, leaving 1 independent nonzero row → rank 1.",
+          "points": 20,
+          "objective": "Matrix rank"
+        },
+        {
+          "id": "la_l2_q4",
+          "prompt": "If det(A) = 4 for a 3×3 matrix, what is det(2A)?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "8",
+            "16",
+            "32",
+            "64"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "32",
+          "explanation": "For n×n matrix A, det(cA) = cⁿ det(A) = 2³ × 4 = 32.",
+          "points": 25,
+          "objective": "Determinant scaling"
+        },
+        {
+          "id": "la_l2_q5",
+          "prompt": "System Ax = 0 (m = n) has a non-trivial solution x ≠ 0 iff:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "det(A) > 0",
+            "det(A) = 0",
+            "det(A) = 1",
+            "A is symmetric"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "det(A) = 0",
+          "explanation": "Non-trivial nullspace exists iff columns are dependent, i.e., det(A) = 0.",
+          "points": 25,
+          "objective": "Nullspace invertibility"
+        }
+      ]
+    },
+    {
+      "id": "ad_la_l3",
+      "level": 3,
+      "title": "Vector Spaces, Orthogonality & Basis",
+      "subject": "Linear Algebra",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Test orthogonality via dot products and normalize vectors",
+        "Identify basis size and linear independence in ℝⁿ"
+      ],
+      "sections": [
+        {
+          "title": "Inner Products & Subspace Dimension",
+          "explanation": "Two nonzero vectors u and v are orthogonal iff u·v = 0. Any linearly independent spanning set for ℝⁿ has exactly n vectors.",
+          "formulaTex": "\\mathbf{u} \\cdot \\mathbf{v} = \\sum_i u_i v_i = \\|\\mathbf{u}\\|\\|\\mathbf{v}\\|\\cos\\theta",
+          "solvedExamples": [
+            {
+              "problem": "Are u = (2, -1, 3) and v = (4, 5, -1) orthogonal?",
+              "steps": [
+                "u·v = 2(4) + (-1)(5) + 3(-1) = 8 - 5 - 3 = 0."
+              ],
+              "answer": "Yes, orthogonal"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "la_l3_q1",
+          "prompt": "Evaluate dot product (2, -1, 3) · (4, 5, -1):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "-3",
+            "0",
+            "3",
+            "16"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "0",
+          "explanation": "8 - 5 - 3 = 0 (orthogonal).",
+          "points": 15,
+          "objective": "Dot product"
+        },
+        {
+          "id": "la_l3_q2",
+          "prompt": "Unit vector in the direction of v = (3, 4):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "(3/7, 4/7)",
+            "(3/5, 4/5)",
+            "(1/3, 1/4)",
+            "(4/5, 3/5)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "(3/5, 4/5)",
+          "explanation": "||v|| = √(9 + 16) = 5 → v/5 = (3/5, 4/5).",
+          "points": 15,
+          "objective": "Unit normalization"
+        },
+        {
+          "id": "la_l3_q3",
+          "prompt": "Maximum number of linearly independent vectors in ℝ⁴:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "Infinite"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "4",
+          "explanation": "dim(ℝ⁴) = 4, so at most 4 vectors can be linearly independent.",
+          "points": 20,
+          "objective": "Dimension theorem"
+        },
+        {
+          "id": "la_l3_q4",
+          "prompt": "For what k are (k, 2) and (6, -9) orthogonal?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2",
+            "3",
+            "-3",
+            "4"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3",
+          "explanation": "6k - 18 = 0 → k = 3.",
+          "points": 20,
+          "objective": "Orthogonality condition"
+        },
+        {
+          "id": "la_l3_q5",
+          "prompt": "Projection of u = (4, 3) onto unit vector e₁ = (1, 0):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "(4, 0)",
+            "(0, 3)",
+            "(3, 0)",
+            "(5, 0)"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "(4, 0)",
+          "explanation": "(u·e₁)e₁ = 4(1, 0) = (4, 0).",
+          "points": 20,
+          "objective": "Orthogonal projection"
+        }
+      ]
+    },
+    {
+      "id": "ad_la_l4",
+      "level": 4,
+      "title": "Eigenvalues, Eigenvectors & Spectral Properties",
+      "subject": "Linear Algebra",
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "Compute characteristic polynomials det(A - λI) = 0",
+        "Use trace and determinant eigenvalue invariants"
+      ],
+      "sections": [
+        {
+          "title": "Characteristic Equations & Spectral Theorems",
+          "explanation": "Sum of all eigenvalues equals tr(A), and product equals det(A). Real symmetric matrices always have real eigenvalues and orthogonal eigenvectors.",
+          "formulaTex": "\\det(A - \\lambda I) = 0, \\quad \\sum \\lambda_i = \\text{tr}(A), \\quad \\prod \\lambda_i = \\det(A)",
+          "solvedExamples": [
+            {
+              "problem": "Find eigenvalues of A = [[2, 1], [1, 2]]",
+              "steps": [
+                "λ² - tr(A)λ + det(A) = λ² - 4λ + 3 = 0.",
+                "(λ - 1)(λ - 3) = 0 → λ = 1, 3."
+              ],
+              "answer": "λ = 1, 3"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "la_l4_q1",
+          "prompt": "Find eigenvalues of symmetric matrix [[2, 1], [1, 2]]:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1 and 2",
+            "1 and 3",
+            "-1 and 3",
+            "2 and 4"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1 and 3",
+          "explanation": "λ² - 4λ + 3 = 0 → λ = 1, 3.",
+          "points": 20,
+          "objective": "2×2 eigenvalues"
+        },
+        {
+          "id": "la_l4_q2",
+          "prompt": "A matrix has eigenvalues 2, -3, and 4. What is det(A)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "-24",
+            "3",
+            "9",
+            "24"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "-24",
+          "explanation": "det(A) = 2 × (-3) × 4 = -24.",
+          "points": 20,
+          "objective": "Eigenvalue determinant"
+        },
+        {
+          "id": "la_l4_q3",
+          "prompt": "If Av = 5v (v ≠ 0), then A²v equals:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "5v",
+            "10v",
+            "25v",
+            "125v"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "25v",
+          "explanation": "A(Av) = A(5v) = 5(Av) = 25v.",
+          "points": 20,
+          "objective": "Powers of eigenvectors"
+        },
+        {
+          "id": "la_l4_q4",
+          "prompt": "Eigenvalues of a 2×2 matrix are 4 and 7. What is tr(A)?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "3",
+            "11",
+            "28",
+            "Cannot tell"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "11",
+          "explanation": "Trace equals sum of eigenvalues: 4 + 7 = 11.",
+          "points": 15,
+          "objective": "Eigenvalue trace"
+        },
+        {
+          "id": "la_l4_q5",
+          "prompt": "Which statement holds for EVERY real symmetric matrix (A = Aᵀ)?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "All eigenvalues are real",
+            "All eigenvalues are positive",
+            "Determinant is zero",
+            "Inverse never exists"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "All eigenvalues are real",
+          "explanation": "By the Spectral Theorem, every real symmetric matrix has exclusively real eigenvalues.",
+          "points": 25,
+          "objective": "Spectral theorem"
         }
       ]
     }

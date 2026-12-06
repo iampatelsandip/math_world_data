@@ -1,33 +1,36 @@
 {
   "id": "kids_fraction_land",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "kids",
   "category": "fractions",
   "worldName": "Fraction Land",
   "ageBand": "8-12",
-  "title": "Fraction Land: Parts, Decimals, Percents & Ratios",
-  "summary": "Explore halves, quarters, equivalent fractions, decimals, percentages, and simple ratios.",
+  "title": "Fraction Land: Fractions, Decimals, Percents & Ratios",
+  "summary": "Explore fractions, equivalence, decimals, percentages, and ratios for ages 8–12.",
   "lessons": [
     {
       "id": "fl_l1",
       "level": 1,
       "title": "Understanding Fractions & Equivalence",
       "subject": "Fractions",
-      "estimatedMinutes": 8,
+      "estimatedMinutes": 7,
       "learningObjectives": [
-        "Identify numerator and denominator",
-        "Recognize equivalent fractions and like-denominator sums"
+        "Read numerators and denominators of equal parts",
+        "Recognize equivalent fractions like 1/2 = 2/4 = 4/8"
       ],
       "sections": [
         {
-          "title": "Numerator Over Denominator",
-          "explanation": "The bottom number (denominator) shows how many equal parts make one whole. The top number (numerator) shows how many parts are chosen.",
-          "formulaTex": "\\frac{\\text{chosen parts}}{\\text{total equal parts}}",
+          "title": "Equal Parts & Equivalence",
+          "explanation": "Denominator tells how many equal parts make 1 whole; numerator tells how many parts are selected. Multiplying top and bottom by the same number gives an equivalent fraction.",
+          "formulaTex": "\\frac{1}{2} = \\frac{2}{4} = \\frac{3}{6}",
           "solvedExamples": [
             {
-              "problem": "A pizza is cut into 8 equal slices and 3 are eaten. What fraction is left?",
-              "steps": ["Total slices = 8", "Slices left = 8 - 3 = 5", "Fraction left = 5/8"],
-              "answer": "5/8"
+              "problem": "What fraction of 8 equal pizza slices are 4 slices?",
+              "steps": [
+                "Part/Whole = 4/8",
+                "Divide top & bottom by 4 → 1/2."
+              ],
+              "answer": "1/2"
             }
           ]
         }
@@ -35,61 +38,112 @@
       "practiceQuestions": [
         {
           "id": "fl_l1_q1",
-          "prompt": "Which fraction is equivalent to 1/2?",
+          "prompt": "A cake has 6 equal slices and you eat 2. What fraction did you eat?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["2/3", "3/6", "2/5", "3/4"],
+          "options": [
+            "2/4",
+            "1/3",
+            "1/2",
+            "3/6"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "3/6",
-          "explanation": "Multiplying both numerator and denominator of 1/2 by 3 gives 3/6.",
-          "objective": "Recognize equivalent fractions",
-          "points": 10
+          "correctAnswer": "1/3",
+          "explanation": "2/6 divides top and bottom by 2 to give 1/3.",
+          "points": 10,
+          "objective": "Simplify fractions"
         },
         {
           "id": "fl_l1_q2",
-          "prompt": "What is 2/5 + 1/5?",
+          "prompt": "Which fraction is equivalent to 3/4?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["3/10", "3/5", "2/10", "1/5"],
-          "correctIndex": 1,
-          "correctAnswer": "3/5",
-          "explanation": "When denominators match, add numerators and keep the denominator: (2 + 1)/5 = 3/5.",
-          "objective": "Add fractions with like denominators",
-          "points": 15
+          "options": [
+            "6/8",
+            "4/6",
+            "5/8",
+            "9/10"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "6/8",
+          "explanation": "Multiply 3 and 4 by 2: 6/8.",
+          "points": 15,
+          "objective": "Equivalent fractions"
         },
         {
           "id": "fl_l1_q3",
-          "prompt": "What is 25% written as a simplified fraction?",
+          "prompt": "Which fraction is GREATER: 1/3 or 1/5?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["1/2", "1/4", "1/5", "2/5"],
-          "correctIndex": 1,
-          "correctAnswer": "1/4",
-          "explanation": "25% means 25 out of 100. Dividing numerator and denominator by 25 gives 1/4.",
-          "objective": "Connect percentages and fractions",
-          "points": 15
+          "options": [
+            "1/3",
+            "1/5",
+            "They are equal",
+            "Zero"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "1/3",
+          "explanation": "Sharing among 3 gives larger slices than sharing among 5: 1/3 > 1/5.",
+          "points": 15,
+          "objective": "Compare unit fractions"
+        },
+        {
+          "id": "fl_l1_q4",
+          "prompt": "What is 1/2 of 16?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "8",
+          "explanation": "16 ÷ 2 = 8.",
+          "points": 10,
+          "objective": "Fraction of a set"
+        },
+        {
+          "id": "fl_l1_q5",
+          "prompt": "How many quarters (1/4) make 1 whole?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "8"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "4",
+          "explanation": "4/4 = 1 whole.",
+          "points": 10,
+          "objective": "Unit fractions"
         }
       ]
     },
     {
       "id": "fl_l2",
       "level": 2,
-      "title": "Decimals & Ratios for Ages 10–12",
-      "subject": "Decimals & Ratios",
+      "title": "Adding Fractions & Intro to Decimals",
+      "subject": "Decimals",
       "estimatedMinutes": 8,
       "learningObjectives": [
-        "Add decimals by aligning decimal points",
-        "Simplify two-part ratios"
+        "Add and subtract fractions with the same denominator",
+        "Convert tenths and hundredths to decimals"
       ],
       "sections": [
         {
-          "title": "Aligning Decimals & Simplifying Ratios",
-          "explanation": "When adding decimals like 1.5 + 0.75, line up the decimal points (1.50 + 0.75 = 2.25). Ratios compare two quantities: 6:9 simplifies to 2:3 by dividing both sides by 3.",
+          "title": "Like Denominators & Place Value Decimals",
+          "explanation": "With equal denominators, keep the denominator and add numerators. One-tenth (1/10) is 0.1; one-fourth (1/4) is 0.25.",
           "solvedExamples": [
             {
-              "problem": "Simplify the ratio 8 : 12.",
-              "steps": ["Find GCF of 8 and 12, which is 4", "Divide both by 4: 8÷4 = 2, 12÷4 = 3"],
-              "answer": "2:3"
+              "problem": "Convert 3/4 to a decimal",
+              "steps": [
+                "3/4 = 75/100 = 0.75."
+              ],
+              "answer": "0.75"
             }
           ]
         }
@@ -97,39 +151,315 @@
       "practiceQuestions": [
         {
           "id": "fl_l2_q1",
-          "prompt": "What is 1.4 + 2.35?",
+          "prompt": "What is 2/7 + 3/7?",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["3.39", "3.75", "3.65", "4.75"],
+          "difficulty": "easy",
+          "options": [
+            "5/14",
+            "5/7",
+            "6/7",
+            "1/7"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "3.75",
-          "explanation": "Write 1.4 as 1.40, then add 1.40 + 2.35 = 3.75.",
-          "objective": "Add decimals accurately",
-          "points": 15
+          "correctAnswer": "5/7",
+          "explanation": "Keep denominator 7 and add numerators: 2 + 3 = 5 → 5/7.",
+          "points": 10,
+          "objective": "Add like fractions"
         },
         {
           "id": "fl_l2_q2",
-          "prompt": "Simplify the ratio 10 : 15.",
+          "prompt": "Write 7/10 as a decimal:",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["2:5", "2:3", "5:3", "1:5"],
+          "difficulty": "easy",
+          "options": [
+            "0.07",
+            "0.7",
+            "7.0",
+            "1.7"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "2:3",
-          "explanation": "Divide both parts by their greatest common factor 5: 10÷5 = 2 and 15÷5 = 3.",
-          "objective": "Simplify ratios",
-          "points": 15
+          "correctAnswer": "0.7",
+          "explanation": "7 tenths equals 0.7.",
+          "points": 10,
+          "objective": "Tenths decimal"
         },
         {
           "id": "fl_l2_q3",
+          "prompt": "Which decimal is GREATER: 0.45 or 0.5?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "0.45",
+            "0.5",
+            "Equal",
+            "Neither"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "0.5",
+          "explanation": "0.5 = 0.50, which is larger than 0.45.",
+          "points": 15,
+          "objective": "Compare decimals"
+        },
+        {
+          "id": "fl_l2_q4",
+          "prompt": "Calculate 1.4 + 2.35:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "3.39",
+            "3.75",
+            "3.49",
+            "4.05"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3.75",
+          "explanation": "Align decimal points: 1.40 + 2.35 = 3.75.",
+          "points": 15,
+          "objective": "Add decimals"
+        },
+        {
+          "id": "fl_l2_q5",
+          "prompt": "What is 7/8 - 3/8?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "4/16",
+            "1/2",
+            "3/8",
+            "5/8"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1/2",
+          "explanation": "4/8 simplifies by 4 to 1/2.",
+          "points": 15,
+          "objective": "Subtract like fractions"
+        }
+      ]
+    },
+    {
+      "id": "fl_l3",
+      "level": 3,
+      "title": "Percentages for Ages 10–12",
+      "subject": "Percentages",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Understand percent as parts per 100",
+        "Convert smoothly among fractions, decimals, and percentages"
+      ],
+      "sections": [
+        {
+          "title": "Percent Means Per 100",
+          "explanation": "50% = 50/100 = 0.5 = 1/2, 25% = 1/4 = 0.25, and 10% of a number divides it by 10.",
+          "solvedExamples": [
+            {
+              "problem": "Find 25% of 80",
+              "steps": [
+                "25% = 1/4.",
+                "80 ÷ 4 = 20."
+              ],
+              "answer": "20"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "fl_l3_q1",
+          "prompt": "Write 3/4 as a percentage:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "25%",
+            "50%",
+            "75%",
+            "80%"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "75%",
+          "explanation": "3/4 = 75/100 = 75%.",
+          "points": 15,
+          "objective": "Fraction to percent"
+        },
+        {
+          "id": "fl_l3_q2",
+          "prompt": "What is 10% of 150?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "1.5",
+            "15",
+            "30",
+            "135"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "15",
+          "explanation": "10% is one-tenth: 150 ÷ 10 = 15.",
+          "points": 10,
+          "objective": "Benchmark percents"
+        },
+        {
+          "id": "fl_l3_q3",
           "prompt": "What is 20% of 50?",
           "type": "mcq",
-          "difficulty": "hard",
-          "options": ["5", "10", "15", "20"],
+          "difficulty": "medium",
+          "options": [
+            "5",
+            "10",
+            "15",
+            "20"
+          ],
           "correctIndex": 1,
           "correctAnswer": "10",
-          "explanation": "10% of 50 is 5, so 20% (double 10%) is 10.",
-          "objective": "Compute percentage of a quantity",
-          "points": 20
+          "explanation": "10% of 50 is 5, so 20% is 10.",
+          "points": 15,
+          "objective": "Percent of number"
+        },
+        {
+          "id": "fl_l3_q4",
+          "prompt": "Which decimal equals 8%?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "0.8",
+            "0.08",
+            "8.0",
+            "0.008"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "0.08",
+          "explanation": "8% = 8/100 = 0.08.",
+          "points": 15,
+          "objective": "Percent to decimal"
+        },
+        {
+          "id": "fl_l3_q5",
+          "prompt": "A 40-coin game is 25% off. How many coins do you SAVE?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "8 coins",
+            "10 coins",
+            "15 coins",
+            "30 coins"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "10 coins",
+          "explanation": "25% of 40 = 40 ÷ 4 = 10 coins saved.",
+          "points": 20,
+          "objective": "Discount problem"
+        }
+      ]
+    },
+    {
+      "id": "fl_l4",
+      "level": 4,
+      "title": "Ratios & Proportional Sharing",
+      "subject": "Ratios",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Write and simplify ratios a : b",
+        "Scale equivalent ratios for recipes and groups"
+      ],
+      "sections": [
+        {
+          "title": "Comparing Two Quantities with Ratios",
+          "explanation": "A ratio compares part to part or part to whole. Divide both terms by their common factor to simplify.",
+          "solvedExamples": [
+            {
+              "problem": "Simplify 12 red : 18 blue",
+              "steps": [
+                "Divide both by 6 → 2 : 3."
+              ],
+              "answer": "2 : 3"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "fl_l4_q1",
+          "prompt": "A bag has 6 green and 10 yellow balls. Simplified ratio green : yellow?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "6 : 10",
+            "3 : 5",
+            "5 : 3",
+            "2 : 5"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3 : 5",
+          "explanation": "Divide both 6 and 10 by 2 → 3 : 5.",
+          "points": 15,
+          "objective": "Simplify ratios"
+        },
+        {
+          "id": "fl_l4_q2",
+          "prompt": "Juice uses 2 cups syrup to 5 cups water. How much water for 6 cups syrup?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "10 cups",
+            "12 cups",
+            "15 cups",
+            "20 cups"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "15 cups",
+          "explanation": "6 = 2 × 3, so multiply water by 3: 5 × 3 = 15 cups.",
+          "points": 15,
+          "objective": "Equivalent ratios"
+        },
+        {
+          "id": "fl_l4_q3",
+          "prompt": "Share 30 stars between Leo and Maya in ratio 2 : 3. How many stars does Maya get?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "12",
+            "15",
+            "18",
+            "20"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "18",
+          "explanation": "Total parts = 2 + 3 = 5. Each part = 30 ÷ 5 = 6. Maya gets 3 × 6 = 18.",
+          "points": 20,
+          "objective": "Proportional sharing"
+        },
+        {
+          "id": "fl_l4_q4",
+          "prompt": "In a class of 20 kids, 12 like soccer. What is the simplified ratio soccer : total?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "3 : 5",
+            "2 : 5",
+            "3 : 2",
+            "12 : 8"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "3 : 5",
+          "explanation": "12 : 20 simplifies by 4 to 3 : 5.",
+          "points": 15,
+          "objective": "Part-to-whole ratio"
+        },
+        {
+          "id": "fl_l4_q5",
+          "prompt": "If 3 notebooks cost 18 coins, what is the cost of 7 notebooks?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "36 coins",
+            "42 coins",
+            "48 coins",
+            "54 coins"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "42 coins",
+          "explanation": "1 notebook = 6 coins; 7 × 6 = 42 coins.",
+          "points": 15,
+          "objective": "Unit rate proportion"
         }
       ]
     }

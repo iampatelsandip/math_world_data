@@ -1,121 +1,468 @@
 {
   "id": "students_algebra",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "students",
   "category": "algebra",
-  "title": "Algebra, Linear Equations & Quadratic Equations",
-  "summary": "Algebraic identities, solving linear systems, factoring quadratics, and applying the discriminant.",
+  "title": "Algebra, Linear Systems, Quadratic Equations & Exponents",
+  "summary": "Develop algebraic fluency with polynomial expansion, factoring, linear systems, quadratic analysis, exponents, and inequalities.",
   "lessons": [
     {
       "id": "st_alg_l1",
       "level": 1,
-      "title": "Algebraic Expressions & Linear Equations",
-      "subject": "Linear Equations",
-      "estimatedMinutes": 12,
+      "title": "Algebraic Expressions, Polynomials & Identities",
+      "subject": "Algebra",
+      "estimatedMinutes": 11,
       "learningObjectives": [
-        "Expand binomial identities",
-        "Solve linear equations in one variable"
+        "Expand and factor special polynomial identities",
+        "Evaluate symmetric algebraic identities"
       ],
       "sections": [
         {
-          "title": "Isolating the Variable",
-          "explanation": "Maintain equality by applying identical inverse operations to both sides of the equation until the unknown variable stands alone.",
-          "formulaTex": "ax + b = c \\implies x = \\frac{c - b}{a}",
+          "title": "Key Polynomial Identities",
+          "explanation": "Master (a ± b)² = a² ± 2ab + b² and a² - b² = (a - b)(a + b).",
+          "formulaTex": "(a + b)^2 = a^2 + 2ab + b^2, \\quad a^2 - b^2 = (a - b)(a + b)",
           "solvedExamples": [
             {
-              "problem": "Solve 3(x - 2) + 5 = 20.",
+              "problem": "Factor x² - 5x - 14",
               "steps": [
-                "Expand: 3x - 6 + 5 = 20 → 3x - 1 = 20",
-                "Add 1 to both sides: 3x = 21",
-                "Divide by 3: x = 7"
+                "Need p·q = -14 and p + q = -5 → p = -7, q = 2.",
+                "(x - 7)(x + 2)."
               ],
-              "answer": "x = 7"
+              "answer": "(x - 7)(x + 2)"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "st_alg_q1",
-          "prompt": "Solve for x: 4x - 7 = 2x + 9",
+          "id": "alg_l1_q1",
+          "prompt": "Expand (2x - 3)²:",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["6", "7", "8", "1"],
+          "options": [
+            "4x² - 9",
+            "4x² - 6x + 9",
+            "4x² - 12x + 9",
+            "2x² - 12x + 9"
+          ],
           "correctIndex": 2,
-          "correctAnswer": "8",
-          "explanation": "Subtract 2x: 2x - 7 = 9. Add 7: 2x = 16, so x = 8.",
-          "objective": "Solve linear equations with variables on both sides",
-          "points": 15
+          "correctAnswer": "4x² - 12x + 9",
+          "explanation": "(2x)² - 2(2x)(3) + 3² = 4x² - 12x + 9.",
+          "points": 10,
+          "objective": "Square of binomial"
         },
         {
-          "id": "st_alg_q2",
-          "prompt": "Expand (x + 5)².",
-          "formulaTex": "(x + 5)^2",
+          "id": "alg_l1_q2",
+          "prompt": "Factor completely: x² - 5x - 14",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["x² + 25", "x² + 10x + 25", "x² + 5x + 25", "x² + 10x + 10"],
+          "options": [
+            "(x - 7)(x + 2)",
+            "(x + 7)(x - 2)",
+            "(x - 14)(x + 1)",
+            "(x - 5)(x - 9)"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "(x - 7)(x + 2)",
+          "explanation": "-7 × 2 = -14 and -7 + 2 = -5.",
+          "points": 15,
+          "objective": "Factoring quadratics"
+        },
+        {
+          "id": "alg_l1_q3",
+          "prompt": "If x + 1/x = 5, find x² + 1/x²:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "21",
+            "23",
+            "25",
+            "27"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "x² + 10x + 25",
-          "explanation": "Using (a + b)² = a² + 2ab + b², (x + 5)² = x² + 2(5)x + 25 = x² + 10x + 25.",
-          "objective": "Apply square-of-a-binomial identity",
-          "points": 15
+          "correctAnswer": "23",
+          "explanation": "(x + 1/x)² = x² + 2 + 1/x² = 25 → x² + 1/x² = 23.",
+          "points": 20,
+          "objective": "Symmetric identities"
+        },
+        {
+          "id": "alg_l1_q4",
+          "prompt": "Factor 9a² - 16b²:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "(3a - 4b)²",
+            "(3a - 4b)(3a + 4b)",
+            "(9a - 4b)(a + 4b)",
+            "3(a - 4b)(a + 4b)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "(3a - 4b)(3a + 4b)",
+          "explanation": "Difference of squares: (3a)² - (4b)².",
+          "points": 10,
+          "objective": "Difference of squares"
+        },
+        {
+          "id": "alg_l1_q5",
+          "prompt": "Simplify (3x² - 2x + 5) - (x² - 6x + 2):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "2x² - 8x + 3",
+            "2x² + 4x + 3",
+            "2x² + 4x + 7",
+            "4x² + 4x + 3"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "2x² + 4x + 3",
+          "explanation": "(3-1)x² + (-2+6)x + (5-2) = 2x² + 4x + 3.",
+          "points": 10,
+          "objective": "Polynomial subtraction"
         }
       ]
     },
     {
       "id": "st_alg_l2",
       "level": 2,
-      "title": "Quadratic Equations & Discriminant",
+      "title": "Quadratic Equations & Discriminant Analysis",
       "subject": "Quadratic Equations",
-      "estimatedMinutes": 14,
+      "estimatedMinutes": 12,
       "learningObjectives": [
-        "Solve quadratics by factoring and quadratic formula",
-        "Determine root nature using b² - 4ac"
+        "Solve quadratic equations by factoring and quadratic formula",
+        "Use Δ = b² - 4ac and Vieta's root formulas"
       ],
       "sections": [
         {
-          "title": "Quadratic Formula & Nature of Roots",
-          "explanation": "For ax² + bx + c = 0 (a ≠ 0), the discriminant Δ = b² - 4ac tells us whether there are two real roots (Δ > 0), one repeated real root (Δ = 0), or complex conjugate roots (Δ < 0).",
+          "title": "Discriminant & Vieta's Formulas",
+          "explanation": "For ax² + bx + c = 0 (a ≠ 0), Δ > 0 gives 2 distinct real roots, Δ = 0 gives 1 repeated root, Δ < 0 gives complex conjugates. Sum of roots = -b/a and product = c/a.",
           "formulaTex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
           "solvedExamples": [
             {
-              "problem": "Find the roots of x² - 5x + 6 = 0.",
+              "problem": "Find roots of x² - 7x + 12 = 0",
               "steps": [
-                "Find two numbers multiplying to +6 and adding to -5: -2 and -3",
-                "Factor: (x - 2)(x - 3) = 0",
-                "Roots: x = 2 or x = 3"
+                "Factor: (x - 3)(x - 4) = 0.",
+                "Roots: x = 3, x = 4."
               ],
-              "answer": "x = 2, 3"
+              "answer": "x = 3, 4"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "st_alg_q3",
-          "prompt": "What are the roots of x² - 7x + 12 = 0?",
-          "formulaTex": "x^2 - 7x + 12 = 0",
+          "id": "alg_l2_q1",
+          "prompt": "What is the discriminant Δ of 2x² - 4x + 5 = 0?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["2 and 6", "3 and 4", "-3 and -4", "1 and 12"],
-          "correctIndex": 1,
-          "correctAnswer": "3 and 4",
-          "explanation": "(x - 3)(x - 4) = x² - 7x + 12, so x = 3 or x = 4.",
-          "objective": "Factor monic quadratics",
-          "points": 15
+          "options": [
+            "-24",
+            "16",
+            "24",
+            "56"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "-24",
+          "explanation": "Δ = (-4)² - 4(2)(5) = 16 - 40 = -24.",
+          "points": 15,
+          "objective": "Compute discriminant"
         },
         {
-          "id": "st_alg_q4",
-          "prompt": "What is the discriminant of 2x² - 4x + 2 = 0?",
-          "formulaTex": "\\Delta = b^2 - 4ac",
+          "id": "alg_l2_q2",
+          "prompt": "Find the sum of roots of 3x² - 12x + 7 = 0:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "-4",
+            "4",
+            "7/3",
+            "-12"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4",
+          "explanation": "Sum of roots = -b/a = -(-12)/3 = 4.",
+          "points": 15,
+          "objective": "Vieta sum of roots"
+        },
+        {
+          "id": "alg_l2_q3",
+          "prompt": "Find the product of roots of 2x² + 5x - 10 = 0:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "-5",
+            "-2.5",
+            "5",
+            "10"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "-5",
+          "explanation": "Product = c/a = -10/2 = -5.",
+          "points": 15,
+          "objective": "Vieta product of roots"
+        },
+        {
+          "id": "alg_l2_q4",
+          "prompt": "For what k does x² - kx + 9 = 0 have EQUAL real roots?",
           "type": "mcq",
           "difficulty": "hard",
-          "options": ["0", "8", "16", "-16"],
+          "options": [
+            "±3",
+            "±6",
+            "±9",
+            "18"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "±6",
+          "explanation": "Δ = k² - 36 = 0 → k = ±6.",
+          "points": 20,
+          "objective": "Repeated root condition"
+        },
+        {
+          "id": "alg_l2_q5",
+          "prompt": "Solve x² - 9x + 20 = 0:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "x = 4, 5",
+            "x = -4, -5",
+            "x = 2, 10",
+            "x = 1, 20"
+          ],
           "correctIndex": 0,
-          "correctAnswer": "0",
-          "explanation": "Δ = (-4)² - 4(2)(2) = 16 - 16 = 0, indicating one repeated real root x = 1.",
-          "objective": "Compute quadratic discriminant",
-          "points": 20
+          "correctAnswer": "x = 4, 5",
+          "explanation": "(x - 4)(x - 5) = 0 → x = 4, 5.",
+          "points": 10,
+          "objective": "Factor quadratic"
+        }
+      ]
+    },
+    {
+      "id": "st_alg_l3",
+      "level": 3,
+      "title": "Linear Equations & 2×2 Simultaneous Systems",
+      "subject": "Linear Equations",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Solve two-variable linear systems by elimination and substitution",
+        "Identify unique, zero, and infinitely many solutions"
+      ],
+      "sections": [
+        {
+          "title": "Elimination & Parallel Lines",
+          "explanation": "Add or subtract scaled equations to eliminate one variable. Parallel lines have equal slope (a₁/a₂ = b₁/b₂ ≠ c₁/c₂) and no solution.",
+          "formulaTex": "y = mx + b",
+          "solvedExamples": [
+            {
+              "problem": "Solve 2x + y = 11 and x - y = 1",
+              "steps": [
+                "Add equations: 3x = 12 → x = 4.",
+                "4 - y = 1 → y = 3."
+              ],
+              "answer": "(4, 3)"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "alg_l3_q1",
+          "prompt": "Solve: 2x + y = 11 and x - y = 1. What is (x, y)?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "(3, 5)",
+            "(4, 3)",
+            "(5, 1)",
+            "(2, 7)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "(4, 3)",
+          "explanation": "Adding gives 3x = 12 → x = 4, y = 3.",
+          "points": 10,
+          "objective": "Elimination method"
+        },
+        {
+          "id": "alg_l3_q2",
+          "prompt": "Solve 3(x - 2) = 2x + 7:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "1",
+            "5",
+            "11",
+            "13"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "13",
+          "explanation": "3x - 6 = 2x + 7 → x = 13.",
+          "points": 10,
+          "objective": "Single-variable linear"
+        },
+        {
+          "id": "alg_l3_q3",
+          "prompt": "Find k so 2x + 3y = 5 and 4x + ky = 12 have NO solution:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "3",
+            "4",
+            "6",
+            "12"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "6",
+          "explanation": "Parallel condition 2/4 = 3/k ≠ 5/12 gives k = 6.",
+          "points": 20,
+          "objective": "Inconsistent systems"
+        },
+        {
+          "id": "alg_l3_q4",
+          "prompt": "Tickets cost 10 (adult) and 6 (child). 12 tickets cost 92 total. How many adult tickets?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5",
+          "explanation": "10a + 6(12 - a) = 92 → 4a + 72 = 92 → a = 5.",
+          "points": 15,
+          "objective": "System word problem"
+        },
+        {
+          "id": "alg_l3_q5",
+          "prompt": "Solve 3x + 2y = 16 and x = 2y:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "(4, 2)",
+            "(2, 4)",
+            "(6, -1)",
+            "(3, 3.5)"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "(4, 2)",
+          "explanation": "3(2y) + 2y = 8y = 16 → y = 2, x = 4.",
+          "points": 15,
+          "objective": "Substitution method"
+        }
+      ]
+    },
+    {
+      "id": "st_alg_l4",
+      "level": 4,
+      "title": "Exponents, Radicals & Linear Inequalities",
+      "subject": "Algebra",
+      "estimatedMinutes": 10,
+      "learningObjectives": [
+        "Apply exponent laws including negative and fractional powers",
+        "Reverse inequality signs when multiplying or dividing by negatives"
+      ],
+      "sections": [
+        {
+          "title": "Exponent Laws & Inequality Flip",
+          "explanation": "For a ≠ 0, a⁰ = 1, a⁻ⁿ = 1/aⁿ, and (aᵐ)ⁿ = aᵐⁿ. Multiplying or dividing an inequality by a negative number flips < and >.",
+          "formulaTex": "a^{m/n} = (\\sqrt[n]{a})^m",
+          "solvedExamples": [
+            {
+              "problem": "Solve -3x + 5 ≤ 17",
+              "steps": [
+                "-3x ≤ 12",
+                "Divide by -3 (flip ≤ to ≥): x ≥ -4."
+              ],
+              "answer": "x ≥ -4"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "alg_l4_q1",
+          "prompt": "Simplify (2x³)⁴ ÷ (4x⁵) for x ≠ 0:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2x⁷",
+            "4x⁷",
+            "4x²",
+            "8x⁷"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4x⁷",
+          "explanation": "16x¹² ÷ 4x⁵ = 4x⁷.",
+          "points": 15,
+          "objective": "Exponent laws"
+        },
+        {
+          "id": "alg_l4_q2",
+          "prompt": "Evaluate 27^(2/3):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "3",
+            "9",
+            "18",
+            "81"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "9",
+          "explanation": "(³√27)² = 3² = 9.",
+          "points": 15,
+          "objective": "Fractional exponents"
+        },
+        {
+          "id": "alg_l4_q3",
+          "prompt": "Solve the inequality: -3x + 5 ≤ 17",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "x ≤ -4",
+            "x ≥ -4",
+            "x ≤ 4",
+            "x ≥ 4"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "x ≥ -4",
+          "explanation": "-3x ≤ 12 flips to x ≥ -4 upon dividing by -3.",
+          "points": 15,
+          "objective": "Linear inequalities"
+        },
+        {
+          "id": "alg_l4_q4",
+          "prompt": "Solve for n: 2^(n + 1) = 32",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4",
+          "explanation": "32 = 2⁵, so n + 1 = 5 → n = 4.",
+          "points": 10,
+          "objective": "Exponential equations"
+        },
+        {
+          "id": "alg_l4_q5",
+          "prompt": "Evaluate 5⁰ + 5⁻¹ + 5⁻²:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "1.24",
+            "1.30",
+            "6.04",
+            "0.24"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "1.24",
+          "explanation": "1 + 0.2 + 0.04 = 1.24.",
+          "points": 20,
+          "objective": "Zero & negative powers"
         }
       ]
     }

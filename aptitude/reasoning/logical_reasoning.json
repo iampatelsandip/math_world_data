@@ -1,45 +1,152 @@
 {
   "id": "aptitude_reasoning",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "adults",
   "title": "Logical & Analytical Reasoning",
   "quizzes": [
     {
       "id": "apt_logic_1",
-      "title": "Deductive Logic & Sequences",
-      "subject": "Reasoning",
+      "title": "Deductive Logic, Series & Analytical Puzzles",
+      "subject": "Logical Reasoning",
       "mode": "aptitude",
       "difficulty": "medium",
-      "timeLimitSeconds": 300,
+      "timeLimitSeconds": 600,
       "questions": [
         {
-          "id": "apt_r_1",
-          "prompt": "Find the missing term: 2, 6, 12, 20, 30, ___",
+          "id": "ar_1",
+          "prompt": "Next number: 3, 7, 15, 31, 63, ___",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["38", "40", "42", "44"],
+          "options": [
+            "95",
+            "126",
+            "127",
+            "129"
+          ],
           "correctIndex": 2,
-          "correctAnswer": "42",
-          "explanation": "Terms follow n(n + 1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, 6×7=42.",
-          "objective": "Identify quadratic sequence rule",
-          "points": 15
+          "correctAnswer": "127",
+          "explanation": "Rule: 2n + 1 → 2(63) + 1 = 127.",
+          "points": 20,
+          "objective": "Recurrence pattern"
         },
         {
-          "id": "apt_r_2",
-          "prompt": "If 'All squares are rectangles' and 'All rectangles have 4 sides', what MUST follow?",
+          "id": "ar_2",
+          "prompt": "In code CAT = 24 (3 + 1 + 20), what is DOG (4 + 15 + 7)?",
           "type": "mcq",
           "difficulty": "easy",
           "options": [
-            "All 4-sided shapes are squares",
-            "All squares have 4 sides",
-            "No rectangles are squares",
-            "All polygons are rectangles"
+            "24",
+            "26",
+            "28",
+            "30"
           ],
           "correctIndex": 1,
-          "correctAnswer": "All squares have 4 sides",
-          "explanation": "By transitive implication (A ⊆ B and B ⊆ C implies A ⊆ C), all squares have 4 sides.",
-          "objective": "Apply syllogistic deduction",
-          "points": 15
+          "correctAnswer": "26",
+          "explanation": "Sum alphabetical positions: 4 + 15 + 7 = 26.",
+          "points": 15,
+          "objective": "Letter coding"
+        },
+        {
+          "id": "ar_3",
+          "prompt": "Walk 6 m East, turn left (North) 8 m. Straight-line distance from start?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "10 m",
+            "12 m",
+            "14 m",
+            "48 m"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "10 m",
+          "explanation": "√(6² + 8²) = 10 m.",
+          "points": 15,
+          "objective": "Direction geometry"
+        },
+        {
+          "id": "ar_4",
+          "prompt": "A statement 'Only members enter' means:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "Everyone enters",
+            "All entrants are members",
+            "All members enter",
+            "No member enters"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "All entrants are members",
+          "explanation": "'Only M are E' translates to E → M (all entrants are members).",
+          "points": 25,
+          "objective": "Formal translation"
+        },
+        {
+          "id": "ar_5",
+          "prompt": "5 people sit in a row: P is left of Q, R is right of Q, S is left of P. Who is middle if T is rightmost?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "S",
+            "P",
+            "Q",
+            "R"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Q",
+          "explanation": "Order left-to-right: S - P - Q - R - T → Q is in the middle.",
+          "points": 20,
+          "objective": "Seating arrangement"
+        },
+        {
+          "id": "ar_6",
+          "prompt": "Find missing term: 2, 6, 12, 20, 30, 42, ___",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "54",
+            "56",
+            "58",
+            "60"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "56",
+          "explanation": "n(n+1): 7 × 8 = 56.",
+          "points": 20,
+          "objective": "Series reasoning"
+        },
+        {
+          "id": "ar_7",
+          "prompt": "Pointing to a photo, Alex says: 'He is the only son of my mother's father.' Who is he to Alex?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Brother",
+            "Uncle",
+            "Cousin",
+            "Grandfather"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Uncle",
+          "explanation": "Mother's father's only son is Alex's maternal uncle.",
+          "points": 20,
+          "objective": "Blood relation logic"
+        },
+        {
+          "id": "ar_8",
+          "prompt": "If NO circle is a triangle and SOME squares are circles, must 'Some squares are NOT triangles' hold?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "Yes, always true",
+            "No, false",
+            "Cannot be determined",
+            "Only if all squares are circles"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Yes, always true",
+          "explanation": "The squares inside circles cannot overlap triangles.",
+          "points": 25,
+          "objective": "Syllogisms"
         }
       ]
     }

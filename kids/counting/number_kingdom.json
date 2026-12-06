@@ -1,35 +1,49 @@
 {
   "id": "kids_number_kingdom",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "kids",
   "category": "counting",
   "worldName": "Number Kingdom",
   "ageBand": "4-5",
-  "title": "Number Kingdom: Counting & Patterns",
-  "summary": "Explore number recognition, counting objects, comparing quantities, sorting, and simple number patterns.",
+  "title": "Number Kingdom: Counting, Sorting & Patterns",
+  "summary": "Explore number recognition, counting objects, comparing more/less, sorting groups, and continuing patterns.",
   "lessons": [
     {
       "id": "nk_l1",
       "level": 1,
-      "title": "Counting 1 to 10",
+      "title": "Counting 1 to 10 & Number Recognition",
       "subject": "Counting",
       "estimatedMinutes": 5,
       "learningObjectives": [
-        "Count objects in order from 1 to 10",
-        "Match spoken numbers with written numerals"
+        "Count objects reliably from 1 to 10",
+        "Match written numerals to quantities"
       ],
       "sections": [
         {
           "title": "Count One Step at a Time",
-          "explanation": "Point to each object once and say the numbers in order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. The last number you say tells how many objects there are in total.",
+          "explanation": "Point to each object once and count aloud in order: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. The last number you say tells the total count.",
           "solvedExamples": [
             {
               "problem": "Count these stars: ★ ★ ★ ★ ★",
               "steps": [
-                "Touch the first star: 1",
-                "Touch the second: 2, third: 3, fourth: 4, fifth: 5"
+                "Point one by one: 1, 2, 3, 4, 5.",
+                "The last count is 5."
               ],
               "answer": "5"
+            }
+          ]
+        },
+        {
+          "title": "Reading Written Numerals",
+          "explanation": "Each spoken number matches a digit symbol: 1 (one), 2 (two), 3 (three), 4 (four), 5 (five), 6 (six), 7 (seven), 8 (eight), 9 (nine), 10 (ten).",
+          "solvedExamples": [
+            {
+              "problem": "Which digit represents eight?",
+              "steps": [
+                "Count up to eight: 1, 2, 3, 4, 5, 6, 7, 8.",
+                "The numeral is 8."
+              ],
+              "answer": "8"
             }
           ]
         }
@@ -37,69 +51,117 @@
       "practiceQuestions": [
         {
           "id": "nk_l1_q1",
-          "prompt": "Count the apples: 🍎 🍎 🍎 🍎 🍎 🍎. How many apples are there?",
+          "prompt": "Count the apples: 🍎 🍎 🍎 🍎 🍎 🍎. How many apples?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["5", "6", "7", "4"],
+          "options": [
+            "5",
+            "6",
+            "7",
+            "4"
+          ],
           "correctIndex": 1,
           "correctAnswer": "6",
-          "explanation": "Counting one by one from left to right gives 1, 2, 3, 4, 5, 6 apples.",
+          "explanation": "Counting one by one gives 6 apples.",
+          "points": 10,
+          "objective": "Count up to 10",
           "wrongFeedback": {
-            "5": "Look closely—there is one more apple after 5!",
-            "7": "Count slowly so you do not count any apple twice.",
-            "4": "There are two more apples after 4."
-          },
-          "objective": "Count objects up to 10",
-          "points": 10
+            "5": "Count one more apple at the end!",
+            "7": "Count carefully without skipping or repeating."
+          }
         },
         {
           "id": "nk_l1_q2",
           "prompt": "Which number comes right after 7 when counting forward?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["6", "8", "9", "5"],
+          "options": [
+            "6",
+            "8",
+            "9",
+            "5"
+          ],
           "correctIndex": 1,
           "correctAnswer": "8",
-          "explanation": "Counting forward from 6 goes 6, 7, 8, 9, so 8 comes right after 7.",
-          "objective": "Sequence numbers 1 to 10",
-          "points": 10
+          "explanation": "Forward order is 6, 7, 8, so 8 follows 7.",
+          "points": 10,
+          "objective": "Forward counting"
         },
         {
           "id": "nk_l1_q3",
-          "prompt": "Which group has MORE stars: Group A (★ ★ ★) or Group B (★ ★ ★ ★ ★ ★ ★)?",
+          "prompt": "Which group has MORE stars: A (★ ★ ★) or B (★ ★ ★ ★ ★ ★ ★)?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["Group A (3)", "Group B (7)", "Both have the same", "Neither"],
+          "options": [
+            "Group A (3)",
+            "Group B (7)",
+            "Both are equal",
+            "Zero stars"
+          ],
           "correctIndex": 1,
           "correctAnswer": "Group B (7)",
-          "explanation": "7 is greater than 3, so Group B has 4 more stars than Group A.",
-          "objective": "Compare quantities using more and less",
-          "points": 10
+          "explanation": "7 is greater than 3, so Group B has more.",
+          "points": 10,
+          "objective": "More and less"
+        },
+        {
+          "id": "nk_l1_q4",
+          "prompt": "Count the balloons: 🎈 🎈 🎈 🎈 🎈 🎈 🎈 🎈 🎈. Which numeral matches?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "9",
+          "explanation": "There are 9 balloons, matching the numeral 9.",
+          "points": 10,
+          "objective": "Number recognition"
+        },
+        {
+          "id": "nk_l1_q5",
+          "prompt": "Which number is SMALLER: 4 or 9?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "9",
+            "4",
+            "They are equal",
+            "Cannot compare"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4",
+          "explanation": "4 comes earlier when counting 1 to 10, so 4 is smaller than 9.",
+          "points": 10,
+          "objective": "Number comparison"
         }
       ]
     },
     {
       "id": "nk_l2",
       "level": 2,
-      "title": "Patterns, Sorting & Comparing",
-      "subject": "Basic Patterns",
+      "title": "Counting to 20, Comparing & More/Less",
+      "subject": "Number Comparison",
       "estimatedMinutes": 6,
       "learningObjectives": [
-        "Continue alternating and growing number patterns",
-        "Compare two numbers using greater and smaller"
+        "Count forward and backward between 10 and 20",
+        "Find one more and one less than a number"
       ],
       "sections": [
         {
-          "title": "Spotting Repeating Patterns",
-          "explanation": "A pattern repeats in a predictable rule. Look at what changes from one item to the next, such as adding 2 each time or alternating two shapes.",
+          "title": "Teen Numbers (11 to 20)",
+          "explanation": "Teen numbers build on one group of 10: 11 is 10 and 1, 14 is 10 and 4, and 20 is two tens.",
           "solvedExamples": [
             {
-              "problem": "What comes next in 2, 4, 6, 8, ___?",
+              "problem": "What number is 1 ten and 6 ones?",
               "steps": [
-                "Each number increases by 2: 2 + 2 = 4, 4 + 2 = 6, 6 + 2 = 8",
-                "Add 2 to 8: 8 + 2 = 10"
+                "Start with 10.",
+                "Add 6 more: 10 + 6 = 16."
               ],
-              "answer": "10"
+              "answer": "16"
             }
           ]
         }
@@ -107,39 +169,316 @@
       "practiceQuestions": [
         {
           "id": "nk_l2_q1",
-          "prompt": "What number completes the pattern: 1, 3, 5, 7, ___?",
+          "prompt": "What number comes just BEFORE 15?",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["8", "9", "10", "11"],
+          "difficulty": "easy",
+          "options": [
+            "13",
+            "14",
+            "16",
+            "17"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "9",
-          "explanation": "Each step adds 2 (odd numbers): 7 + 2 = 9.",
-          "objective": "Extend skip-counting patterns",
-          "points": 15
+          "correctAnswer": "14",
+          "explanation": "One less than 15 is 14.",
+          "points": 10,
+          "objective": "One less"
         },
         {
           "id": "nk_l2_q2",
-          "prompt": "Which number is the SMALLEST among 14, 9, 18, 12?",
+          "prompt": "Which number is GREATER than 17?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["14", "9", "18", "12"],
-          "correctIndex": 1,
-          "correctAnswer": "9",
-          "explanation": "9 is a single-digit number (less than 10), while 12, 14, and 18 are all 10 or greater.",
-          "objective": "Compare two-digit and one-digit numbers",
-          "points": 10
+          "options": [
+            "12",
+            "15",
+            "19",
+            "17"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "19",
+          "explanation": "19 comes after 17, so 19 > 17.",
+          "points": 10,
+          "objective": "Compare numbers to 20"
         },
         {
           "id": "nk_l2_q3",
-          "prompt": "Look at the pattern: ▲ ● ▲ ● ▲ ___. Which shape comes next?",
+          "prompt": "One ten and 4 ones makes which number?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["▲", "●", "■", "★"],
+          "options": [
+            "41",
+            "14",
+            "15",
+            "40"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "●",
-          "explanation": "The pattern alternates triangle (▲) then circle (●). After ▲ comes ●.",
-          "objective": "Continue visual patterns",
-          "points": 10
+          "correctAnswer": "14",
+          "explanation": "10 + 4 = 14.",
+          "points": 10,
+          "objective": "Teen number structure"
+        },
+        {
+          "id": "nk_l2_q4",
+          "prompt": "You have 12 stickers and get 1 MORE. How many now?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "13",
+          "explanation": "One more than 12 is 13.",
+          "points": 10,
+          "objective": "More and less"
+        },
+        {
+          "id": "nk_l2_q5",
+          "prompt": "Which symbol correctly compares 11 ___ 18?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            ">",
+            "<",
+            "=",
+            "+"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "<",
+          "explanation": "11 is smaller than 18, written 11 < 18.",
+          "points": 15,
+          "objective": "Comparison symbols"
+        }
+      ]
+    },
+    {
+      "id": "nk_l3",
+      "level": 3,
+      "title": "Basic Patterns, Sorting & Odd/Even",
+      "subject": "Sorting & Patterns",
+      "estimatedMinutes": 6,
+      "learningObjectives": [
+        "Extend repeating AB, ABC, and growing patterns",
+        "Sort objects by size, shape, or even/odd rule"
+      ],
+      "sections": [
+        {
+          "title": "Finding the Repeating Core",
+          "explanation": "Find the group that repeats over and over. For 🔵 🔴 🔵 🔴 🔵 __, the pair (🔵 🔴) repeats, so 🔴 comes next.",
+          "solvedExamples": [
+            {
+              "problem": "Complete the pattern: 2, 4, 2, 4, 2, __",
+              "steps": [
+                "Notice 2 and 4 alternate.",
+                "After 2 comes 4."
+              ],
+              "answer": "4"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "nk_l3_q1",
+          "prompt": "Complete the pattern: 🔺 🔵 🔺 🔵 🔺 __",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "🔺",
+            "🔵",
+            "⭐",
+            "🟩"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "🔵",
+          "explanation": "The repeating rule alternates 🔺 then 🔵, so 🔵 comes next.",
+          "points": 10,
+          "objective": "Repeating patterns"
+        },
+        {
+          "id": "nk_l3_q2",
+          "prompt": "What comes next: 2, 4, 6, 8, __?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "10",
+          "explanation": "Each step adds 2: 8 + 2 = 10.",
+          "points": 10,
+          "objective": "Growing patterns"
+        },
+        {
+          "id": "nk_l3_q3",
+          "prompt": "Which item does NOT belong in the fruit basket: [Apple, Banana, Triangle, Mango]?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "Apple",
+            "Banana",
+            "Triangle",
+            "Mango"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Triangle",
+          "explanation": "Apple, Banana, and Mango are fruits; Triangle is a geometric shape.",
+          "points": 10,
+          "objective": "Sorting and classification"
+        },
+        {
+          "id": "nk_l3_q4",
+          "prompt": "Which group contains ONLY even numbers?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2, 4, 7",
+            "3, 5, 9",
+            "2, 6, 10",
+            "1, 4, 8"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "2, 6, 10",
+          "explanation": "2, 6, and 10 can each be paired evenly into twos.",
+          "points": 15,
+          "objective": "Even/odd sorting"
+        },
+        {
+          "id": "nk_l3_q5",
+          "prompt": "Complete the ABC pattern: A, B, C, A, B, C, A, __",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "B",
+          "explanation": "After A in the A-B-C cycle comes B.",
+          "points": 10,
+          "objective": "Repeating patterns"
+        }
+      ]
+    },
+    {
+      "id": "nk_l4",
+      "level": 4,
+      "title": "Skip Counting & Ordering Sequences",
+      "subject": "Number Sequences",
+      "estimatedMinutes": 7,
+      "learningObjectives": [
+        "Skip count by 2s, 5s, and 10s",
+        "Order multi-number sets from least to greatest"
+      ],
+      "sections": [
+        {
+          "title": "Jumping by Equal Steps",
+          "explanation": "Skip counting jumps by the same number each time: by 5s gives 5, 10, 15, 20, 25; by 10s gives 10, 20, 30, 40.",
+          "solvedExamples": [
+            {
+              "problem": "Find the missing jump: 15, 20, __, 30",
+              "steps": [
+                "Each jump adds 5.",
+                "20 + 5 = 25."
+              ],
+              "answer": "25"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "nk_l4_q1",
+          "prompt": "Skip count by 5s: 5, 10, 15, __, 25",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "18",
+            "20",
+            "22",
+            "30"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "20",
+          "explanation": "15 + 5 = 20.",
+          "points": 10,
+          "objective": "Skip count by 5s"
+        },
+        {
+          "id": "nk_l4_q2",
+          "prompt": "Skip count by 10s: 30, 40, __, 60",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "45",
+            "50",
+            "55",
+            "70"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "50",
+          "explanation": "Adding 10 to 40 gives 50.",
+          "points": 10,
+          "objective": "Skip count by 10s"
+        },
+        {
+          "id": "nk_l4_q3",
+          "prompt": "Order from LEAST to GREATEST: 19, 7, 25, 12",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "25, 19, 12, 7",
+            "7, 12, 19, 25",
+            "7, 19, 12, 25",
+            "12, 7, 19, 25"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "7, 12, 19, 25",
+          "explanation": "7 < 12 < 19 < 25.",
+          "points": 15,
+          "objective": "Ordering numbers"
+        },
+        {
+          "id": "nk_l4_q4",
+          "prompt": "Count backward by 2s: 20, 18, 16, __",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "15",
+            "14",
+            "12",
+            "10"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "14",
+          "explanation": "16 - 2 = 14.",
+          "points": 15,
+          "objective": "Backward sequences"
+        },
+        {
+          "id": "nk_l4_q5",
+          "prompt": "Five hands each have 5 fingers. Skip count to find the total fingers.",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "20",
+            "25",
+            "30",
+            "15"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "25",
+          "explanation": "5, 10, 15, 20, 25 → 25 fingers.",
+          "points": 15,
+          "objective": "Applied skip counting"
         }
       ]
     }

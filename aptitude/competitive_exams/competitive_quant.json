@@ -1,40 +1,152 @@
 {
   "id": "aptitude_competitive_exams",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "adults",
   "title": "Competitive Quantitative Aptitude",
   "quizzes": [
     {
       "id": "apt_quant_1",
-      "title": "Speed, Distance, Mixtures & Interest",
+      "title": "Speed, Work, Interest, Mixtures & Profit",
       "subject": "Aptitude Mathematics",
       "mode": "aptitude",
       "difficulty": "hard",
-      "timeLimitSeconds": 360,
+      "timeLimitSeconds": 600,
       "questions": [
         {
-          "id": "apt_c_1",
-          "prompt": "A train travels 120 km at 60 km/h and returns the same 120 km at 40 km/h. What is its average speed for the round trip?",
-          "type": "mcq",
-          "difficulty": "hard",
-          "options": ["50 km/h", "48 km/h", "45 km/h", "52 km/h"],
-          "correctIndex": 1,
-          "correctAnswer": "48 km/h",
-          "explanation": "Harmonic mean of equal distances: Total distance = 240 km. Total time = 120/60 + 120/40 = 2 + 3 = 5 h. Average speed = 240 / 5 = 48 km/h.",
-          "objective": "Compute harmonic mean speed",
-          "points": 20
-        },
-        {
-          "id": "apt_c_2",
-          "prompt": "At 10% annual compound interest, what does 1000 grow to after 2 years?",
+          "id": "aq_1",
+          "prompt": "Out at 40 km/h and back at 60 km/h (same distance). Average speed?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["1200", "1210", "1220", "1100"],
+          "options": [
+            "45 km/h",
+            "48 km/h",
+            "50 km/h",
+            "52 km/h"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "1210",
-          "explanation": "A = 1000 × (1.10)² = 1000 × 1.21 = 1210.",
-          "objective": "Compound interest calculation",
-          "points": 15
+          "correctAnswer": "48 km/h",
+          "explanation": "2×40×60 / (40+60) = 48 km/h.",
+          "points": 20,
+          "objective": "Harmonic speed"
+        },
+        {
+          "id": "aq_2",
+          "prompt": "A finishes work in 10 days; B in 15 days. Together?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "5 days",
+            "6 days",
+            "7.5 days",
+            "12.5 days"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "6 days",
+          "explanation": "1/10 + 1/15 = 5/30 = 1/6 → 6 days.",
+          "points": 15,
+          "objective": "Time and work"
+        },
+        {
+          "id": "aq_3",
+          "prompt": "Boat speeds 12 km/h in still water; stream is 3 km/h. Time for 45 km DOWNSTREAM?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "2.5 h",
+            "3 h",
+            "3.75 h",
+            "5 h"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3 h",
+          "explanation": "Downstream = 12 + 3 = 15 km/h; 45 ÷ 15 = 3 hours.",
+          "points": 15,
+          "objective": "Boats and streams"
+        },
+        {
+          "id": "aq_4",
+          "prompt": "Ratio of milk:water in 35 L is 5:2. How much water added to make ratio 5:3?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "3 L",
+            "5 L",
+            "7 L",
+            "10 L"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5 L",
+          "explanation": "Milk=25 L, water=10 L → need water = 15 L (for 25:15 = 5:3), add 5 L.",
+          "points": 20,
+          "objective": "Mixtures"
+        },
+        {
+          "id": "aq_5",
+          "prompt": "Profit earned selling for 720 equals loss suffered selling for 520. Cost price?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "600",
+            "620",
+            "640",
+            "660"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "620",
+          "explanation": "CP = (720 + 520)/2 = 620.",
+          "points": 20,
+          "objective": "Profit and loss"
+        },
+        {
+          "id": "aq_6",
+          "prompt": "Principal 5000 earns 1050 compound interest in 2 yrs. Annual rate?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "8%",
+            "10%",
+            "12%",
+            "15%"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "10%",
+          "explanation": "5000(1.1)² = 6050 → CI = 1050 → 10%.",
+          "points": 25,
+          "objective": "Compound interest rate"
+        },
+        {
+          "id": "aq_7",
+          "prompt": "Pipe A fills in 4 h; leak empties in 12 h. Time to fill when both open?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "5 h",
+            "6 h",
+            "8 h",
+            "16 h"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "6 h",
+          "explanation": "1/4 - 1/12 = 2/12 = 1/6 → 6 hours.",
+          "points": 20,
+          "objective": "Pipes and cisterns"
+        },
+        {
+          "id": "aq_8",
+          "prompt": "How many ways can 5 finalists sit on a podium of 3 spots (Gold, Silver, Bronze)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "10",
+            "15",
+            "60",
+            "125"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "60",
+          "explanation": "Permutations P(5, 3) = 5 × 4 × 3 = 60.",
+          "points": 20,
+          "objective": "Permutations"
         }
       ]
     }

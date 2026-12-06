@@ -1,31 +1,34 @@
 {
   "id": "kids_multiplication_mountain",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "kids",
   "category": "multiplication",
   "worldName": "Multiplication Mountain",
   "ageBand": "8-9",
-  "title": "Multiplication Mountain: Equal Groups & Tables",
-  "summary": "Learn multiplication as repeated addition, arrays, times tables up to 12, and word problems.",
+  "title": "Multiplication Mountain: Arrays, Tables & Scaling",
+  "summary": "Master equal groups, rectangular arrays, multiplication tables 2–12, properties, and two-digit products.",
   "lessons": [
     {
       "id": "mm_l1",
       "level": 1,
-      "title": "Equal Groups & Arrays",
+      "title": "Equal Groups, Arrays & ×2, ×3, ×5 Tables",
       "subject": "Multiplication",
       "estimatedMinutes": 7,
       "learningObjectives": [
-        "Represent multiplication as equal groups and rectangular arrays"
+        "Connect repeated addition to multiplication",
+        "Recall ×2, ×3, and ×5 times tables fluently"
       ],
       "sections": [
         {
-          "title": "What Does 4 × 3 Mean?",
-          "explanation": "4 × 3 means 4 equal groups of 3: 3 + 3 + 3 + 3 = 12. Turning the array around gives 3 × 4 = 12 as well!",
+          "title": "Rows and Columns (Arrays)",
+          "explanation": "4 rows of 3 stars equals 3 + 3 + 3 + 3 = 12, written compactly as 4 × 3 = 12.",
           "solvedExamples": [
             {
-              "problem": "3 rows of 5 chairs: how many chairs in total?",
-              "steps": ["3 groups of 5 = 5 + 5 + 5", "3 × 5 = 15"],
-              "answer": "15"
+              "problem": "Compute 5 × 4",
+              "steps": [
+                "Skip count by 5 four times: 5, 10, 15, 20."
+              ],
+              "answer": "20"
             }
           ]
         }
@@ -33,60 +36,113 @@
       "practiceQuestions": [
         {
           "id": "mm_l1_q1",
-          "prompt": "What is 6 × 4?",
+          "prompt": "Which multiplication matches 4 + 4 + 4 + 4 + 4?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["20", "24", "28", "18"],
+          "options": [
+            "4 × 4",
+            "5 × 4",
+            "6 × 4",
+            "5 + 4"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "24",
-          "explanation": "6 groups of 4 equal 4 + 4 + 4 + 4 + 4 + 4 = 24.",
-          "objective": "Multiply single-digit numbers",
-          "points": 10
+          "correctAnswer": "5 × 4",
+          "explanation": "There are 5 equal groups of 4, which is 5 × 4 = 20.",
+          "points": 10,
+          "objective": "Repeated addition"
         },
         {
           "id": "mm_l1_q2",
-          "prompt": "A tray holds 5 rows with 7 muffins in each row. How many muffins are on the tray?",
+          "prompt": "What is 3 × 7?",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["30", "35", "40", "25"],
+          "difficulty": "easy",
+          "options": [
+            "18",
+            "21",
+            "24",
+            "27"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "35",
-          "explanation": "5 × 7 = 35 muffins.",
-          "objective": "Apply multiplication to arrays",
-          "points": 15
+          "correctAnswer": "21",
+          "explanation": "3 × 7 = 21.",
+          "points": 10,
+          "objective": "3 times table"
         },
         {
           "id": "mm_l1_q3",
-          "prompt": "What is 9 × 8?",
+          "prompt": "Find 5 × 8:",
           "type": "mcq",
-          "difficulty": "hard",
-          "options": ["64", "72", "81", "63"],
+          "difficulty": "easy",
+          "options": [
+            "35",
+            "40",
+            "45",
+            "50"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "72",
-          "explanation": "Use 10 × 8 = 80 and subtract one 8: 80 - 8 = 72.",
-          "objective": "Recall 8 and 9 times tables",
-          "points": 20
+          "correctAnswer": "40",
+          "explanation": "5 × 8 = 40.",
+          "points": 10,
+          "objective": "5 times table"
+        },
+        {
+          "id": "mm_l1_q4",
+          "prompt": "An egg tray has 2 rows with 6 eggs per row. How many eggs?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "14"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "12",
+          "explanation": "2 × 6 = 12 eggs.",
+          "points": 10,
+          "objective": "Array multiplication"
+        },
+        {
+          "id": "mm_l1_q5",
+          "prompt": "What is 3 × 9?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "24",
+            "27",
+            "28",
+            "30"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "27",
+          "explanation": "3 × 9 = 27.",
+          "points": 10,
+          "objective": "3 times table"
         }
       ]
     },
     {
       "id": "mm_l2",
       "level": 2,
-      "title": "Properties & Two-Step Multiplication",
+      "title": "Properties & ×4, ×6, ×7, ×8, ×9 Tables",
       "subject": "Multiplication Tables",
       "estimatedMinutes": 8,
       "learningObjectives": [
-        "Use zero, identity, and distributive shortcuts in mental multiplication"
+        "Use zero, identity, and commutative rules",
+        "Master ×6, ×7, ×8, and ×9 products"
       ],
       "sections": [
         {
-          "title": "Smart Mental Shortcuts",
-          "explanation": "Any number multiplied by 0 equals 0, and any number multiplied by 1 stays itself. For larger numbers like 12 × 4, split 12 into 10 + 2: (10 × 4) + (2 × 4) = 40 + 8 = 48.",
+          "title": "Smart Table Shortcuts",
+          "explanation": "Multiplying by 0 always gives 0; multiplying by 1 gives the number itself. Also a × b = b × a.",
           "solvedExamples": [
             {
-              "problem": "12 × 5 = ?",
-              "steps": ["10 × 5 = 50", "2 × 5 = 10", "50 + 10 = 60"],
-              "answer": "60"
+              "problem": "Find 8 × 7 using 7 × 7",
+              "steps": [
+                "7 × 7 = 49.",
+                "Add one more 7: 49 + 7 = 56."
+              ],
+              "answer": "56"
             }
           ]
         }
@@ -94,39 +150,317 @@
       "practiceQuestions": [
         {
           "id": "mm_l2_q1",
-          "prompt": "What is 12 × 6?",
+          "prompt": "What is 6 × 7?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["66", "72", "78", "62"],
+          "options": [
+            "36",
+            "42",
+            "48",
+            "49"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "72",
-          "explanation": "(10 × 6) + (2 × 6) = 60 + 12 = 72.",
-          "objective": "Use distributive property for mental multiplication",
-          "points": 15
+          "correctAnswer": "42",
+          "explanation": "6 × 7 = 42.",
+          "points": 15,
+          "objective": "6 & 7 times tables"
         },
         {
           "id": "mm_l2_q2",
-          "prompt": "What is 47 × 0?",
+          "prompt": "What is 9 × 0 + 14?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["47", "0", "1", "470"],
-          "correctIndex": 1,
-          "correctAnswer": "0",
-          "explanation": "Zero groups of 47 is always 0.",
-          "objective": "Apply zero property of multiplication",
-          "points": 10
+          "options": [
+            "0",
+            "9",
+            "14",
+            "23"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "14",
+          "explanation": "9 × 0 = 0, and 0 + 14 = 14.",
+          "points": 10,
+          "objective": "Zero property"
         },
         {
           "id": "mm_l2_q3",
-          "prompt": "If 1 box holds 8 crayons, how many crayons are in 9 boxes?",
+          "prompt": "Find 8 × 8:",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["64", "72", "80", "56"],
+          "options": [
+            "56",
+            "62",
+            "64",
+            "72"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "64",
+          "explanation": "8 × 8 = 64.",
+          "points": 15,
+          "objective": "8 times table"
+        },
+        {
+          "id": "mm_l2_q4",
+          "prompt": "What is 9 × 6?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "45",
+            "54",
+            "56",
+            "63"
+          ],
           "correctIndex": 1,
+          "correctAnswer": "54",
+          "explanation": "9 × 6 = 54.",
+          "points": 15,
+          "objective": "9 times table"
+        },
+        {
+          "id": "mm_l2_q5",
+          "prompt": "A spider has 8 legs. How many legs do 7 spiders have?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "48",
+            "54",
+            "56",
+            "64"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "56",
+          "explanation": "7 × 8 = 56 legs.",
+          "points": 15,
+          "objective": "Word problem multiplication"
+        }
+      ]
+    },
+    {
+      "id": "mm_l3",
+      "level": 3,
+      "title": "Tables ×10, ×11, ×12 & Missing Factors",
+      "subject": "Multiplication Tables",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Compute products with 10, 11, and 12 quickly",
+        "Find missing factors in equations"
+      ],
+      "sections": [
+        {
+          "title": "Multiplying by 10, 11, and 12",
+          "explanation": "Multiplying a whole number by 10 appends a 0. Multiplying by 12 is (× 10) + (× 2).",
+          "solvedExamples": [
+            {
+              "problem": "12 × 6",
+              "steps": [
+                "10 × 6 = 60 and 2 × 6 = 12.",
+                "60 + 12 = 72."
+              ],
+              "answer": "72"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "mm_l3_q1",
+          "prompt": "What is 12 × 7?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "72",
+            "84",
+            "86",
+            "96"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "84",
+          "explanation": "10 × 7 + 2 × 7 = 70 + 14 = 84.",
+          "points": 15,
+          "objective": "12 times table"
+        },
+        {
+          "id": "mm_l3_q2",
+          "prompt": "What missing number makes ___ × 9 = 81?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "9",
+          "explanation": "9 × 9 = 81.",
+          "points": 15,
+          "objective": "Missing factor"
+        },
+        {
+          "id": "mm_l3_q3",
+          "prompt": "Find 11 × 8:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "80",
+            "88",
+            "96",
+            "98"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "88",
+          "explanation": "11 × 8 = 88.",
+          "points": 10,
+          "objective": "11 times table"
+        },
+        {
+          "id": "mm_l3_q4",
+          "prompt": "Calculate 12 × 12:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "120",
+            "132",
+            "144",
+            "156"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "144",
+          "explanation": "12 × 12 = 144.",
+          "points": 15,
+          "objective": "Square facts"
+        },
+        {
+          "id": "mm_l3_q5",
+          "prompt": "What is 4 × 10 × 3?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "43",
+            "70",
+            "120",
+            "140"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "120",
+          "explanation": "4 × 3 = 12, and 12 × 10 = 120.",
+          "points": 15,
+          "objective": "Associative property"
+        }
+      ]
+    },
+    {
+      "id": "mm_l4",
+      "level": 4,
+      "title": "Two-Digit Products & Multi-Step Problems",
+      "subject": "Word Problems",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Break two-digit factors into tens and ones (distributive rule)",
+        "Solve real-life multiplication problems"
+      ],
+      "sections": [
+        {
+          "title": "Distributive Multiplication",
+          "explanation": "To multiply 23 × 4, split 23 = 20 + 3: (20 × 4) + (3 × 4) = 80 + 12 = 92.",
+          "solvedExamples": [
+            {
+              "problem": "34 × 5",
+              "steps": [
+                "30 × 5 = 150.",
+                "4 × 5 = 20.",
+                "150 + 20 = 170."
+              ],
+              "answer": "170"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "mm_l4_q1",
+          "prompt": "Compute 24 × 3:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "62",
+            "68",
+            "72",
+            "74"
+          ],
+          "correctIndex": 2,
           "correctAnswer": "72",
-          "explanation": "9 boxes × 8 crayons per box = 72 crayons.",
-          "objective": "Solve multiplication word problems",
-          "points": 15
+          "explanation": "20 × 3 + 4 × 3 = 60 + 12 = 72.",
+          "points": 15,
+          "objective": "Distributive rule"
+        },
+        {
+          "id": "mm_l4_q2",
+          "prompt": "Find 35 × 6:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "180",
+            "200",
+            "210",
+            "220"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "210",
+          "explanation": "30 × 6 + 5 × 6 = 180 + 30 = 210.",
+          "points": 15,
+          "objective": "Two-digit multiplication"
+        },
+        {
+          "id": "mm_l4_q3",
+          "prompt": "A school orders 8 boxes with 25 markers each. How many markers?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "180",
+            "200",
+            "225",
+            "250"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "200",
+          "explanation": "8 × 25 = 200 markers.",
+          "points": 15,
+          "objective": "Word problem"
+        },
+        {
+          "id": "mm_l4_q4",
+          "prompt": "What is 46 × 4?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "164",
+            "174",
+            "184",
+            "194"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "184",
+          "explanation": "40 × 4 + 6 × 4 = 160 + 24 = 184.",
+          "points": 20,
+          "objective": "Two-digit multiplication"
+        },
+        {
+          "id": "mm_l4_q5",
+          "prompt": "Each ticket costs 15 coins. Mia buys 4 adult tickets and 2 kids tickets at 10 coins each. Total cost?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "70",
+            "80",
+            "85",
+            "90"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "80",
+          "explanation": "4 × 15 = 60 plus 2 × 10 = 20 → 80 coins.",
+          "points": 20,
+          "objective": "Two-step word problem"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "id": "students_quizzes",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "students",
   "title": "Student Quizzes, Timed Tests & Mock Examinations",
   "quizzes": [
@@ -14,27 +14,139 @@
       "questions": [
         {
           "id": "sq_alg_1",
-          "prompt": "Solve the linear system: x + y = 10 and x - y = 4. What is x?",
+          "prompt": "Solve x + y = 10 and x - y = 4. What is x?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["3", "6", "7", "8"],
+          "options": [
+            "3",
+            "6",
+            "7",
+            "8"
+          ],
           "correctIndex": 2,
           "correctAnswer": "7",
-          "explanation": "Adding both equations eliminates y: 2x = 14 → x = 7.",
-          "objective": "Solve 2×2 linear systems",
-          "points": 15
+          "explanation": "Adding gives 2x = 14 → x = 7.",
+          "points": 15,
+          "objective": "2x2 systems"
         },
         {
           "id": "sq_alg_2",
-          "prompt": "Simplify (a³ · a⁴) / a² for a ≠ 0.",
+          "prompt": "Simplify (a³ · a⁴) / a² for a ≠ 0:",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["a⁵", "a⁹", "a⁶", "a¹⁰"],
+          "options": [
+            "a⁵",
+            "a⁹",
+            "a⁶",
+            "a¹⁰"
+          ],
           "correctIndex": 0,
           "correctAnswer": "a⁵",
-          "explanation": "Add exponents in numerator (3 + 4 = 7) and subtract denominator exponent (7 - 2 = 5) → a⁵.",
-          "objective": "Apply laws of exponents",
-          "points": 10
+          "explanation": "a^(3 + 4 - 2) = a⁵.",
+          "points": 10,
+          "objective": "Exponents"
+        },
+        {
+          "id": "sq_alg_3",
+          "prompt": "Find the roots of x² - 8x + 15 = 0:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "2 and 6",
+            "3 and 5",
+            "-3 and -5",
+            "1 and 15"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3 and 5",
+          "explanation": "(x - 3)(x - 5) = 0 → x = 3, 5.",
+          "points": 10,
+          "objective": "Quadratic factoring"
+        },
+        {
+          "id": "sq_alg_4",
+          "prompt": "Expand (3x + 2)(3x - 2):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "9x² - 4",
+            "9x² + 4",
+            "3x² - 4",
+            "9x² - 12x - 4"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "9x² - 4",
+          "explanation": "Difference of squares: 9x² - 4.",
+          "points": 10,
+          "objective": "Identities"
+        },
+        {
+          "id": "sq_alg_5",
+          "prompt": "What is the discriminant of x² + 6x + 9 = 0?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "-36",
+            "0",
+            "9",
+            "36"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "0",
+          "explanation": "6² - 4(1)(9) = 36 - 36 = 0.",
+          "points": 15,
+          "objective": "Discriminant"
+        },
+        {
+          "id": "sq_alg_6",
+          "prompt": "Solve inequality 5 - 2x > 11:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "x < -3",
+            "x > -3",
+            "x < 3",
+            "x > 3"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "x < -3",
+          "explanation": "-2x > 6 → dividing by -2 flips sign to x < -3.",
+          "points": 15,
+          "objective": "Inequalities"
+        },
+        {
+          "id": "sq_alg_7",
+          "prompt": "If x - y = 4 and xy = 12, find x² + y²:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "16",
+            "28",
+            "40",
+            "52"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "40",
+          "explanation": "x² + y² = (x - y)² + 2xy = 16 + 24 = 40.",
+          "points": 20,
+          "objective": "Symmetric expressions"
+        },
+        {
+          "id": "sq_alg_8",
+          "prompt": "Find slope of line through (2, -1) and (6, 11):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "1/3"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3",
+          "explanation": "(11 - (-1)) / (6 - 2) = 12 / 4 = 3.",
+          "points": 15,
+          "objective": "Linear slope"
         }
       ]
     },
@@ -48,39 +160,139 @@
       "questions": [
         {
           "id": "sq_t_1",
-          "prompt": "A circle has radius 7 cm. Using π ≈ 22/7, what is its circumference?",
+          "prompt": "Circle radius is 7 cm (π ≈ 22/7). Circumference?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["22 cm", "44 cm", "154 cm", "14 cm"],
+          "options": [
+            "22 cm",
+            "44 cm",
+            "154 cm",
+            "14 cm"
+          ],
           "correctIndex": 1,
           "correctAnswer": "44 cm",
           "explanation": "C = 2πr = 2 × (22/7) × 7 = 44 cm.",
-          "objective": "Circle circumference",
-          "points": 15
+          "points": 15,
+          "objective": "Circumference"
         },
         {
           "id": "sq_t_2",
-          "prompt": "If 5 notebooks cost 175, how much do 8 notebooks cost at the same rate?",
+          "prompt": "5 notebooks cost 175. Cost of 8 notebooks?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["240", "260", "280", "300"],
+          "options": [
+            "240",
+            "260",
+            "280",
+            "300"
+          ],
           "correctIndex": 2,
           "correctAnswer": "280",
-          "explanation": "Unit price = 175 ÷ 5 = 35. Cost for 8 = 8 × 35 = 280.",
-          "objective": "Unitary proportion",
-          "points": 15
+          "explanation": "Unit cost = 35; 8 × 35 = 280.",
+          "points": 15,
+          "objective": "Proportion"
         },
         {
           "id": "sq_t_3",
-          "prompt": "What is the value of sin²(35°) + cos²(35°)?",
+          "prompt": "Evaluate sin²(35°) + cos²(35°):",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["0", "0.5", "1", "2"],
+          "options": [
+            "0",
+            "0.5",
+            "1",
+            "2"
+          ],
           "correctIndex": 2,
           "correctAnswer": "1",
-          "explanation": "By the Pythagorean trigonometric identity, sin²θ + cos²θ = 1 for any angle θ.",
-          "objective": "Trigonometric identities",
-          "points": 15
+          "explanation": "Pythagorean identity equals 1 for any angle.",
+          "points": 15,
+          "objective": "Trig identity"
+        },
+        {
+          "id": "sq_t_4",
+          "prompt": "A price drops from 250 to 200. Percentage decrease?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "15%",
+            "20%",
+            "25%",
+            "50%"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "20%",
+          "explanation": "50 / 250 = 20% decrease.",
+          "points": 10,
+          "objective": "Percentages"
+        },
+        {
+          "id": "sq_t_5",
+          "prompt": "Find distance between (-2, 1) and (4, 9):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "14"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "10",
+          "explanation": "√(6² + 8²) = 10.",
+          "points": 15,
+          "objective": "Distance"
+        },
+        {
+          "id": "sq_t_6",
+          "prompt": "Total surface area of a cube with volume 64 cm³:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "64 cm²",
+            "80 cm²",
+            "96 cm²",
+            "128 cm²"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "96 cm²",
+          "explanation": "Side = ³√64 = 4 cm; TSA = 6 × 16 = 96 cm².",
+          "points": 20,
+          "objective": "Mensuration"
+        },
+        {
+          "id": "sq_t_7",
+          "prompt": "HCF and LCM of 16 and 24 are:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "HCF=8, LCM=48",
+            "HCF=4, LCM=48",
+            "HCF=8, LCM=96",
+            "HCF=16, LCM=48"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "HCF=8, LCM=48",
+          "explanation": "8 divides both; 48 is least common multiple.",
+          "points": 10,
+          "objective": "HCF & LCM"
+        },
+        {
+          "id": "sq_t_8",
+          "prompt": "Simplify √50 + √18:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "4√2",
+            "8√2",
+            "√68",
+            "16√2"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "8√2",
+          "explanation": "5√2 + 3√2 = 8√2.",
+          "points": 15,
+          "objective": "Surds"
         }
       ]
     },
@@ -94,74 +306,465 @@
       "questions": [
         {
           "id": "sq_m_1",
-          "prompt": "Find the sum of the roots of 3x² - 12x + 5 = 0.",
-          "formulaTex": "3x^2 - 12x + 5 = 0",
+          "prompt": "For what k does x² - kx + 16 = 0 have repeated real roots?",
           "type": "mcq",
           "difficulty": "hard",
-          "options": ["-4", "4", "5/3", "12"],
+          "options": [
+            "k = ±4",
+            "k = ±8",
+            "k = ±16",
+            "k = 0"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "4",
-          "explanation": "By Vieta's formulas, sum of roots = -b/a = -(-12)/3 = 4.",
-          "objective": "Vieta's formulas",
-          "points": 20
+          "correctAnswer": "k = ±8",
+          "explanation": "Δ = k² - 64 = 0 → k = ±8.",
+          "points": 20,
+          "objective": "Discriminant"
         },
         {
           "id": "sq_m_2",
-          "prompt": "A cone has radius 3 cm and height 4 cm. What is its volume in terms of π?",
+          "prompt": "Triangle sides are 9, 12, and 15. Area?",
           "type": "mcq",
-          "difficulty": "hard",
-          "options": ["12π cm³", "36π cm³", "9π cm³", "4π cm³"],
-          "correctIndex": 0,
-          "correctAnswer": "12π cm³",
-          "explanation": "V = (1/3)πr²h = (1/3)π(9)(4) = 12π cm³.",
-          "objective": "Volume of a cone",
-          "points": 20
+          "difficulty": "medium",
+          "options": [
+            "45",
+            "54",
+            "60",
+            "90"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "54",
+          "explanation": "9²+12² = 15² right triangle → ½ × 9 × 12 = 54.",
+          "points": 15,
+          "objective": "Right triangle area"
         },
         {
           "id": "sq_m_3",
-          "prompt": "Two dice are rolled. What is the probability that the sum is 7?",
+          "prompt": "Probability that a random number from 1 to 20 is a prime?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["1/6", "1/9", "5/36", "7/36"],
+          "options": [
+            "7/20",
+            "2/5",
+            "9/20",
+            "1/2"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "2/5",
+          "explanation": "Primes: 2,3,5,7,11,13,17,19 → 8/20 = 2/5.",
+          "points": 15,
+          "objective": "Probability"
+        },
+        {
+          "id": "sq_m_4",
+          "prompt": "Mean of [4, 8, 12, 16, 20] is 12. Population variance?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "24",
+            "32",
+            "40",
+            "64"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "32",
+          "explanation": "Deviations squared: 64 + 16 + 0 + 16 + 64 = 160; 160/5 = 32.",
+          "points": 20,
+          "objective": "Variance"
+        },
+        {
+          "id": "sq_m_5",
+          "prompt": "Find 30th term of arithmetic progression 7, 11, 15, ...:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "119",
+            "123",
+            "127",
+            "131"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "123",
+          "explanation": "aₙ = 7 + (30 - 1)(4) = 7 + 116 = 123.",
+          "points": 15,
+          "objective": "Arithmetic progression"
+        },
+        {
+          "id": "sq_m_6",
+          "prompt": "If tan θ = 4/3 (acute), find sin θ + cos θ:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "5/7",
+            "7/5",
+            "12/5",
+            "1"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "7/5",
+          "explanation": "3-4-5 triangle: 4/5 + 3/5 = 7/5.",
+          "points": 15,
+          "objective": "Trigonometry"
+        },
+        {
+          "id": "sq_m_7",
+          "prompt": "Investment of 2000 at 5% simple interest yields 500 interest in how many years?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "3 years",
+            "4 years",
+            "5 years",
+            "6 years"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "5 years",
+          "explanation": "500 = 2000 × 0.05 × t → t = 5 years.",
+          "points": 10,
+          "objective": "Simple interest"
+        },
+        {
+          "id": "sq_m_8",
+          "prompt": "Line 2x + 3y = 12 meets the y-axis at:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "(0, 4)",
+            "(4, 0)",
+            "(0, 6)",
+            "(6, 0)"
+          ],
           "correctIndex": 0,
-          "correctAnswer": "1/6",
-          "explanation": "Favorable pairs: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) → 6 out of 36 = 1/6.",
-          "objective": "Two-dice probability",
-          "points": 15
+          "correctAnswer": "(0, 4)",
+          "explanation": "Set x = 0 → 3y = 12 → (0, 4).",
+          "points": 10,
+          "objective": "Coordinate geometry"
+        },
+        {
+          "id": "sq_m_9",
+          "prompt": "Volume ratio of cone to cylinder with identical radius & height:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1 : 2",
+            "1 : 3",
+            "2 : 3",
+            "3 : 4"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1 : 3",
+          "explanation": "Cone is ⅓πr²h vs cylinder πr²h → 1 : 3.",
+          "points": 15,
+          "objective": "Mensuration ratios"
+        },
+        {
+          "id": "sq_m_10",
+          "prompt": "Logical negation of 'All triangles are equilateral':",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "No triangles are equilateral",
+            "Some triangles are not equilateral",
+            "All triangles are scalene",
+            "Some squares are equilateral"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Some triangles are not equilateral",
+          "explanation": "Negation of universal ∀x P(x) is existential ∃x ¬P(x).",
+          "points": 20,
+          "objective": "Quantifier negation"
         }
       ]
     },
     {
       "id": "st_daily_challenge",
       "title": "Student Daily Challenge",
-      "subject": "Daily Mixed",
+      "subject": "Mixed",
       "mode": "daily_challenge",
       "difficulty": "medium",
-      "timeLimitSeconds": 180,
+      "timeLimitSeconds": 300,
       "questions": [
         {
-          "id": "sq_dc_1",
-          "prompt": "What is the slope of the line 2y - 6x = 10?",
+          "id": "sq_d_1",
+          "prompt": "Compute 12.5% of 400:",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["2", "3", "5", "6"],
-          "correctIndex": 1,
-          "correctAnswer": "3",
-          "explanation": "Rewrite in slope-intercept form: 2y = 6x + 10 → y = 3x + 5, so slope m = 3.",
-          "objective": "Linear slope extraction",
-          "points": 15
+          "difficulty": "easy",
+          "options": [
+            "25",
+            "40",
+            "50",
+            "75"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "50",
+          "explanation": "1/8 of 400 = 50.",
+          "points": 15,
+          "objective": "Percent-fraction link"
         },
         {
-          "id": "sq_dc_2",
-          "prompt": "If log₁₀(x) = 3, what is x?",
+          "id": "sq_d_2",
+          "prompt": "Solve 3^(x - 1) = 81:",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["30", "100", "1000", "300"],
+          "options": [
+            "4",
+            "5",
+            "6",
+            "9"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5",
+          "explanation": "81 = 3⁴ → x - 1 = 4 → x = 5.",
+          "points": 15,
+          "objective": "Exponent equation"
+        },
+        {
+          "id": "sq_d_3",
+          "prompt": "Sum of two supplementary angles is 180°. One is 3x and other is 2x. Smaller angle?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "36°",
+            "72°",
+            "108°",
+            "54°"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "72°",
+          "explanation": "5x = 180° → x = 36° → smaller is 2x = 72°.",
+          "points": 15,
+          "objective": "Supplementary angles"
+        },
+        {
+          "id": "sq_d_4",
+          "prompt": "Median of [14, 21, 9, 30, 17]:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "14",
+            "17",
+            "18.2",
+            "21"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "17",
+          "explanation": "Sorted: [9, 14, 17, 21, 30] → middle is 17.",
+          "points": 10,
+          "objective": "Median"
+        },
+        {
+          "id": "sq_d_5",
+          "prompt": "What is 2 sin 30° cos 30°?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1/2",
+            "√3 / 2",
+            "1",
+            "√3"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "√3 / 2",
+          "explanation": "2(1/2)(√3/2) = √3/2 (= sin 60°).",
+          "points": 15,
+          "objective": "Double angle identity"
+        },
+        {
+          "id": "sq_d_6",
+          "prompt": "If f(x) = 2x² - 3x + 1, find f(-2):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "3",
+            "11",
+            "15",
+            "19"
+          ],
           "correctIndex": 2,
-          "correctAnswer": "1000",
-          "explanation": "log₁₀(x) = 3 means 10³ = x = 1000.",
-          "objective": "Logarithmic exponential equivalence",
-          "points": 15
+          "correctAnswer": "15",
+          "explanation": "2(4) - 3(-2) + 1 = 8 + 6 + 1 = 15.",
+          "points": 15,
+          "objective": "Function evaluation"
+        },
+        {
+          "id": "sq_d_7",
+          "prompt": "A die is rolled twice. P(both rolls are even):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "1/4",
+            "1/3",
+            "1/2",
+            "3/4"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "1/4",
+          "explanation": "(3/6) × (3/6) = 1/4.",
+          "points": 10,
+          "objective": "Independent events"
+        },
+        {
+          "id": "sq_d_8",
+          "prompt": "Convert 0.375 to simplest fraction:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "3/8",
+            "3/10",
+            "5/12",
+            "7/16"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "3/8",
+          "explanation": "375/1000 divides by 125 to 3/8.",
+          "points": 10,
+          "objective": "Decimal to fraction"
+        }
+      ]
+    },
+    {
+      "id": "st_geometry_trig_test",
+      "title": "Geometry, Mensuration & Trigonometry Check",
+      "subject": "Geometry & Trigonometry",
+      "mode": "timed_test",
+      "difficulty": "medium",
+      "timeLimitSeconds": 480,
+      "questions": [
+        {
+          "id": "sq_gt_1",
+          "prompt": "Diagonal of a square with side 6 cm:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "6 cm",
+            "6√2 cm",
+            "12 cm",
+            "36 cm"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "6√2 cm",
+          "explanation": "By Pythagoras: √(6² + 6²) = 6√2 cm.",
+          "points": 15,
+          "objective": "Square diagonal"
+        },
+        {
+          "id": "sq_gt_2",
+          "prompt": "Area of an equilateral triangle with side 4 cm:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "4√3 cm²",
+            "8√3 cm²",
+            "16 cm²",
+            "4 cm²"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "4√3 cm²",
+          "explanation": "(√3 / 4) × 4² = 4√3 cm².",
+          "points": 20,
+          "objective": "Equilateral triangle area"
+        },
+        {
+          "id": "sq_gt_3",
+          "prompt": "Evaluate (1 - tan²45°) / (1 + tan²45°):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "-1",
+            "0",
+            "0.5",
+            "1"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "0",
+          "explanation": "tan 45° = 1 → (1 - 1)/(1 + 1) = 0.",
+          "points": 15,
+          "objective": "Special angle identity"
+        },
+        {
+          "id": "sq_gt_4",
+          "prompt": "Shadow of a 10√3 m pole is 10 m long. Sun's elevation angle?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "30°",
+            "45°",
+            "60°",
+            "90°"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "60°",
+          "explanation": "tan θ = (10√3)/10 = √3 → θ = 60°.",
+          "points": 15,
+          "objective": "Heights and distances"
+        },
+        {
+          "id": "sq_gt_5",
+          "prompt": "Volume of a sphere with diameter 6 cm:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "27π cm³",
+            "36π cm³",
+            "72π cm³",
+            "288π cm³"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "36π cm³",
+          "explanation": "Radius r = 3 cm; V = (4/3)π(27) = 36π cm³.",
+          "points": 15,
+          "objective": "Sphere volume"
+        },
+        {
+          "id": "sq_gt_6",
+          "prompt": "Line equation with slope 3 passing through (2, 7):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "y = 3x + 1",
+            "y = 3x + 7",
+            "y = 3x - 1",
+            "y = 2x + 3"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "y = 3x + 1",
+          "explanation": "7 = 3(2) + c → c = 1 → y = 3x + 1.",
+          "points": 15,
+          "objective": "Point-slope line"
+        },
+        {
+          "id": "sq_gt_7",
+          "prompt": "Sum of exterior angles of any 100-sided convex polygon:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "180°",
+            "360°",
+            "17640°",
+            "18000°"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "360°",
+          "explanation": "Exterior angle sum of any convex polygon is always 360°.",
+          "points": 10,
+          "objective": "Exterior angle invariant"
+        },
+        {
+          "id": "sq_gt_8",
+          "prompt": "If sec θ + tan θ = 4, find sec θ - tan θ:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "1/4",
+            "1/2",
+            "2",
+            "4"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "1/4",
+          "explanation": "(sec θ + tan θ)(sec θ - tan θ) = sec²θ - tan²θ = 1 → 1/4.",
+          "points": 20,
+          "objective": "Conjugate trig identity"
         }
       ]
     }

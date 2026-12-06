@@ -1,62 +1,353 @@
 {
   "id": "students_statistics",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "students",
   "category": "statistics",
-  "title": "Statistics: Central Tendency & Dispersion",
-  "summary": "Mean, median, mode, range, and grouped frequency analysis.",
+  "title": "Statistics: Central Tendency, Dispersion & Data Analysis",
+  "summary": "Compute mean, median, mode, quartiles, variance, standard deviation, and interpret frequency tables.",
   "lessons": [
     {
       "id": "st_stat_l1",
       "level": 1,
-      "title": "Mean, Median, Mode & Range",
+      "title": "Mean, Median & Mode",
       "subject": "Statistics",
       "estimatedMinutes": 10,
       "learningObjectives": [
-        "Compute mean, median, mode, and range of a dataset",
-        "Choose appropriate measures when outliers exist"
+        "Calculate arithmetic mean, ordered median, and mode",
+        "Understand outlier sensitivity across central measures"
       ],
       "sections": [
         {
-          "title": "Measuring the Center",
-          "explanation": "Mean is the arithmetic average (sum ÷ count). Median is the middle value after sorting in order. Mode is the most frequent value.",
-          "formulaTex": "\\bar{x} = \\frac{1}{n}\\sum_{i=1}^{n} x_i",
+          "title": "Measures of Center",
+          "explanation": "Sort data first before finding median! For an even number of entries, median averages the two middle items.",
+          "formulaTex": "\\bar{x} = \\frac{1}{n}\\sum_{i=1}^n x_i",
           "solvedExamples": [
             {
-              "problem": "Find the mean and median of [4, 10, 6, 8, 12].",
+              "problem": "Median of [12, 5, 9, 5, 19, 8]",
               "steps": [
-                "Sum = 4 + 10 + 6 + 8 + 12 = 40; Mean = 40 ÷ 5 = 8",
-                "Sorted = [4, 6, 8, 10, 12]; Middle value (Median) = 8"
+                "Sort: 5, 5, 8, 9, 12, 19.",
+                "Average middle two: (8 + 9)/2 = 8.5."
               ],
-              "answer": "Mean = 8, Median = 8"
+              "answer": "8.5"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "st_stat_q1",
-          "prompt": "Find the median of [14, 3, 9, 21, 7, 11].",
+          "id": "stat_l1_q1",
+          "prompt": "Find the MEDIAN of [12, 5, 9, 5, 19, 8]:",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["9", "10", "11", "10.5"],
+          "options": [
+            "7",
+            "8.5",
+            "9",
+            "9.67"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "10",
-          "explanation": "Sorted list: [3, 7, 9, 11, 14, 21]. Middle two are 9 and 11, so median = (9 + 11)/2 = 10.",
-          "objective": "Compute median for even sample sizes",
-          "points": 15
+          "correctAnswer": "8.5",
+          "explanation": "Sorted: [5, 5, 8, 9, 12, 19]. Average of 8 and 9 is 8.5.",
+          "points": 15,
+          "objective": "Median of even dataset"
         },
         {
-          "id": "st_stat_q2",
-          "prompt": "The mean of 4 numbers is 15. If a 5th number 25 is added, what is the new mean?",
+          "id": "stat_l1_q2",
+          "prompt": "Mean of 5 test scores is 78. A 6th score is 90. New mean?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "80",
+            "82",
+            "84",
+            "86"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "80",
+          "explanation": "Total = 5×78 + 90 = 390 + 90 = 480; 480 ÷ 6 = 80.",
+          "points": 15,
+          "objective": "Updated mean"
+        },
+        {
+          "id": "stat_l1_q3",
+          "prompt": "Find the MODE of [3, 7, 7, 2, 9, 7, 3, 5]:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "3",
+            "5",
+            "7",
+            "9"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "7",
+          "explanation": "7 appears three times, more than any other value.",
+          "points": 10,
+          "objective": "Mode"
+        },
+        {
+          "id": "stat_l1_q4",
+          "prompt": "Which measure is MOST distorted by one huge outlier (e.g., 10, 12, 11, 13, 500)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Mean",
+            "Median",
+            "Mode",
+            "Lower quartile"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "Mean",
+          "explanation": "The arithmetic mean includes 500 directly in the sum, pulling it far upward.",
+          "points": 15,
+          "objective": "Outlier resistance"
+        },
+        {
+          "id": "stat_l1_q5",
+          "prompt": "If the mean of [4, 8, k, 12, 16] is 11, find k:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "15",
+          "explanation": "Sum must be 5×11 = 55; 4+8+12+16 = 40 → k = 15.",
+          "points": 15,
+          "objective": "Missing value from mean"
+        }
+      ]
+    },
+    {
+      "id": "st_stat_l2",
+      "level": 2,
+      "title": "Range, Quartiles & Standard Deviation",
+      "subject": "Statistics",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Compute range, interquartile range (IQR), variance, and SD",
+        "Know how shifting or scaling data changes dispersion"
+      ],
+      "sections": [
+        {
+          "title": "Measuring Spread",
+          "explanation": "Range = Max - Min. IQR = Q₃ - Q₁. Adding a constant c shifts the mean by c but leaves range and standard deviation unchanged!",
+          "formulaTex": "\\sigma = \\sqrt{\\frac{1}{n}\\sum_{i=1}^n (x_i - \\bar{x})^2}",
+          "solvedExamples": [
+            {
+              "problem": "Population SD of [2, 4, 4, 4, 5, 5, 7, 9]",
+              "steps": [
+                "Mean = 40/8 = 5.",
+                "Squared devs sum = 9+1+1+1+0+0+4+16 = 32.",
+                "Variance = 32/8 = 4 → SD = √4 = 2."
+              ],
+              "answer": "2"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "stat_l2_q1",
+          "prompt": "Find the RANGE of [14, -3, 22, 8, 19]:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "14",
+            "19",
+            "22",
+            "25"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "25",
+          "explanation": "Max - Min = 22 - (-3) = 25.",
+          "points": 10,
+          "objective": "Range"
+        },
+        {
+          "id": "stat_l2_q2",
+          "prompt": "Every value in a dataset is increased by +10. What happens to the Standard Deviation?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Increases by 10",
+            "Multiplies by 10",
+            "Stays unchanged",
+            "Doubles"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Stays unchanged",
+          "explanation": "Translating every value equally preserves distances between points, so SD stays unchanged.",
+          "points": 15,
+          "objective": "Shift invariance"
+        },
+        {
+          "id": "stat_l2_q3",
+          "prompt": "If variance of a dataset is 49, what is its standard deviation?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "7",
+            "24.5",
+            "49",
+            "2401"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "7",
+          "explanation": "Standard deviation is √variance = √49 = 7.",
+          "points": 10,
+          "objective": "SD from variance"
+        },
+        {
+          "id": "stat_l2_q4",
+          "prompt": "Dataset [10, 12, 14, 16, 18, 20, 22]: find IQR (Q₃ - Q₁).",
           "type": "mcq",
           "difficulty": "hard",
-          "options": ["16", "17", "18", "20"],
+          "options": [
+            "4",
+            "6",
+            "8",
+            "12"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "8",
+          "explanation": "Lower half [10,12,14] gives Q₁ = 12; upper half [18,20,22] gives Q₃ = 20; IQR = 20 - 12 = 8.",
+          "points": 20,
+          "objective": "Interquartile range"
+        },
+        {
+          "id": "stat_l2_q5",
+          "prompt": "Every value is multiplied by 3. New SD compared to original σ?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "σ + 3",
+            "3σ",
+            "9σ",
+            "σ / 3"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "17",
-          "explanation": "Original sum = 4 × 15 = 60. New sum = 60 + 25 = 85. New mean = 85 ÷ 5 = 17.",
-          "objective": "Update mean from combined sums",
-          "points": 20
+          "correctAnswer": "3σ",
+          "explanation": "Scaling all values by k scales standard deviation by |k| = 3.",
+          "points": 20,
+          "objective": "Scale factor on SD"
+        }
+      ]
+    },
+    {
+      "id": "st_stat_l3",
+      "level": 3,
+      "title": "Grouped Frequency & Weighted Mean",
+      "subject": "Statistics",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Calculate weighted mean and frequency table mean",
+        "Identify modal class and cumulative frequencies"
+      ],
+      "sections": [
+        {
+          "title": "Frequency Tables & Weighted Averages",
+          "explanation": "Weighted mean multiplies each value/midpoint by its weight or frequency before dividing by total weight/frequency.",
+          "formulaTex": "\\bar{x} = \\frac{\\sum f_i x_i}{\\sum f_i}",
+          "solvedExamples": [
+            {
+              "problem": "Class A (20 students) avg 70; Class B (30 students) avg 80. Combined mean?",
+              "steps": [
+                "(20×70 + 30×80) ÷ 50 = (1400 + 2400) ÷ 50 = 76."
+              ],
+              "answer": "76"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "stat_l3_q1",
+          "prompt": "Class A (20 students) averages 70; Class B (30 students) averages 80. Combined mean?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "74",
+            "75",
+            "76",
+            "78"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "76",
+          "explanation": "(20×70 + 30×80) ÷ 50 = 3800 ÷ 50 = 76.",
+          "points": 15,
+          "objective": "Weighted mean"
+        },
+        {
+          "id": "stat_l3_q2",
+          "prompt": "Value 2 occurs 3 times, 5 occurs 4 times, 8 occurs 1 time. Mean?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "4.25",
+            "4.50",
+            "5.00",
+            "5.25"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "4.25",
+          "explanation": "(6 + 20 + 8) ÷ 8 = 34 ÷ 8 = 4.25.",
+          "points": 15,
+          "objective": "Frequency mean"
+        },
+        {
+          "id": "stat_l3_q3",
+          "prompt": "In a grouped table, which interval is the MODAL CLASS?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "Widest interval",
+            "Interval with highest frequency",
+            "Middle interval",
+            "Smallest midpoint"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Interval with highest frequency",
+          "explanation": "The modal class is the interval containing the greatest frequency.",
+          "points": 10,
+          "objective": "Modal class"
+        },
+        {
+          "id": "stat_l3_q4",
+          "prompt": "Cumulative frequencies for bins are 5, 14, 26, 40. How many observations lie in the 3rd bin?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "12",
+            "14",
+            "26",
+            "40"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "12",
+          "explanation": "26 - 14 = 12 observations.",
+          "points": 15,
+          "objective": "Cumulative frequency"
+        },
+        {
+          "id": "stat_l3_q5",
+          "prompt": "Weighted score: Homework (20%) = 90, Midterm (30%) = 80, Final (50%) = 84. Final grade?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "82",
+            "84",
+            "85",
+            "86"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "84",
+          "explanation": "0.2(90) + 0.3(80) + 0.5(84) = 18 + 24 + 42 = 84.",
+          "points": 15,
+          "objective": "Weighted GPA"
         }
       ]
     }

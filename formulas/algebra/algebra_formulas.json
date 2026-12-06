@@ -1,28 +1,112 @@
 {
   "id": "formulas_algebra",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "category": "algebra",
-  "title": "Algebraic Identities & Equations",
+  "title": "Algebraic Identities, Quadratics & Logarithms",
   "formulas": [
     {
-      "id": "f_quadratic",
+      "id": "f_quad",
       "name": "Quadratic Formula",
       "expressionTex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
-      "plainText": "x = (-b ± √(b² - 4ac)) / (2a)",
+      "plainText": "x = (-b ± sqrt(b^2 - 4ac)) / (2a)",
       "variables": [
-        { "symbol": "a, b, c", "meaning": "Coefficients of ax² + bx + c = 0 (a ≠ 0)" }
+        {
+          "symbol": "a,b,c",
+          "meaning": "Quadratic coefficients (a ≠ 0)"
+        }
       ],
-      "example": "x² - 5x + 6 = 0 → x = (5 ± 1)/2 → x = 3 or x = 2"
+      "example": "x² - 5x + 6 = 0 → x = 2, 3."
     },
     {
-      "id": "f_diff_squares",
+      "id": "f_vieta",
+      "name": "Vieta's Root Sums & Products",
+      "expressionTex": "r_1 + r_2 = -\\frac{b}{a}, \\quad r_1 r_2 = \\frac{c}{a}",
+      "plainText": "sum = -b/a, product = c/a",
+      "variables": [
+        {
+          "symbol": "r1, r2",
+          "meaning": "Roots of ax² + bx + c = 0"
+        }
+      ],
+      "example": "3x² - 12x + 7 = 0 → sum = 4."
+    },
+    {
+      "id": "f_diff_sq",
       "name": "Difference of Squares",
       "expressionTex": "a^2 - b^2 = (a - b)(a + b)",
-      "plainText": "a² - b² = (a - b)(a + b)",
+      "plainText": "a^2 - b^2 = (a - b)(a + b)",
       "variables": [
-        { "symbol": "a, b", "meaning": "Any real or complex expressions" }
+        {
+          "symbol": "a, b",
+          "meaning": "Algebraic terms"
+        }
       ],
-      "example": "51² - 49² = (51 - 49)(51 + 49) = 2 × 100 = 200"
+      "example": "29×31 = 30² - 1² = 899."
+    },
+    {
+      "id": "f_sq_sum",
+      "name": "Binomial Squares",
+      "expressionTex": "(a \\pm b)^2 = a^2 \\pm 2ab + b^2",
+      "plainText": "(a ± b)^2 = a^2 ± 2ab + b^2",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "meaning": "Real or complex terms"
+        }
+      ],
+      "example": "(2x - 3)² = 4x² - 12x + 9."
+    },
+    {
+      "id": "f_cubes",
+      "name": "Sum & Difference of Cubes",
+      "expressionTex": "a^3 \\pm b^3 = (a \\pm b)(a^2 \\mp ab + b^2)",
+      "plainText": "a^3 ± b^3 = (a ± b)(a^2 ∓ ab + b^2)",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "meaning": "Algebraic expressions"
+        }
+      ],
+      "example": "x³ - 8 = (x - 2)(x² + 2x + 4)."
+    },
+    {
+      "id": "f_log_laws",
+      "name": "Logarithm Product & Power Laws",
+      "expressionTex": "\\log_b(xy^k) = \\log_b x + k\\log_b y",
+      "plainText": "log_b(x * y^k) = log_b(x) + k*log_b(y)",
+      "variables": [
+        {
+          "symbol": "b",
+          "meaning": "Base b > 0, b ≠ 1"
+        }
+      ],
+      "example": "log₂(4×8) = 2 + 3 = 5."
+    },
+    {
+      "id": "f_change_base",
+      "name": "Logarithm Change of Base",
+      "expressionTex": "\\log_b a = \\frac{\\ln a}{\\ln b}",
+      "plainText": "log_b(a) = ln(a) / ln(b)",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "meaning": "Positive reals"
+        }
+      ],
+      "example": "log₈(64) = ln(64)/ln(8) = 2."
+    },
+    {
+      "id": "f_gp_inf",
+      "name": "Infinite Geometric Series",
+      "expressionTex": "\\sum_{k=0}^\\infty ar^k = \\frac{a}{1 - r} \\; (|r| < 1)",
+      "plainText": "S_inf = a / (1 - r) for |r| < 1",
+      "variables": [
+        {
+          "symbol": "r",
+          "meaning": "Common ratio"
+        }
+      ],
+      "example": "1 + 1/2 + 1/4 + ... = 2."
     }
   ]
 }

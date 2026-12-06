@@ -1,33 +1,35 @@
 {
   "id": "kids_shape_city",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "kids",
   "category": "shapes",
   "worldName": "Shape City",
   "ageBand": "4-12",
-  "title": "Shape City: Shapes, Area, Perimeter & Early Algebra",
-  "summary": "Explore 2D shapes, angles, perimeter, area, and simple missing-variable puzzles.",
+  "title": "Shape City: Geometry, Area, Perimeter & Logic",
+  "summary": "Discover 2D shapes, 3D solids, perimeter, area, early algebra puzzles, and logical reasoning.",
   "lessons": [
     {
       "id": "sc_l1",
       "level": 1,
-      "title": "Shapes, Sides & Perimeter",
-      "subject": "Geometry",
-      "estimatedMinutes": 7,
+      "title": "Shapes, Sides, Corners & Sorting",
+      "subject": "Basic Geometry",
+      "estimatedMinutes": 6,
       "learningObjectives": [
-        "Classify triangles, squares, rectangles, and hexagons by sides",
-        "Compute perimeter and area of rectangles"
+        "Identify triangles, squares, rectangles, circles, pentagons, and hexagons",
+        "Count sides and vertices (corners)"
       ],
       "sections": [
         {
-          "title": "Perimeter vs Area",
-          "explanation": "Perimeter is the distance around the outside of a shape (add all side lengths). Area is the space covered inside (for a rectangle, length × width).",
-          "formulaTex": "P = 2(l + w), \\quad A = l \\times w",
+          "title": "Knowing 2D Shapes",
+          "explanation": "Polygons have straight sides and corners: Triangle (3), Quadrilateral/Square/Rectangle (4), Pentagon (5), Hexagon (6).",
           "solvedExamples": [
             {
-              "problem": "Find the perimeter and area of a 6 cm by 4 cm rectangle.",
-              "steps": ["Perimeter = 6 + 4 + 6 + 4 = 20 cm", "Area = 6 × 4 = 24 cm²"],
-              "answer": "Perimeter 20 cm, Area 24 cm²"
+              "problem": "Which polygon has 5 sides?",
+              "steps": [
+                "Penta means 5.",
+                "A 5-sided polygon is a pentagon."
+              ],
+              "answer": "Pentagon"
             }
           ]
         }
@@ -38,36 +40,426 @@
           "prompt": "How many sides does a hexagon have?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["5", "6", "7", "8"],
-          "correctIndex": 1,
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "correctIndex": 2,
           "correctAnswer": "6",
-          "explanation": "The prefix 'hex-' means 6, so a hexagon has 6 sides and 6 vertices.",
-          "objective": "Identify polygon properties",
-          "points": 10
+          "explanation": "A hexagon has 6 straight sides and 6 vertices.",
+          "points": 10,
+          "objective": "Polygon properties"
         },
         {
           "id": "sc_l1_q2",
-          "prompt": "What is the perimeter of a square whose side length is 7 cm?",
+          "prompt": "Which shape has NO corners and NO straight sides?",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["14 cm", "21 cm", "28 cm", "49 cm"],
-          "correctIndex": 2,
-          "correctAnswer": "28 cm",
-          "explanation": "A square has 4 equal sides, so perimeter = 4 × 7 cm = 28 cm.",
-          "objective": "Calculate perimeter of a square",
-          "points": 15
+          "difficulty": "easy",
+          "options": [
+            "Triangle",
+            "Circle",
+            "Square",
+            "Pentagon"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "Circle",
+          "explanation": "A circle is completely round with 0 straight sides.",
+          "points": 10,
+          "objective": "Identify 2D shapes"
         },
         {
           "id": "sc_l1_q3",
-          "prompt": "If x + 9 = 17, what is the value of x?",
+          "prompt": "How many corners (vertices) does a triangle have?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "6"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "3",
+          "explanation": "Tri means 3 — a triangle has 3 sides and 3 corners.",
+          "points": 10,
+          "objective": "Triangle basics"
+        },
+        {
+          "id": "sc_l1_q4",
+          "prompt": "What makes a SQUARE special compared to any rectangle?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "All 4 sides have equal length",
+            "It has 3 sides",
+            "It has curved sides",
+            "Only 2 right angles"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "All 4 sides have equal length",
+          "explanation": "A square is a rectangle whose 4 sides are all equal.",
+          "points": 10,
+          "objective": "Compare square & rectangle"
+        },
+        {
+          "id": "sc_l1_q5",
+          "prompt": "An octagon (like a STOP sign) has how many sides?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "8",
+          "explanation": "Octa means 8, so an octagon has 8 sides.",
+          "points": 10,
+          "objective": "Polygon names"
+        }
+      ]
+    },
+    {
+      "id": "sc_l2",
+      "level": 2,
+      "title": "Angles, Symmetry & 3D Solids",
+      "subject": "Geometry",
+      "estimatedMinutes": 7,
+      "learningObjectives": [
+        "Identify right angles and lines of symmetry",
+        "Recognize cubes, spheres, cylinders, and cones"
+      ],
+      "sections": [
+        {
+          "title": "Right Angles & 3D Shapes",
+          "explanation": "A right angle looks like the corner of a book (90°). 3D shapes have faces, edges, and vertices—like a cube with 6 flat square faces.",
+          "solvedExamples": [
+            {
+              "problem": "How many faces does a cube have?",
+              "steps": [
+                "Top, bottom, front, back, left, right = 6 square faces."
+              ],
+              "answer": "6"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sc_l2_q1",
+          "prompt": "How many square faces does a cube have?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "12"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "6",
+          "explanation": "A cube has 6 equal square faces.",
+          "points": 10,
+          "objective": "3D solid properties"
+        },
+        {
+          "id": "sc_l2_q2",
+          "prompt": "How many degrees are in a right angle?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "45°",
+            "90°",
+            "180°",
+            "360°"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "90°",
+          "explanation": "A right angle measures exactly 90°.",
+          "points": 10,
+          "objective": "Right angles"
+        },
+        {
+          "id": "sc_l2_q3",
+          "prompt": "Which 3D solid rolls smoothly in ALL directions like a soccer ball?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "Cube",
+            "Pyramid",
+            "Sphere",
+            "Prism"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Sphere",
+          "explanation": "A sphere is round in every direction.",
+          "points": 10,
+          "objective": "3D shapes"
+        },
+        {
+          "id": "sc_l2_q4",
+          "prompt": "How many lines of symmetry does a square have?",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["6", "7", "8", "9"],
+          "options": [
+            "1",
+            "2",
+            "4",
+            "8"
+          ],
           "correctIndex": 2,
-          "correctAnswer": "8",
-          "explanation": "Subtract 9 from both sides: x = 17 - 9 = 8.",
-          "objective": "Solve basic one-step equations",
-          "points": 15
+          "correctAnswer": "4",
+          "explanation": "Vertical, horizontal, and 2 diagonal folds make 4 lines of symmetry.",
+          "points": 15,
+          "objective": "Symmetry"
+        },
+        {
+          "id": "sc_l2_q5",
+          "prompt": "Which angle measure is ACUTE (smaller than a right angle)?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "60°",
+            "90°",
+            "120°",
+            "180°"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "60°",
+          "explanation": "Acute angles measure less than 90°, so 60° is acute.",
+          "points": 15,
+          "objective": "Angle types"
+        }
+      ]
+    },
+    {
+      "id": "sc_l3",
+      "level": 3,
+      "title": "Perimeter & Area of Rectangles & Squares",
+      "subject": "Area & Perimeter",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Calculate perimeter by adding all boundary sides",
+        "Calculate rectangle/square area using length × width"
+      ],
+      "sections": [
+        {
+          "title": "Boundary vs. Inside Space",
+          "explanation": "Perimeter walks all the way around the outside edge; Area measures square tiles needed to cover the inside.",
+          "formulaTex": "P = 2(l + w), \\quad A = l \\times w",
+          "solvedExamples": [
+            {
+              "problem": "Find perimeter and area of a 7 cm × 3 cm rectangle.",
+              "steps": [
+                "P = 2 × (7 + 3) = 20 cm",
+                "A = 7 × 3 = 21 cm²"
+              ],
+              "answer": "P = 20 cm, A = 21 cm²"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sc_l3_q1",
+          "prompt": "Find the PERIMETER of a square with side length 6 cm.",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "12 cm",
+            "24 cm",
+            "36 cm",
+            "18 cm"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "24 cm",
+          "explanation": "All 4 sides equal 6 cm: 4 × 6 = 24 cm.",
+          "points": 10,
+          "objective": "Square perimeter"
+        },
+        {
+          "id": "sc_l3_q2",
+          "prompt": "Find the AREA of a rectangle 8 cm long and 5 cm wide.",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "13 cm²",
+            "26 cm²",
+            "40 cm²",
+            "45 cm²"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "40 cm²",
+          "explanation": "Area = 8 × 5 = 40 cm².",
+          "points": 15,
+          "objective": "Rectangle area"
+        },
+        {
+          "id": "sc_l3_q3",
+          "prompt": "A garden is 9 m long and 4 m wide. What fence length (perimeter) goes around it?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "13 m",
+            "26 m",
+            "36 m",
+            "18 m"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "26 m",
+          "explanation": "Perimeter = 2 × (9 + 4) = 26 m.",
+          "points": 15,
+          "objective": "Rectangle perimeter"
+        },
+        {
+          "id": "sc_l3_q4",
+          "prompt": "A square has an area of 49 cm². What is one side length?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "6 cm",
+            "7 cm",
+            "8 cm",
+            "12 cm"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "7 cm",
+          "explanation": "7 × 7 = 49, so each side is 7 cm.",
+          "points": 20,
+          "objective": "Reverse area"
+        },
+        {
+          "id": "sc_l3_q5",
+          "prompt": "Find the AREA of a triangle with base 10 cm and height 6 cm.",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "16 cm²",
+            "30 cm²",
+            "60 cm²",
+            "20 cm²"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "30 cm²",
+          "explanation": "Area = ½ × base × height = ½ × 10 × 6 = 30 cm².",
+          "points": 20,
+          "objective": "Triangle area"
+        }
+      ]
+    },
+    {
+      "id": "sc_l4",
+      "level": 4,
+      "title": "Early Algebra & Logical Reasoning",
+      "subject": "Basic Algebra",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Solve one-step missing-letter equations like x + 7 = 15",
+        "Apply deductive reasoning to balance scales and clues"
+      ],
+      "sections": [
+        {
+          "title": "Letters as Mystery Numbers",
+          "explanation": "A letter like x stands for an unknown number. Keep the equation balanced using the opposite operation.",
+          "solvedExamples": [
+            {
+              "problem": "Solve 3 × n = 27",
+              "steps": [
+                "Divide both sides by 3: n = 27 ÷ 3 = 9."
+              ],
+              "answer": "n = 9"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "sc_l4_q1",
+          "prompt": "Solve for x: x + 9 = 21",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "10",
+            "11",
+            "12",
+            "30"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "12",
+          "explanation": "Subtract 9 from 21: x = 12.",
+          "points": 15,
+          "objective": "One-step algebra"
+        },
+        {
+          "id": "sc_l4_q2",
+          "prompt": "Solve for n: 4 × n = 36",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "32"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "9",
+          "explanation": "36 ÷ 4 = 9.",
+          "points": 15,
+          "objective": "Multiplication algebra"
+        },
+        {
+          "id": "sc_l4_q3",
+          "prompt": "If ★ + ★ = 14 and ★ + ▲ = 19, what is ▲?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "5",
+            "7",
+            "12",
+            "14"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "12",
+          "explanation": "★ = 7, so 7 + ▲ = 19 → ▲ = 12.",
+          "points": 20,
+          "objective": "Symbol substitution"
+        },
+        {
+          "id": "sc_l4_q4",
+          "prompt": "Lily is taller than Tom. Sam is shorter than Tom. Who is the TALLEST?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "Tom",
+            "Sam",
+            "Lily",
+            "All same height"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "Lily",
+          "explanation": "Sam < Tom < Lily, so Lily is tallest.",
+          "points": 15,
+          "objective": "Ordering logic"
+        },
+        {
+          "id": "sc_l4_q5",
+          "prompt": "Solve for y: 2y + 3 = 13",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5",
+          "explanation": "Subtract 3 → 2y = 10 → y = 5.",
+          "points": 20,
+          "objective": "Two-step algebra"
         }
       ]
     }

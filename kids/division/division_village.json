@@ -1,31 +1,34 @@
 {
   "id": "kids_division_village",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "kids",
   "category": "division",
   "worldName": "Division Village",
   "ageBand": "8-9",
-  "title": "Division Village: Equal Sharing & Inverse Facts",
-  "summary": "Understand division as fair sharing and grouping, connect division to multiplication, and handle remainders.",
+  "title": "Division Village: Fair Sharing, Remainders & Word Problems",
+  "summary": "Learn division through fair sharing, fact families, remainders, and multi-step sharing problems.",
   "lessons": [
     {
       "id": "dv_l1",
       "level": 1,
-      "title": "Equal Sharing Basics",
+      "title": "Equal Sharing Basics & Grouping",
       "subject": "Division",
       "estimatedMinutes": 7,
       "learningObjectives": [
-        "Divide objects into equal groups and verify using multiplication"
+        "Share objects equally into groups",
+        "Understand ÷ as the fair-sharing symbol"
       ],
       "sections": [
         {
-          "title": "Division Undoes Multiplication",
-          "explanation": "To solve 24 ÷ 6, ask: 6 times what number equals 24? Since 6 × 4 = 24, 24 ÷ 6 = 4.",
+          "title": "Fair Sharing & Inverse Multiplication",
+          "explanation": "Dividing splits a total into equal groups. To solve 24 ÷ 4, ask: 4 times what equals 24?",
           "solvedExamples": [
             {
-              "problem": "Share 20 stickers equally among 4 friends.",
-              "steps": ["Ask: 4 × ? = 20", "4 × 5 = 20, so each friend gets 5 stickers."],
-              "answer": "5"
+              "problem": "Share 24 apples equally among 4 baskets.",
+              "steps": [
+                "Since 4 × 6 = 24, 24 ÷ 4 = 6."
+              ],
+              "answer": "6 apples per basket"
             }
           ]
         }
@@ -33,39 +36,430 @@
       "practiceQuestions": [
         {
           "id": "dv_l1_q1",
-          "prompt": "What is 36 ÷ 6?",
+          "prompt": "What is 32 ÷ 4?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["5", "6", "7", "8"],
-          "correctIndex": 1,
-          "correctAnswer": "6",
-          "explanation": "Because 6 × 6 = 36, dividing 36 into 6 equal groups gives 6.",
-          "objective": "Use inverse multiplication facts",
-          "points": 10
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "8",
+          "explanation": "4 × 8 = 32, so 32 ÷ 4 = 8.",
+          "points": 10,
+          "objective": "Basic division"
         },
         {
           "id": "dv_l1_q2",
-          "prompt": "42 marbles are packed equally into 7 bags. How many marbles are in each bag?",
+          "prompt": "Share 45 stickers equally among 5 kids. How many per kid?",
           "type": "mcq",
-          "difficulty": "medium",
-          "options": ["5", "6", "7", "8"],
-          "correctIndex": 1,
-          "correctAnswer": "6",
-          "explanation": "7 × 6 = 42, so 42 ÷ 7 = 6 marbles per bag.",
-          "objective": "Solve equal-sharing word problems",
-          "points": 15
+          "difficulty": "easy",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "9",
+          "explanation": "45 ÷ 5 = 9 stickers each.",
+          "points": 10,
+          "objective": "Equal sharing"
         },
         {
           "id": "dv_l1_q3",
-          "prompt": "What is the remainder when 19 is divided by 4?",
+          "prompt": "What is 18 ÷ 3?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "6",
+          "explanation": "3 × 6 = 18, so 18 ÷ 3 = 6.",
+          "points": 10,
+          "objective": "Basic division"
+        },
+        {
+          "id": "dv_l1_q4",
+          "prompt": "28 students form teams of 7. How many teams?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4",
+          "explanation": "28 ÷ 7 = 4 teams.",
+          "points": 10,
+          "objective": "Equal grouping"
+        },
+        {
+          "id": "dv_l1_q5",
+          "prompt": "What is 50 ÷ 10?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "10"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5",
+          "explanation": "5 groups of 10 make 50.",
+          "points": 10,
+          "objective": "Divide by 10"
+        }
+      ]
+    },
+    {
+      "id": "dv_l2",
+      "level": 2,
+      "title": "Fact Families & Division Rules",
+      "subject": "Division",
+      "estimatedMinutes": 7,
+      "learningObjectives": [
+        "Build all four equations in a multiplication-division fact family",
+        "Apply dividing by 1 and dividing a number by itself"
+      ],
+      "sections": [
+        {
+          "title": "Fact Family Triangles",
+          "explanation": "Three numbers like 6, 7, 42 give four linked facts: 6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, and 42 ÷ 7 = 6.",
+          "solvedExamples": [
+            {
+              "problem": "Find 56 ÷ 8 using 8 × 7 = 56",
+              "steps": [
+                "Because 8 × 7 = 56, 56 ÷ 8 = 7."
+              ],
+              "answer": "7"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "dv_l2_q1",
+          "prompt": "Since 6 × 9 = 54, what is 54 ÷ 6?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "9",
+          "explanation": "54 ÷ 6 = 9 completes the fact family.",
+          "points": 10,
+          "objective": "Fact families"
+        },
+        {
+          "id": "dv_l2_q2",
+          "prompt": "What is 19 ÷ 1?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0",
+            "1",
+            "18",
+            "19"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "19",
+          "explanation": "Any number divided by 1 equals itself: 19.",
+          "points": 10,
+          "objective": "Divide by 1 rule"
+        },
+        {
+          "id": "dv_l2_q3",
+          "prompt": "What is 14 ÷ 14?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0",
+            "1",
+            "7",
+            "14"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1",
+          "explanation": "Any non-zero number divided by itself equals 1.",
+          "points": 10,
+          "objective": "Self division"
+        },
+        {
+          "id": "dv_l2_q4",
+          "prompt": "Find 63 ÷ 7:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "9",
+          "explanation": "7 × 9 = 63, so 63 ÷ 7 = 9.",
+          "points": 15,
+          "objective": "Times table division"
+        },
+        {
+          "id": "dv_l2_q5",
+          "prompt": "What missing number makes ___ ÷ 8 = 6?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "14",
+            "42",
+            "48",
+            "54"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "48",
+          "explanation": "6 × 8 = 48.",
+          "points": 15,
+          "objective": "Inverse missing dividend"
+        }
+      ]
+    },
+    {
+      "id": "dv_l3",
+      "level": 3,
+      "title": "Division with Remainders",
+      "subject": "Division",
+      "estimatedMinutes": 8,
+      "learningObjectives": [
+        "Find quotient and remainder when sharing is not exact",
+        "Check answers using Quotient × Divisor + Remainder"
+      ],
+      "sections": [
+        {
+          "title": "Leftover Remainders",
+          "explanation": "If 17 cookies are shared among 5 kids, each gets 3 cookies (5 × 3 = 15) and 2 cookies are left over: 3 Remainder 2.",
+          "solvedExamples": [
+            {
+              "problem": "23 ÷ 4",
+              "steps": [
+                "Largest multiple of 4 ≤ 23 is 4 × 5 = 20.",
+                "Remainder = 23 - 20 = 3."
+              ],
+              "answer": "5 R 3"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "dv_l3_q1",
+          "prompt": "What is 19 ÷ 4?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "4 R 2",
+            "4 R 3",
+            "5 R 1",
+            "3 R 7"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4 R 3",
+          "explanation": "4 × 4 = 16, remainder 19 - 16 = 3 → 4 R 3.",
+          "points": 15,
+          "objective": "Remainders"
+        },
+        {
+          "id": "dv_l3_q2",
+          "prompt": "Share 26 marbles equally into 6 bags. How many left over?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "2",
+          "explanation": "6 × 4 = 24, leaving 26 - 24 = 2 leftover marbles.",
+          "points": 15,
+          "objective": "Interpret remainder"
+        },
+        {
+          "id": "dv_l3_q3",
+          "prompt": "Find 38 ÷ 5:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "7 R 2",
+            "7 R 3",
+            "8 R 2",
+            "6 R 8"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "7 R 3",
+          "explanation": "5 × 7 = 35, remainder 38 - 35 = 3 → 7 R 3.",
+          "points": 15,
+          "objective": "Remainders"
+        },
+        {
+          "id": "dv_l3_q4",
+          "prompt": "Which number has NO remainder when divided by 3?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "14",
+            "17",
+            "21",
+            "25"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "21",
+          "explanation": "3 × 7 = 21 with remainder 0.",
+          "points": 15,
+          "objective": "Exact divisibility"
+        },
+        {
+          "id": "dv_l3_q5",
+          "prompt": "When dividing by 6, what is the LARGEST possible remainder?",
           "type": "mcq",
           "difficulty": "hard",
-          "options": ["1", "2", "3", "0"],
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5",
+          "explanation": "A remainder must always be less than the divisor (6), so at most 5.",
+          "points": 20,
+          "objective": "Remainder bounds"
+        }
+      ]
+    },
+    {
+      "id": "dv_l4",
+      "level": 4,
+      "title": "Two-Digit Division & Sharing Word Problems",
+      "subject": "Word Problems",
+      "estimatedMinutes": 9,
+      "learningObjectives": [
+        "Divide two-digit numbers cleanly by breaking into tens and ones",
+        "Decide when to round up remainders in word problems"
+      ],
+      "sections": [
+        {
+          "title": "Splitting Larger Numbers",
+          "explanation": "Break 84 ÷ 4 into (80 ÷ 4) + (4 ÷ 4) = 20 + 1 = 21.",
+          "solvedExamples": [
+            {
+              "problem": "96 ÷ 3",
+              "steps": [
+                "90 ÷ 3 = 30",
+                "6 ÷ 3 = 2",
+                "Total = 32."
+              ],
+              "answer": "32"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "dv_l4_q1",
+          "prompt": "Compute 84 ÷ 4:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "19",
+            "21",
+            "22",
+            "24"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "21",
+          "explanation": "80 ÷ 4 = 20 and 4 ÷ 4 = 1 → 21.",
+          "points": 15,
+          "objective": "Two-digit division"
+        },
+        {
+          "id": "dv_l4_q2",
+          "prompt": "Calculate 75 ÷ 5:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "13",
+            "14",
+            "15",
+            "16"
+          ],
           "correctIndex": 2,
-          "correctAnswer": "3",
-          "explanation": "4 × 4 = 16, and 19 - 16 = 3 left over (remainder 3).",
-          "objective": "Find remainders in division",
-          "points": 20
+          "correctAnswer": "15",
+          "explanation": "50 ÷ 5 = 10 and 25 ÷ 5 = 5 → 15.",
+          "points": 15,
+          "objective": "Two-digit division"
+        },
+        {
+          "id": "dv_l4_q3",
+          "prompt": "A van holds 6 kids. How many vans are needed to carry ALL 26 kids?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "4 vans",
+            "5 vans",
+            "6 vans",
+            "3 vans"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "5 vans",
+          "explanation": "26 ÷ 6 = 4 R 2; 4 vans hold 24, so a 5th van is needed for the last 2 kids.",
+          "points": 20,
+          "objective": "Round up remainder"
+        },
+        {
+          "id": "dv_l4_q4",
+          "prompt": "Find 96 ÷ 8:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "11",
+            "12",
+            "13",
+            "14"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "12",
+          "explanation": "8 × 12 = 96.",
+          "points": 15,
+          "objective": "Two-digit division"
+        },
+        {
+          "id": "dv_l4_q5",
+          "prompt": "An author types 120 words in 4 minutes. What is her typing rate per minute?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "25 words/min",
+            "30 words/min",
+            "35 words/min",
+            "40 words/min"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "30 words/min",
+          "explanation": "120 ÷ 4 = 30 words per minute.",
+          "points": 15,
+          "objective": "Unit rate division"
         }
       ]
     }

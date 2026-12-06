@@ -1,30 +1,32 @@
 {
   "id": "students_geometry",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "students",
   "category": "geometry",
-  "title": "Geometry, Mensuration & Coordinate Geometry",
-  "summary": "Triangles, circle theorems, surface areas and volumes, distance formula, midpoint, and line slope.",
+  "title": "Geometry, Circles, Mensuration & Coordinate Plane",
+  "summary": "Master triangle theorems, circle properties, 3D mensuration surface areas/volumes, and Cartesian coordinate formulas.",
   "lessons": [
     {
       "id": "st_geo_l1",
       "level": 1,
-      "title": "Triangles, Pythagoras & Mensuration",
-      "subject": "Geometry & Mensuration",
-      "estimatedMinutes": 12,
+      "title": "Triangles, Congruence, Similarity & Pythagoras",
+      "subject": "Geometry",
+      "estimatedMinutes": 11,
       "learningObjectives": [
-        "Apply Pythagorean theorem and triangle angle-sum",
-        "Calculate area, circumference, and cylinder volume"
+        "Apply Pythagorean theorem and similarity scale ratios",
+        "Compute polygon interior and exterior angles"
       ],
       "sections": [
         {
-          "title": "Right Triangles & 3D Mensuration",
-          "explanation": "In a right triangle with legs a, b and hypotenuse c, a² + b² = c². For a cylinder of radius r and height h, volume is πr²h.",
-          "formulaTex": "a^2 + b^2 = c^2, \\quad V_{\\text{cyl}} = \\pi r^2 h",
+          "title": "Pythagorean & Polygon Theorems",
+          "explanation": "In a right triangle, a² + b² = c². In an n-sided convex polygon, interior angles sum to (n - 2) × 180° and exterior angles always sum to 360°.",
+          "formulaTex": "a^2 + b^2 = c^2, \\quad \\Sigma\\text{int} = (n - 2)\\cdot 180^\\circ",
           "solvedExamples": [
             {
-              "problem": "Find the hypotenuse of a right triangle with legs 5 cm and 12 cm.",
-              "steps": ["c² = 5² + 12² = 25 + 144 = 169", "c = √169 = 13 cm"],
+              "problem": "Right triangle legs are 5 cm and 12 cm. Find hypotenuse.",
+              "steps": [
+                "c = √(5² + 12²) = √169 = 13 cm."
+              ],
               "answer": "13 cm"
             }
           ]
@@ -32,28 +34,89 @@
       ],
       "practiceQuestions": [
         {
-          "id": "st_geo_q1",
-          "prompt": "A right triangle has legs 6 cm and 8 cm. What is the hypotenuse?",
+          "id": "geo_l1_q1",
+          "prompt": "A right triangle has legs 5 cm and 12 cm. Hypotenuse?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["9 cm", "10 cm", "12 cm", "14 cm"],
-          "correctIndex": 1,
-          "correctAnswer": "10 cm",
-          "explanation": "6² + 8² = 36 + 64 = 100, and √100 = 10 cm.",
-          "objective": "Apply Pythagorean theorem",
-          "points": 15
+          "options": [
+            "13 cm",
+            "15 cm",
+            "17 cm",
+            "14 cm"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "13 cm",
+          "explanation": "√(25 + 144) = √169 = 13 cm.",
+          "points": 10,
+          "objective": "Pythagoras"
         },
         {
-          "id": "st_geo_q2",
-          "prompt": "Two angles of a triangle are 48° and 67°. What is the third angle?",
+          "id": "geo_l1_q2",
+          "prompt": "What is the sum of interior angles of a regular hexagon (n = 6)?",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["55°", "65°", "75°", "85°"],
-          "correctIndex": 1,
-          "correctAnswer": "65°",
-          "explanation": "Triangle interior angles sum to 180°: 180° - (48° + 67°) = 180° - 115° = 65°.",
-          "objective": "Triangle angle sum theorem",
-          "points": 15
+          "options": [
+            "360°",
+            "540°",
+            "720°",
+            "900°"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "720°",
+          "explanation": "(6 - 2) × 180° = 720°.",
+          "points": 10,
+          "objective": "Polygon angle sum"
+        },
+        {
+          "id": "geo_l1_q3",
+          "prompt": "Two similar triangles have sides in ratio 2 : 3. What is the ratio of their AREAS?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2 : 3",
+            "4 : 6",
+            "4 : 9",
+            "8 : 27"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "4 : 9",
+          "explanation": "Area scales as the square of the side ratio: 2² : 3² = 4 : 9.",
+          "points": 15,
+          "objective": "Similar triangle area ratio"
+        },
+        {
+          "id": "geo_l1_q4",
+          "prompt": "One exterior angle of a regular polygon is 40°. How many sides?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "6",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "9",
+          "explanation": "360° ÷ 40° = 9 sides.",
+          "points": 15,
+          "objective": "Exterior angles"
+        },
+        {
+          "id": "geo_l1_q5",
+          "prompt": "Triangle angles are x, 2x, and 3x. Find the largest angle.",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "60°",
+            "75°",
+            "90°",
+            "120°"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "90°",
+          "explanation": "6x = 180° → x = 30°, largest = 3x = 90°.",
+          "points": 10,
+          "objective": "Triangle angles"
         }
       ]
     },
@@ -62,48 +125,341 @@
       "level": 2,
       "title": "Coordinate Geometry: Distance, Midpoint & Slope",
       "subject": "Coordinate Geometry",
-      "estimatedMinutes": 10,
+      "estimatedMinutes": 11,
       "learningObjectives": [
-        "Compute Euclidean distance, midpoint, and slope between two points"
+        "Calculate Euclidean distance, midpoint, and section points",
+        "Identify parallel and perpendicular line slopes"
       ],
       "sections": [
         {
-          "title": "Cartesian Plane Formulas",
-          "explanation": "Given points A(x₁, y₁) and B(x₂, y₂), the distance derives from Pythagoras, the midpoint averages coordinates, and the slope measures vertical rise over horizontal run.",
+          "title": "Cartesian Formulas",
+          "explanation": "Distance uses Pythagoras on Δx and Δy. Perpendicular lines satisfy m₁·m₂ = -1.",
           "formulaTex": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}, \\quad m = \\frac{y_2-y_1}{x_2-x_1}",
           "solvedExamples": [
             {
-              "problem": "Find the slope through (1, 2) and (4, 11).",
-              "steps": ["m = (11 - 2) / (4 - 1) = 9 / 3 = 3"],
-              "answer": "3"
+              "problem": "Distance between (1, 2) and (7, 10)",
+              "steps": [
+                "Δx = 6, Δy = 8.",
+                "d = √(36 + 64) = 10."
+              ],
+              "answer": "10"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "st_geo_q3",
-          "prompt": "What is the distance between points (1, 2) and (4, 6)?",
-          "type": "mcq",
-          "difficulty": "medium",
-          "options": ["4", "5", "6", "7"],
-          "correctIndex": 1,
-          "correctAnswer": "5",
-          "explanation": "d = √((4-1)² + (6-2)²) = √(3² + 4²) = √25 = 5.",
-          "objective": "Use coordinate distance formula",
-          "points": 15
-        },
-        {
-          "id": "st_geo_q4",
-          "prompt": "Find the midpoint of segment joining (-2, 5) and (6, 1).",
+          "id": "geo_l2_q1",
+          "prompt": "Distance between A(1, 2) and B(7, 10):",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["(2, 3)", "(4, 3)", "(2, 2)", "(4, 6)"],
+          "options": [
+            "8",
+            "9",
+            "10",
+            "14"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "10",
+          "explanation": "√(6² + 8²) = √100 = 10.",
+          "points": 10,
+          "objective": "Distance formula"
+        },
+        {
+          "id": "geo_l2_q2",
+          "prompt": "Midpoint of (-4, 6) and (8, -2):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "(2, 2)",
+            "(4, 4)",
+            "(6, 4)",
+            "(2, -2)"
+          ],
           "correctIndex": 0,
-          "correctAnswer": "(2, 3)",
-          "explanation": "Midpoint = ((-2 + 6)/2, (5 + 1)/2) = (4/2, 6/2) = (2, 3).",
-          "objective": "Calculate midpoint of a segment",
-          "points": 15
+          "correctAnswer": "(2, 2)",
+          "explanation": "((-4+8)/2, (6-2)/2) = (2, 2).",
+          "points": 10,
+          "objective": "Midpoint formula"
+        },
+        {
+          "id": "geo_l2_q3",
+          "prompt": "Slope of a line perpendicular to y = 2x - 5:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2",
+            "-2",
+            "1/2",
+            "-1/2"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "-1/2",
+          "explanation": "m₂ = -1/m₁ = -1/2.",
+          "points": 15,
+          "objective": "Perpendicular slope"
+        },
+        {
+          "id": "geo_l2_q4",
+          "prompt": "Find the x-intercept of 3x - 4y = 24:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "6",
+            "8",
+            "-6",
+            "24"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "8",
+          "explanation": "Set y = 0 → 3x = 24 → x = 8.",
+          "points": 10,
+          "objective": "Line intercepts"
+        },
+        {
+          "id": "geo_l2_q5",
+          "prompt": "Points (1, 1), (3, 5), and (5, k) are collinear. Find k:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "9",
+          "explanation": "Slope (5-1)/(3-1) = 2, so (k-5)/(5-3) = 2 → k = 9.",
+          "points": 20,
+          "objective": "Collinearity"
+        }
+      ]
+    },
+    {
+      "id": "st_geo_l3",
+      "level": 3,
+      "title": "Circle Theorems: Chords, Tangents & Cyclic Quads",
+      "subject": "Geometry",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Apply tangent-radius perpendicularity and Thales' semicircle theorem",
+        "Compute sector areas and arc lengths"
+      ],
+      "sections": [
+        {
+          "title": "Angle & Tangent Theorems",
+          "explanation": "A tangent is perpendicular to the radius at contact. The angle subtended at the center is twice the angle at the circumference.",
+          "formulaTex": "L_{\\text{arc}} = \\frac{\\theta}{360^\\circ}(2\\pi r)",
+          "solvedExamples": [
+            {
+              "problem": "From point P 13 cm from circle center (radius 5 cm), find tangent length.",
+              "steps": [
+                "Right triangle gives t = √(13² - 5²) = 12 cm."
+              ],
+              "answer": "12 cm"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "geo_l3_q1",
+          "prompt": "Angle inscribed in a semicircle always measures:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "45°",
+            "60°",
+            "90°",
+            "180°"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "90°",
+          "explanation": "By Thales' theorem, any angle in a semicircle is 90°.",
+          "points": 10,
+          "objective": "Semicircle theorem"
+        },
+        {
+          "id": "geo_l3_q2",
+          "prompt": "A point P is 13 cm from circle center O. Radius is 5 cm. Tangent length from P?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "8 cm",
+            "10 cm",
+            "12 cm",
+            "14 cm"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "12 cm",
+          "explanation": "√(13² - 5²) = 12 cm.",
+          "points": 15,
+          "objective": "Tangent Pythagoras"
+        },
+        {
+          "id": "geo_l3_q3",
+          "prompt": "In a cyclic quadrilateral, one angle is 112°. Opposite angle?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "68°",
+            "78°",
+            "88°",
+            "112°"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "68°",
+          "explanation": "Opposite angles of a cyclic quadrilateral sum to 180° → 180 - 112 = 68°.",
+          "points": 15,
+          "objective": "Cyclic quadrilateral"
+        },
+        {
+          "id": "geo_l3_q4",
+          "prompt": "An arc subtends 70° at center of circle. Inscribed angle at circumference?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "35°",
+            "70°",
+            "110°",
+            "140°"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "35°",
+          "explanation": "Inscribed angle is half central angle: 70° ÷ 2 = 35°.",
+          "points": 15,
+          "objective": "Central vs inscribed angle"
+        },
+        {
+          "id": "geo_l3_q5",
+          "prompt": "Area of a 90° sector of radius 4 cm (in terms of π):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2π cm²",
+            "4π cm²",
+            "8π cm²",
+            "16π cm²"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4π cm²",
+          "explanation": "(90/360) × π(4²) = ¼ × 16π = 4π cm².",
+          "points": 15,
+          "objective": "Sector area"
+        }
+      ]
+    },
+    {
+      "id": "st_geo_l4",
+      "level": 4,
+      "title": "Mensuration: Surface Area & Volume of Solids",
+      "subject": "Mensuration",
+      "estimatedMinutes": 12,
+      "learningObjectives": [
+        "Calculate volume and surface area of cubes, cylinders, cones, and spheres",
+        "Relate cone volume to cylinder volume"
+      ],
+      "sections": [
+        {
+          "title": "3D Solid Formulas",
+          "explanation": "Prisms and cylinders obey V = Base Area × h. Cones and pyramids obey V = ⅓ × Base Area × h.",
+          "formulaTex": "V_{\\text{cyl}} = \\pi r^2 h, \\quad V_{\\text{cone}} = \\frac{1}{3}\\pi r^2 h, \\quad V_{\\text{sphere}} = \\frac{4}{3}\\pi r^3",
+          "solvedExamples": [
+            {
+              "problem": "Cone has r = 6 cm, h = 7 cm (π ≈ 22/7). Find volume.",
+              "steps": [
+                "V = (1/3)(22/7)(36)(7) = 22 × 12 = 264 cm³."
+              ],
+              "answer": "264 cm³"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "geo_l4_q1",
+          "prompt": "Total surface area of a cube with edge length 5 cm:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "25 cm²",
+            "100 cm²",
+            "125 cm²",
+            "150 cm²"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "150 cm²",
+          "explanation": "6 faces × 5² = 150 cm².",
+          "points": 10,
+          "objective": "Cube TSA"
+        },
+        {
+          "id": "geo_l4_q2",
+          "prompt": "Volume of a cylinder with radius 3 cm and height 10 cm:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "30π cm³",
+            "60π cm³",
+            "90π cm³",
+            "300π cm³"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "90π cm³",
+          "explanation": "V = πr²h = π(9)(10) = 90π cm³.",
+          "points": 15,
+          "objective": "Cylinder volume"
+        },
+        {
+          "id": "geo_l4_q3",
+          "prompt": "Volume of a cone with radius 6 cm and height 7 cm (use π = 22/7):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "132 cm³",
+            "264 cm³",
+            "528 cm³",
+            "792 cm³"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "264 cm³",
+          "explanation": "V = ⅓ × (22/7) × 36 × 7 = 264 cm³.",
+          "points": 15,
+          "objective": "Cone volume"
+        },
+        {
+          "id": "geo_l4_q4",
+          "prompt": "Surface area of a sphere of radius 3 cm:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "12π cm²",
+            "24π cm²",
+            "36π cm²",
+            "108π cm²"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "36π cm²",
+          "explanation": "SA = 4πr² = 4π(9) = 36π cm².",
+          "points": 15,
+          "objective": "Sphere surface area"
+        },
+        {
+          "id": "geo_l4_q5",
+          "prompt": "If every edge of a cube is DOUBLED, its volume multiplies by:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "8",
+          "explanation": "(2s)³ = 8s³, so volume becomes 8 times larger.",
+          "points": 20,
+          "objective": "Scaling 3D volume"
         }
       ]
     }

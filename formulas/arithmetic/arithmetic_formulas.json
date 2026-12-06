@@ -1,32 +1,128 @@
 {
   "id": "formulas_arithmetic",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "category": "arithmetic",
   "title": "Arithmetic & Financial Formulas",
   "formulas": [
     {
-      "id": "f_pct_change",
-      "name": "Percentage Change",
-      "expressionTex": "\\text{\\% Change} = \\frac{\\text{New} - \\text{Old}}{\\text{Old}} \\times 100\\%",
-      "plainText": "% Change = ((New - Old) / Old) × 100%",
+      "id": "f_si",
+      "name": "Simple Interest",
+      "expressionTex": "I = P \\cdot r \\cdot t",
+      "plainText": "I = P * r * t",
       "variables": [
-        { "symbol": "Old", "meaning": "Initial baseline value (non-zero)" },
-        { "symbol": "New", "meaning": "Final observed value" }
+        {
+          "symbol": "P",
+          "meaning": "Principal"
+        },
+        {
+          "symbol": "r",
+          "meaning": "Annual decimal rate"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Years"
+        }
       ],
-      "example": "From 80 to 100: ((100 - 80)/80) × 100% = +25%"
+      "example": "1000 at 5% for 3 yrs gives I = 150."
     },
     {
-      "id": "f_compound_interest",
+      "id": "f_ci",
       "name": "Compound Interest",
       "expressionTex": "A = P\\left(1 + \\frac{r}{n}\\right)^{nt}",
       "plainText": "A = P * (1 + r/n)^(n*t)",
       "variables": [
-        { "symbol": "P", "meaning": "Principal amount" },
-        { "symbol": "r", "meaning": "Annual nominal rate (decimal)" },
-        { "symbol": "n", "meaning": "Compounding periods per year" },
-        { "symbol": "t", "meaning": "Time in years" }
+        {
+          "symbol": "n",
+          "meaning": "Compounds per year"
+        }
       ],
-      "example": "P = 1000, r = 0.05, n = 1, t = 2 → A = 1102.50"
+      "example": "1000 at 10% annually for 2 yrs = 1210."
+    },
+    {
+      "id": "f_pct_change",
+      "name": "Percentage Change",
+      "expressionTex": "\\Delta\\% = \\frac{\\text{New} - \\text{Old}}{\\text{Old}} \\times 100",
+      "plainText": "% Change = ((New - Old) / Old) * 100",
+      "variables": [
+        {
+          "symbol": "Old",
+          "meaning": "Original baseline"
+        }
+      ],
+      "example": "50 → 65 is +30%."
+    },
+    {
+      "id": "f_profit",
+      "name": "Profit Margin %",
+      "expressionTex": "\\text{Profit\\%} = \\frac{SP - CP}{CP} \\times 100",
+      "plainText": "Profit % = ((SP - CP) / CP) * 100",
+      "variables": [
+        {
+          "symbol": "CP",
+          "meaning": "Cost Price"
+        },
+        {
+          "symbol": "SP",
+          "meaning": "Selling Price"
+        }
+      ],
+      "example": "Buy 80, sell 100 → 25% profit."
+    },
+    {
+      "id": "f_speed",
+      "name": "Speed, Distance & Time",
+      "expressionTex": "v = \\frac{d}{t}",
+      "plainText": "speed = distance / time",
+      "variables": [
+        {
+          "symbol": "d",
+          "meaning": "Distance"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Elapsed time"
+        }
+      ],
+      "example": "150 km in 2.5 h = 60 km/h."
+    },
+    {
+      "id": "f_harmonic",
+      "name": "Harmonic Average Speed",
+      "expressionTex": "v_{\\text{avg}} = \\frac{2v_1 v_2}{v_1 + v_2}",
+      "plainText": "v_avg = (2 * v1 * v2) / (v1 + v2)",
+      "variables": [
+        {
+          "symbol": "v1, v2",
+          "meaning": "Equal-distance speeds"
+        }
+      ],
+      "example": "40 & 60 km/h round trip = 48 km/h."
+    },
+    {
+      "id": "f_ap_sum",
+      "name": "Arithmetic Series Sum",
+      "expressionTex": "S_n = \\frac{n}{2}(a_1 + a_n)",
+      "plainText": "S_n = (n / 2) * (a_1 + a_n)",
+      "variables": [
+        {
+          "symbol": "n",
+          "meaning": "Number of terms"
+        }
+      ],
+      "example": "1 + 2 + ... + 100 = 50(101) = 5050."
+    },
+    {
+      "id": "f_hcflcm",
+      "name": "HCF-LCM Product Identity",
+      "expressionTex": "\\text{HCF}(a,b) \\cdot \\text{LCM}(a,b) = a \\cdot b",
+      "plainText": "HCF(a,b) * LCM(a,b) = a * b",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "meaning": "Positive integers"
+        }
+      ],
+      "example": "12 & 18: 6 × 36 = 216."
     }
   ]
 }

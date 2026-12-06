@@ -1,120 +1,466 @@
 {
   "id": "adults_calculus",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "adults",
   "category": "calculus",
-  "title": "Calculus: Differential & Integral Calculus",
-  "summary": "Limits, derivatives, chain/product rules, definite integrals, and Fundamental Theorem of Calculus.",
+  "title": "Calculus: Limits, Differential & Integral Calculus",
+  "summary": "Rigorous mastery of limits, derivatives, optimization, multivariable partial derivatives, definite integrals, and integration techniques.",
   "lessons": [
     {
       "id": "ad_calc_l1",
       "level": 1,
-      "title": "Differential Calculus: Rules & Optimization",
+      "title": "Differential Calculus: Limits, Rules & Optimization",
       "subject": "Differential Calculus",
-      "estimatedMinutes": 15,
+      "estimatedMinutes": 14,
       "learningObjectives": [
-        "Differentiate polynomial, exponential, and composite functions",
-        "Locate stationary points using f'(x) = 0"
+        "Evaluate indeterminate limits algebraically",
+        "Apply product, quotient, and chain rules with stationary-point tests"
       ],
       "sections": [
         {
-          "title": "Power, Product & Chain Rules",
-          "explanation": "The derivative measures instantaneous rate of change. For composite f(g(x)), multiply the outer derivative evaluated at g(x) by the inner derivative g'(x).",
-          "formulaTex": "\\frac{d}{dx}[f(g(x))] = f'(g(x)) \\cdot g'(x)",
+          "title": "Differentiation Rules & Critical Extrema",
+          "explanation": "Set f'(x) = 0 to locate stationary points; f''(x) > 0 guarantees a local minimum while f''(x) < 0 guarantees a local maximum.",
+          "formulaTex": "\\frac{d}{dx}[f(g(x))] = f'(g(x))g'(x)",
           "solvedExamples": [
             {
-              "problem": "Differentiate f(x) = (3x² + 1)⁴.",
+              "problem": "Find derivative slope of f(x) = x³ - 6x² + 5 at x = 1.",
               "steps": [
-                "Outer function u⁴ → 4u³",
-                "Inner function u = 3x² + 1 → u' = 6x",
-                "f'(x) = 4(3x² + 1)³ · 6x = 24x(3x² + 1)³"
+                "f'(x) = 3x² - 12x.",
+                "f'(1) = 3 - 12 = -9."
               ],
-              "answer": "24x(3x² + 1)³"
+              "answer": "-9"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "ad_calc_q1",
-          "prompt": "Find f'(x) for f(x) = 3x⁴ - 5x² + 7.",
-          "formulaTex": "f(x) = 3x^4 - 5x^2 + 7",
-          "type": "mcq",
-          "difficulty": "easy",
-          "options": ["12x³ - 10x", "12x⁴ - 10x", "3x³ - 5x", "12x³ - 5x + 7"],
-          "correctIndex": 0,
-          "correctAnswer": "12x³ - 10x",
-          "explanation": "Apply power rule d/dx(x^n) = nx^(n-1): 3(4x³) - 5(2x) + 0 = 12x³ - 10x.",
-          "objective": "Differentiate polynomials",
-          "points": 15
-        },
-        {
-          "id": "ad_calc_q2",
-          "prompt": "What is d/dx [e^(3x)]?",
+          "id": "ac_l1_q1",
+          "prompt": "Evaluate f'(1) for f(x) = x³ - 6x² + 5:",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["e^(3x)", "3e^(3x)", "3xe^(3x-1)", "(1/3)e^(3x)"],
+          "options": [
+            "-9",
+            "-3",
+            "3",
+            "9"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "-9",
+          "explanation": "f'(x) = 3x² - 12x → f'(1) = 3 - 12 = -9.",
+          "points": 20,
+          "objective": "Polynomial differentiation"
+        },
+        {
+          "id": "ac_l1_q2",
+          "prompt": "Evaluate limit lim(x → 2) (x² - 4)/(x - 2):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0",
+            "2",
+            "4",
+            "Undefined"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "4",
+          "explanation": "Factor numerator: (x-2)(x+2)/(x-2) = x + 2 → 4.",
+          "points": 15,
+          "objective": "Indeterminate 0/0 limit"
+        },
+        {
+          "id": "ac_l1_q3",
+          "prompt": "At what x does f(x) = x³ - 6x² + 5 attain a LOCAL MINIMUM?",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "x = 0",
+            "x = 2",
+            "x = 4",
+            "x = 6"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "x = 4",
+          "explanation": "f'(x) = 3x(x - 4) = 0; f''(4) = 6(4) - 12 = +12 > 0 confirms local min at x = 4.",
+          "points": 25,
+          "objective": "Second derivative test"
+        },
+        {
+          "id": "ac_l1_q4",
+          "prompt": "Differentiate y = e^(2x) · sin(x):",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "2e^(2x)cos(x)",
+            "e^(2x)(2sin x + cos x)",
+            "e^(2x)(sin x - 2cos x)",
+            "2e^(2x)sin(x)"
+          ],
           "correctIndex": 1,
-          "correctAnswer": "3e^(3x)",
-          "explanation": "By the chain rule, d/dx[e^u] = e^u · u', where u = 3x and u' = 3.",
-          "objective": "Apply chain rule to exponential functions",
-          "points": 20
+          "correctAnswer": "e^(2x)(2sin x + cos x)",
+          "explanation": "Product + chain rule: (2e^(2x))sin(x) + e^(2x)cos(x).",
+          "points": 25,
+          "objective": "Product & chain rule"
+        },
+        {
+          "id": "ac_l1_q5",
+          "prompt": "Maximize A = x(20 - x) for rectangle with x + y = 20. Max area?",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "80",
+            "96",
+            "100",
+            "120"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "100",
+          "explanation": "A'(x) = 20 - 2x = 0 → x = 10, max A = 10 × 10 = 100.",
+          "points": 20,
+          "objective": "Optimization"
         }
       ]
     },
     {
       "id": "ad_calc_l2",
       "level": 2,
-      "title": "Integral Calculus: Definite Integrals",
+      "title": "Integral Calculus: Definite Integrals & FTC",
       "subject": "Integral Calculus",
-      "estimatedMinutes": 15,
+      "estimatedMinutes": 14,
       "learningObjectives": [
-        "Compute antiderivatives and definite integrals using FTC"
+        "Evaluate definite integrals using the Fundamental Theorem of Calculus",
+        "Differentiate integral-defined functions cleanly"
       ],
       "sections": [
         {
           "title": "Fundamental Theorem of Calculus",
-          "explanation": "If F'(x) = f(x) on [a, b], then the definite integral of f from a to b equals F(b) - F(a), representing signed net area under the curve.",
+          "explanation": "If F'(x) = f(x), then ∫_a^b f(x) dx = F(b) - F(a), and d/dx ∫_a^x f(t) dt = f(x).",
           "formulaTex": "\\int_a^b f(x)\\,dx = F(b) - F(a)",
           "solvedExamples": [
             {
-              "problem": "Evaluate ∫₀² (3x² + 2) dx.",
+              "problem": "Compute ∫₁³ (3x² + 2x) dx",
               "steps": [
-                "Antiderivative F(x) = x³ + 2x",
-                "F(2) = 8 + 4 = 12; F(0) = 0",
-                "12 - 0 = 12"
+                "F(x) = x³ + x².",
+                "F(3) - F(1) = (27 + 9) - (1 + 1) = 34."
               ],
-              "answer": "12"
+              "answer": "34"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "ad_calc_q3",
-          "prompt": "Evaluate the definite integral ∫₀³ 2x dx.",
-          "formulaTex": "\\int_0^3 2x\\,dx",
-          "type": "mcq",
-          "difficulty": "easy",
-          "options": ["6", "9", "3", "18"],
-          "correctIndex": 1,
-          "correctAnswer": "9",
-          "explanation": "Antiderivative of 2x is x². Evaluating from 0 to 3 gives 3² - 0² = 9.",
-          "objective": "Evaluate definite power integrals",
-          "points": 15
-        },
-        {
-          "id": "ad_calc_q4",
-          "prompt": "Evaluate ∫₀¹ 4x³ dx.",
-          "formulaTex": "\\int_0^1 4x^3\\,dx",
+          "id": "ac_l2_q1",
+          "prompt": "Evaluate ∫₁³ (3x² + 2x) dx:",
           "type": "mcq",
           "difficulty": "medium",
-          "options": ["1", "4", "3", "0.25"],
-          "correctIndex": 0,
+          "options": [
+            "26",
+            "30",
+            "34",
+            "38"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "34",
+          "explanation": "[x³ + x²]₁³ = 36 - 2 = 34.",
+          "points": 20,
+          "objective": "Definite integration"
+        },
+        {
+          "id": "ac_l2_q2",
+          "prompt": "Find ∫ (1/x) dx for x > 0:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "-1/x² + C",
+            "ln(x) + C",
+            "x⁰ + C",
+            "eˣ + C"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "ln(x) + C",
+          "explanation": "The antiderivative of 1/x is ln|x| + C.",
+          "points": 15,
+          "objective": "Logarithmic antiderivative"
+        },
+        {
+          "id": "ac_l2_q3",
+          "prompt": "Evaluate d/dx [ ∫₀ˣ cos(t²) dt ]:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "sin(x²)",
+            "cos(x²)",
+            "2x·cos(x²)",
+            "-sin(x²)"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "cos(x²)",
+          "explanation": "By FTC Part 1, differentiating ∫₀ˣ f(t) dt returns f(x) = cos(x²).",
+          "points": 25,
+          "objective": "FTC Part 1"
+        },
+        {
+          "id": "ac_l2_q4",
+          "prompt": "Evaluate ∫₀^(π/2) sin(x) dx:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "0",
+            "0.5",
+            "1",
+            "2"
+          ],
+          "correctIndex": 2,
           "correctAnswer": "1",
-          "explanation": "Antiderivative of 4x³ is x⁴. At x = 1, 1⁴ - 0⁴ = 1.",
-          "objective": "Apply Fundamental Theorem of Calculus",
-          "points": 15
+          "explanation": "[-cos(x)]₀^(π/2) = (-0) - (-1) = 1.",
+          "points": 20,
+          "objective": "Trigonometric integral"
+        },
+        {
+          "id": "ac_l2_q5",
+          "prompt": "Average value of f(x) = 3x² on [0, 2]:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2",
+            "4",
+            "6",
+            "8"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "4",
+          "explanation": "(1/2) ∫₀² 3x² dx = (1/2)[x³]₀² = (1/2)(8) = 4.",
+          "points": 20,
+          "objective": "Average value integral"
+        }
+      ]
+    },
+    {
+      "id": "ad_calc_l3",
+      "level": 3,
+      "title": "Implicit Differentiation, Partial Derivatives & Limits",
+      "subject": "Calculus",
+      "estimatedMinutes": 14,
+      "learningObjectives": [
+        "Compute partial derivatives and gradients of multivariable functions",
+        "Use implicit differentiation and standard trigonometric limits"
+      ],
+      "sections": [
+        {
+          "title": "Multivariable & Implicit Calculus",
+          "explanation": "For ∂f/∂x, treat y as a constant. For implicit curves F(x, y) = 0, differentiate with respect to x multiplying y' terms via chain rule.",
+          "formulaTex": "\\nabla f = \\left(\\frac{\\partial f}{\\partial x}, \\frac{\\partial f}{\\partial y}\\right)",
+          "solvedExamples": [
+            {
+              "problem": "Slope dy/dx on x² + y² = 25 at (3, 4)",
+              "steps": [
+                "2x + 2y(dy/dx) = 0 → dy/dx = -x/y = -3/4."
+              ],
+              "answer": "-3/4"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ac_l3_q1",
+          "prompt": "Given x² + y² = 25, find dy/dx at point (3, 4):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "-4/3",
+            "-3/4",
+            "3/4",
+            "4/3"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "-3/4",
+          "explanation": "2x + 2y y' = 0 → y' = -x/y = -3/4.",
+          "points": 20,
+          "objective": "Implicit differentiation"
+        },
+        {
+          "id": "ac_l3_q2",
+          "prompt": "Compute ∂/∂x (x²y + 3xy²):",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "2xy + 3y²",
+            "x² + 6xy",
+            "2xy + 6xy",
+            "2x + 3y²"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "2xy + 3y²",
+          "explanation": "Hold y fixed and differentiate x: 2xy + 3y².",
+          "points": 20,
+          "objective": "Partial derivative"
+        },
+        {
+          "id": "ac_l3_q3",
+          "prompt": "Evaluate lim(x → 0) sin(5x) / x:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "0",
+            "1",
+            "5",
+            "∞"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "5",
+          "explanation": "Write 5 · sin(5x)/(5x) → 5 × 1 = 5.",
+          "points": 20,
+          "objective": "Trigonometric limit"
+        },
+        {
+          "id": "ac_l3_q4",
+          "prompt": "Evaluate lim(x → ∞) (3x² + 7) / (6x² - 2x):",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0",
+            "1/2",
+            "2",
+            "∞"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1/2",
+          "explanation": "Divide numerator and denominator by x² → ratio of leading coefficients 3/6 = 1/2.",
+          "points": 15,
+          "objective": "Limit at infinity"
+        },
+        {
+          "id": "ac_l3_q5",
+          "prompt": "Gradient vector ∇f at (1, 2) for f(x, y) = x³ + y²:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "(3, 4)",
+            "(1, 4)",
+            "(3, 2)",
+            "(6, 2)"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "(3, 4)",
+          "explanation": "∇f = (3x², 2y) → at (1, 2) equals (3, 4).",
+          "points": 20,
+          "objective": "Gradient vector"
+        }
+      ]
+    },
+    {
+      "id": "ad_calc_l4",
+      "level": 4,
+      "title": "Substitution, Integration by Parts & Area Between Curves",
+      "subject": "Integral Calculus",
+      "estimatedMinutes": 15,
+      "learningObjectives": [
+        "Perform u-substitution and integration by parts ∫u dv = uv - ∫v du",
+        "Calculate enclosed areas between intersecting curves"
+      ],
+      "sections": [
+        {
+          "title": "Advanced Integration Techniques",
+          "explanation": "Use u-substitution to invert chain rule derivatives and integration by parts (LIATE order) for products like x·eˣ or x·ln(x).",
+          "formulaTex": "\\int u\\,dv = uv - \\int v\\,du",
+          "solvedExamples": [
+            {
+              "problem": "Compute area between y = x and y = x² on [0, 1]",
+              "steps": [
+                "∫₀¹ (x - x²) dx = [x²/2 - x³/3]₀¹ = 1/2 - 1/3 = 1/6."
+              ],
+              "answer": "1/6"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "ac_l4_q1",
+          "prompt": "Evaluate ∫ 2x · e^(x²) dx:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "e^(x²) + C",
+            "2e^(x²) + C",
+            "x²e^(x²) + C",
+            "½e^(x²) + C"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "e^(x²) + C",
+          "explanation": "Let u = x², du = 2x dx → ∫ e^u du = e^(x²) + C.",
+          "points": 20,
+          "objective": "u-substitution"
+        },
+        {
+          "id": "ac_l4_q2",
+          "prompt": "Evaluate ∫₀¹ x · eˣ dx:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "0",
+            "1",
+            "e - 1",
+            "e"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1",
+          "explanation": "Parts u=x, dv=eˣdx gives [xeˣ - eˣ]₀¹ = (e - e) - (0 - 1) = 1.",
+          "points": 25,
+          "objective": "Integration by parts"
+        },
+        {
+          "id": "ac_l4_q3",
+          "prompt": "Enclosed area between y = x and y = x² from x = 0 to x = 1:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "1/12",
+            "1/6",
+            "1/3",
+            "1/2"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1/6",
+          "explanation": "∫₀¹ (x - x²) dx = 1/2 - 1/3 = 1/6.",
+          "points": 20,
+          "objective": "Area between curves"
+        },
+        {
+          "id": "ac_l4_q4",
+          "prompt": "Evaluate ∫₀^∞ e^(-2x) dx (improper integral):",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "1/4",
+            "1/2",
+            "1",
+            "2"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1/2",
+          "explanation": "[-½ e^(-2x)]₀^∞ = 0 - (-½) = 1/2.",
+          "points": 25,
+          "objective": "Improper integral"
+        },
+        {
+          "id": "ac_l4_q5",
+          "prompt": "Evaluate ∫ 1/(x² + 1) dx:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "ln(x² + 1) + C",
+            "arctan(x) + C",
+            "-2x/(x²+1)² + C",
+            "arcsin(x) + C"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "arctan(x) + C",
+          "explanation": "Standard inverse tangent integral: d/dx(arctan x) = 1/(1 + x²).",
+          "points": 20,
+          "objective": "Inverse trig integral"
         }
       ]
     }

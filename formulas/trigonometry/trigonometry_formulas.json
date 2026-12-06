@@ -1,27 +1,112 @@
 {
   "id": "formulas_trigonometry",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "category": "trigonometry",
-  "title": "Trigonometric Identities",
+  "title": "Trigonometric Identities & Triangle Laws",
   "formulas": [
     {
       "id": "f_pyth_trig",
       "name": "Pythagorean Identity",
       "expressionTex": "\\sin^2\\theta + \\cos^2\\theta = 1",
-      "plainText": "sin²(θ) + cos²(θ) = 1",
-      "variables": [{ "symbol": "θ", "meaning": "Angle in radians or degrees" }],
-      "example": "sin²(30°) + cos²(30°) = 0.25 + 0.75 = 1"
+      "plainText": "sin^2(theta) + cos^2(theta) = 1",
+      "variables": [
+        {
+          "symbol": "θ",
+          "meaning": "Any real angle"
+        }
+      ],
+      "example": "sin²30° + cos²30° = 0.25 + 0.75 = 1."
     },
     {
-      "id": "f_law_cosines",
+      "id": "f_sec_tan",
+      "name": "Secant-Tangent Identity",
+      "expressionTex": "1 + \\tan^2\\theta = \\sec^2\\theta",
+      "plainText": "1 + tan^2(theta) = sec^2(theta)",
+      "variables": [
+        {
+          "symbol": "θ",
+          "meaning": "cos θ ≠ 0"
+        }
+      ],
+      "example": "1 + tan²45° = 1 + 1 = 2 = sec²45°."
+    },
+    {
+      "id": "f_cofunc",
+      "name": "Co-Function Complement",
+      "expressionTex": "\\sin(90^\\circ - \\theta) = \\cos\\theta",
+      "plainText": "sin(90° - theta) = cos(theta)",
+      "variables": [
+        {
+          "symbol": "θ",
+          "meaning": "Angle in degrees"
+        }
+      ],
+      "example": "sin(30°) = cos(60°) = 0.5."
+    },
+    {
+      "id": "f_sum_sin",
+      "name": "Sine Angle Addition",
+      "expressionTex": "\\sin(A \\pm B) = \\sin A \\cos B \\pm \\cos A \\sin B",
+      "plainText": "sin(A ± B) = sinA cosB ± cosA sinB",
+      "variables": [
+        {
+          "symbol": "A, B",
+          "meaning": "Angles"
+        }
+      ],
+      "example": "sin(75°) = sin(45°+30°)."
+    },
+    {
+      "id": "f_sum_cos",
+      "name": "Cosine Angle Addition",
+      "expressionTex": "\\cos(A \\pm B) = \\cos A \\cos B \\mp \\sin A \\sin B",
+      "plainText": "cos(A ± B) = cosA cosB ∓ sinA sinB",
+      "variables": [
+        {
+          "symbol": "A, B",
+          "meaning": "Angles"
+        }
+      ],
+      "example": "cos(60°) = cos(30°+30°) = 0.5."
+    },
+    {
+      "id": "f_double",
+      "name": "Double-Angle Formulas",
+      "expressionTex": "\\sin(2\\theta) = 2\\sin\\theta\\cos\\theta, \\; \\cos(2\\theta) = \\cos^2\\theta - \\sin^2\\theta",
+      "plainText": "sin(2x) = 2sinx cosx; cos(2x) = cos^2x - sin^2x",
+      "variables": [
+        {
+          "symbol": "θ",
+          "meaning": "Angle"
+        }
+      ],
+      "example": "sin(60°) = 2 sin(30°)cos(30°) = √3/2."
+    },
+    {
+      "id": "f_sines",
+      "name": "Law of Sines",
+      "expressionTex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C}",
+      "plainText": "a/sinA = b/sinB = c/sinC",
+      "variables": [
+        {
+          "symbol": "a,b,c",
+          "meaning": "Opposite sides"
+        }
+      ],
+      "example": "Relates triangle sides to opposite sines."
+    },
+    {
+      "id": "f_cosines",
       "name": "Law of Cosines",
       "expressionTex": "c^2 = a^2 + b^2 - 2ab\\cos C",
-      "plainText": "c² = a² + b² - 2ab·cos(C)",
+      "plainText": "c^2 = a^2 + b^2 - 2ab cos(C)",
       "variables": [
-        { "symbol": "a, b, c", "meaning": "Triangle side lengths" },
-        { "symbol": "C", "meaning": "Angle opposite side c" }
+        {
+          "symbol": "C",
+          "meaning": "Included angle"
+        }
       ],
-      "example": "For C = 90°, cos(90°) = 0, recovering c² = a² + b²"
+      "example": "Reduces to Pythagoras when C = 90°."
     }
   ]
 }

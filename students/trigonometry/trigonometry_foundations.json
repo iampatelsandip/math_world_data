@@ -1,75 +1,351 @@
 {
   "id": "students_trigonometry",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "ageGroup": "students",
   "category": "trigonometry",
-  "title": "Trigonometry Foundations",
-  "summary": "Right-triangle ratios (sin, cos, tan), standard angles, and fundamental Pythagorean identities.",
+  "title": "Trigonometry: Ratios, Standard Angles & Identities",
+  "summary": "Master SOH-CAH-TOA ratios, special triangle values, heights & distances, and fundamental identities.",
   "lessons": [
     {
       "id": "st_trig_l1",
       "level": 1,
-      "title": "Trigonometric Ratios & Standard Angles",
+      "title": "Trigonometric Ratios in Right Triangles",
       "subject": "Trigonometry",
-      "estimatedMinutes": 12,
+      "estimatedMinutes": 10,
       "learningObjectives": [
-        "Evaluate sin, cos, and tan in right triangles and at 0°, 30°, 45°, 60°, 90°",
-        "Apply sin²θ + cos²θ = 1"
+        "Evaluate all 6 trigonometric ratios using side lengths",
+        "Solve unknown sides from given trig ratios"
       ],
       "sections": [
         {
-          "title": "SOH-CAH-TOA & Identity",
-          "explanation": "For an acute angle θ in a right triangle: sin(θ) = Opposite/Hypotenuse, cos(θ) = Adjacent/Hypotenuse, tan(θ) = Opposite/Adjacent = sin(θ)/cos(θ).",
-          "formulaTex": "\\sin^2\\theta + \\cos^2\\theta = 1",
+          "title": "SOH-CAH-TOA & Reciprocals",
+          "explanation": "In a right triangle relative to acute angle θ: sin θ = Opp/Hyp, cos θ = Adj/Hyp, tan θ = Opp/Adj.",
+          "formulaTex": "\\sin\\theta = \\frac{\\text{Opp}}{\\text{Hyp}}, \\quad \\cos\\theta = \\frac{\\text{Adj}}{\\text{Hyp}}, \\quad \\tan\\theta = \\frac{\\text{Opp}}{\\text{Adj}}",
           "solvedExamples": [
             {
-              "problem": "If sin(θ) = 3/5 for acute angle θ, find cos(θ).",
+              "problem": "Right triangle has Opp = 3, Adj = 4. Find sin θ and cos θ.",
               "steps": [
-                "cos²(θ) = 1 - sin²(θ) = 1 - 9/25 = 16/25",
-                "Since θ is acute, cos(θ) > 0 → cos(θ) = 4/5"
+                "Hyp = √(3² + 4²) = 5.",
+                "sin θ = 3/5, cos θ = 4/5."
               ],
-              "answer": "4/5"
+              "answer": "3/5, 4/5"
             }
           ]
         }
       ],
       "practiceQuestions": [
         {
-          "id": "st_trig_q1",
-          "prompt": "What is the exact value of sin(30°) + cos(60°)?",
-          "formulaTex": "\\sin(30^\\circ) + \\cos(60^\\circ)",
-          "type": "mcq",
-          "difficulty": "medium",
-          "options": ["0", "0.5", "1", "√3"],
-          "correctIndex": 2,
-          "correctAnswer": "1",
-          "explanation": "Both sin(30°) and cos(60°) equal 1/2, so 1/2 + 1/2 = 1.",
-          "objective": "Evaluate standard trigonometric angles",
-          "points": 15
-        },
-        {
-          "id": "st_trig_q2",
-          "prompt": "What is tan(45°)?",
+          "id": "trig_l1_q1",
+          "prompt": "In a 3-4-5 right triangle, opposite = 3 and adjacent = 4. Find tan θ.",
           "type": "mcq",
           "difficulty": "easy",
-          "options": ["0", "1/2", "1", "√3"],
+          "options": [
+            "3/5",
+            "4/5",
+            "3/4",
+            "4/3"
+          ],
           "correctIndex": 2,
-          "correctAnswer": "1",
-          "explanation": "In an isosceles right triangle (45°-45°-90°), opposite and adjacent legs are equal, so tan(45°) = 1.",
-          "objective": "Recall tan(45°)",
-          "points": 10
+          "correctAnswer": "3/4",
+          "explanation": "tan θ = Opp / Adj = 3/4.",
+          "points": 10,
+          "objective": "Trig ratio"
         },
         {
-          "id": "st_trig_q3",
-          "prompt": "If cos(θ) = 5/13 (acute θ), what is sin(θ)?",
+          "id": "trig_l1_q2",
+          "prompt": "If sin θ = 5/13 for acute θ, find cos θ:",
           "type": "mcq",
-          "difficulty": "hard",
-          "options": ["8/13", "12/13", "5/12", "12/5"],
+          "difficulty": "medium",
+          "options": [
+            "8/13",
+            "12/13",
+            "5/12",
+            "13/12"
+          ],
           "correctIndex": 1,
           "correctAnswer": "12/13",
-          "explanation": "sin(θ) = √(1 - (5/13)²) = √(144/169) = 12/13.",
-          "objective": "Use Pythagorean trigonometric identity",
-          "points": 20
+          "explanation": "5-12-13 triangle gives Adj = 12, so cos θ = 12/13.",
+          "points": 15,
+          "objective": "5-12-13 trig"
+        },
+        {
+          "id": "trig_l1_q3",
+          "prompt": "If tan θ = 8/15 for acute θ, find sec θ:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "15/17",
+            "17/15",
+            "8/17",
+            "17/8"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "17/15",
+          "explanation": "Hyp = √(8² + 15²) = 17; sec θ = Hyp/Adj = 17/15.",
+          "points": 15,
+          "objective": "Reciprocal ratios"
+        },
+        {
+          "id": "trig_l1_q4",
+          "prompt": "Which ratio equals Hypotenuse / Opposite?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "cos θ",
+            "sec θ",
+            "csc θ",
+            "cot θ"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "csc θ",
+          "explanation": "Cosecant (csc θ) = 1 / sin θ = Hyp / Opp.",
+          "points": 10,
+          "objective": "Reciprocal definition"
+        },
+        {
+          "id": "trig_l1_q5",
+          "prompt": "A 10 m ladder leans at angle θ with sin θ = 0.8. How high up the wall does it reach?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "6 m",
+            "7 m",
+            "8 m",
+            "9 m"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "8 m",
+          "explanation": "Height = Hyp × sin θ = 10 × 0.8 = 8 m.",
+          "points": 10,
+          "objective": "Right triangle application"
+        }
+      ]
+    },
+    {
+      "id": "st_trig_l2",
+      "level": 2,
+      "title": "Special Angles (0°–90°) & Elevation Problems",
+      "subject": "Trigonometry",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Recall exact values for 0°, 30°, 45°, 60°, and 90°",
+        "Solve angle of elevation and depression problems"
+      ],
+      "sections": [
+        {
+          "title": "Special Right Triangles",
+          "explanation": "Use 30-60-90 (1 : √3 : 2) and 45-45-90 (1 : 1 : √2) triangles to compute exact trigonometric values without a calculator.",
+          "formulaTex": "\\sin 30^\\circ = \\frac{1}{2}, \\quad \\tan 45^\\circ = 1, \\quad \\cos 60^\\circ = \\frac{1}{2}",
+          "solvedExamples": [
+            {
+              "problem": "Evaluate sin²30° + cos²60°",
+              "steps": [
+                "(1/2)² + (1/2)² = 1/4 + 1/4 = 1/2."
+              ],
+              "answer": "1/2"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "trig_l2_q1",
+          "prompt": "Evaluate sin 30° + cos 60°:",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "0",
+            "1/2",
+            "1",
+            "√3"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "1",
+          "explanation": "1/2 + 1/2 = 1.",
+          "points": 10,
+          "objective": "Standard angles"
+        },
+        {
+          "id": "trig_l2_q2",
+          "prompt": "What is the exact value of tan 60°?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "1/√3",
+            "1",
+            "√2",
+            "√3"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "√3",
+          "explanation": "tan 60° = sin 60° / cos 60° = (√3/2) / (1/2) = √3.",
+          "points": 10,
+          "objective": "Special angle table"
+        },
+        {
+          "id": "trig_l2_q3",
+          "prompt": "Evaluate 2 tan²45° + cos²30° - sin²60°:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correctIndex": 2,
+          "correctAnswer": "2",
+          "explanation": "2(1)² + (√3/2)² - (√3/2)² = 2.",
+          "points": 15,
+          "objective": "Exact expression"
+        },
+        {
+          "id": "trig_l2_q4",
+          "prompt": "From 50 m away, the top of a tower has angle of elevation 45°. Tower height?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "25 m",
+            "50 m",
+            "50√2 m",
+            "50√3 m"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "50 m",
+          "explanation": "h = 50 tan 45° = 50 × 1 = 50 m.",
+          "points": 10,
+          "objective": "Angle of elevation"
+        },
+        {
+          "id": "trig_l2_q5",
+          "prompt": "If sin(A + B) = 1 and cos(A - B) = 1 for acute angles, find A and B:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "A=45°, B=45°",
+            "A=60°, B=30°",
+            "A=90°, B=0°",
+            "A=30°, B=30°"
+          ],
+          "correctIndex": 0,
+          "correctAnswer": "A=45°, B=45°",
+          "explanation": "A + B = 90° and A - B = 0° → A = B = 45°.",
+          "points": 20,
+          "objective": "Angle equations"
+        }
+      ]
+    },
+    {
+      "id": "st_trig_l3",
+      "level": 3,
+      "title": "Pythagorean & Complementary Angle Identities",
+      "subject": "Trigonometry",
+      "estimatedMinutes": 11,
+      "learningObjectives": [
+        "Simplify expressions using sin²θ + cos²θ = 1 and 1 + tan²θ = sec²θ",
+        "Apply co-function complementary angle identities"
+      ],
+      "sections": [
+        {
+          "title": "Three Pythagorean Identities",
+          "explanation": "Divide sin²θ + cos²θ = 1 by cos²θ to get tan²θ + 1 = sec²θ, and by sin²θ to get 1 + cot²θ = csc²θ.",
+          "formulaTex": "\\sin^2\\theta + \\cos^2\\theta = 1, \\quad \\sec^2\\theta - \\tan^2\\theta = 1",
+          "solvedExamples": [
+            {
+              "problem": "Evaluate 9 sec²A - 9 tan²A",
+              "steps": [
+                "Factor 9: 9(sec²A - tan²A) = 9(1) = 9."
+              ],
+              "answer": "9"
+            }
+          ]
+        }
+      ],
+      "practiceQuestions": [
+        {
+          "id": "trig_l3_q1",
+          "prompt": "Evaluate 9 sec²A - 9 tan²A:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "0",
+            "1",
+            "8",
+            "9"
+          ],
+          "correctIndex": 3,
+          "correctAnswer": "9",
+          "explanation": "9(sec²A - tan²A) = 9 × 1 = 9.",
+          "points": 15,
+          "objective": "Pythagorean identity"
+        },
+        {
+          "id": "trig_l3_q2",
+          "prompt": "What is sin(90° - θ) equal to?",
+          "type": "mcq",
+          "difficulty": "easy",
+          "options": [
+            "sin θ",
+            "cos θ",
+            "tan θ",
+            "-cos θ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "cos θ",
+          "explanation": "Sine and cosine are complementary co-functions: sin(90° - θ) = cos θ.",
+          "points": 10,
+          "objective": "Complementary angles"
+        },
+        {
+          "id": "trig_l3_q3",
+          "prompt": "Evaluate (1 + tan²35°) · cos²35°:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "0",
+            "1",
+            "tan 35°",
+            "2"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1",
+          "explanation": "(sec²35°) · cos²35° = 1.",
+          "points": 20,
+          "objective": "Identity simplification"
+        },
+        {
+          "id": "trig_l3_q4",
+          "prompt": "Compute cos 48° - sin 42°:",
+          "type": "mcq",
+          "difficulty": "medium",
+          "options": [
+            "-1",
+            "0",
+            "0.5",
+            "1"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "0",
+          "explanation": "cos 48° = sin(90° - 48°) = sin 42°, so difference is 0.",
+          "points": 15,
+          "objective": "Co-functions"
+        },
+        {
+          "id": "trig_l3_q5",
+          "prompt": "Simplify (1 - cos²θ)(1 + cot²θ) for 0° < θ < 90°:",
+          "type": "mcq",
+          "difficulty": "hard",
+          "options": [
+            "0",
+            "1",
+            "sin²θ",
+            "cos²θ"
+          ],
+          "correctIndex": 1,
+          "correctAnswer": "1",
+          "explanation": "sin²θ · csc²θ = 1.",
+          "points": 20,
+          "objective": "Trig proof simplification"
         }
       ]
     }
